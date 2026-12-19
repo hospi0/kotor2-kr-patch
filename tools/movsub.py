@@ -20,7 +20,8 @@ RAD = r'C:\Program Files (x86)\RADVideo\radvideo64.exe'
 FONT = r'C:\Windows\Fonts\NotoSansKR-VF.ttf'
 SIZE, LINE, MAXW = 17, 20, 560
 CRAWL = 'PerMov01'; PAD_TOP, PAD_BOT = 42, 46
-MOVIES = ['KreMov01', 'ScnMov01', 'PerMov01']
+MOVIES = ['KreMov01', 'ScnMov01', 'PerMov01', 'Trailer']
+VOICE = {'Trailer': ((400, 470), (255, 255, 255))}   # 12-20: 구운 자막 없는 음성 영상(예고편 해설) — 화면 아래 흰 글자·검은 테두리 2
 RATE_MUL = 2.5             # 원본 데이터율 배수(1.0 이면 별 배경 PSNR 29dB — 1편 «화질 쓰레기» 교훈)
 ORIG = lambda n: os.path.join(ROOT, 'work', 'movies', 'orig', n + '.bik')
 
@@ -65,13 +66,17 @@ def table():
     t = {}; ko = ko_rows(); f = font()
     for l in list(open(os.path.join(ROOT, 'data', 'movie_ko.tsv'), encoding='utf-8'))[1:]:
         c = l.rstrip('\n').split('\t')
-        if len(c) >= 4: t.setdefault(c[0], []).append((int(c[1]), int(c[2]), c[3].split('|'), None))
-    seg = {}
+        if len(c) >= 4: t.setdefault(c[0], []).append((int(c[1]), int(c[2]), wrap(c[3], f), None))   # 12-20: | 없으면 자동 균형 줄바꿈(예고편 긴 줄)
+    seg = {}; tm = {}
+    pt = os.path.join(ROOT, 'data', 'movie_time.tsv')
+    for l in (list(open(pt, encoding='utf-8'))[1:] if os.path.exists(pt) else []):
+        c = l.rstrip('\n').split('\t'); tm[(c[0], int(c[1]))] = (c[2], c[3])
     for l in list(open(os.path.join(ROOT, 'data', 'movie_map.tsv'), encoding='utf-8'))[1:]:
         c = l.rstrip('\n').split('\t'); name, k, tid = c[0], int(c[1]), c[2]
         if name not in seg:
             seg[name] = [list(map(lambda x: x, r.rstrip('\n').split('\t'))) for r in list(open(os.path.join(ROOT, 'work', 'movsub', name + '.tsv'), encoding='utf-8'))[1:]]
-        r = seg[name][k]
+        r = list(seg[name][k])
+        if (name, k) in tm: r[1], r[2] = tm[(name, k)]          # 12-20: 목소리 시각에 맞춘 구간(data/movie_time.tsv)
         if tid in ko:
             x0, y0, x1, y1 = map(int, r[5].split(','))
             t.setdefault(name, []).append((int(r[1]), int(r[2]), wrap(clean(ko[tid]), f), (x0 - 6, y0 - 4, x1 + 6, y1 + 4)))
@@ -80,6 +85,7 @@ def table():
 
 def sub_color(name):
     if name == CRAWL: return (10, 148, 238)
+    if name in VOICE: return VOICE[name][1]
     src = ORIG(name); fr, W, H, fps = SC.info(src); s = int(open(os.path.join(ROOT, 'work', 'movsub', name + '.tsv'), encoding='utf-8').read().split('\n')[1].split('\t')[1])
     for i, fm in enumerate(SC.frames(src, W, H)):
         if i == s + 10:
@@ -92,7 +98,7 @@ def draw(img, lines, f, color, band):
     d = ImageDraw.Draw(img); W = img.width; tot = LINE * len(lines); y = band[0] + (band[1] - band[0] - tot) // 2
     for ln in lines:
         x = (W - f.getlength(ln)) / 2
-        d.text((x, y), ln, font=f, fill=color, stroke_width=1, stroke_fill=(0, 0, 0)); y += LINE
+        d.text((x, y), ln, font=f, fill=color, stroke_width=2 if color == (255, 255, 255) else 1, stroke_fill=(0, 0, 0)); y += LINE
 
 
 def render(name, fm, i, T, f, color):
@@ -101,7 +107,7 @@ def render(name, fm, i, T, f, color):
         img = Image.new('RGB', (fm.shape[1], fm.shape[0] + PAD_TOP + PAD_BOT)); img.paste(Image.fromarray(fm), (0, PAD_TOP))
         band = (PAD_TOP + fm.shape[0], img.height)
     else:
-        img = Image.fromarray(fm.copy()); band = None
+        img = Image.fromarray(fm.copy()); band = VOICE[name][0] if name in VOICE else None
     for s, e, lines, box in T:
         if s <= i <= e:
             if box:

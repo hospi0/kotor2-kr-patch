@@ -123,6 +123,44 @@ def gff_strref(d, base, kind, want_type):
     return hit
 
 
+# 12-20 v0.91: 대화 답 목록 LB_REPLIES 높이 57(19×3줄) → 두 줄 선택지가 섞여 4줄 넘으면 줄 단위로 밀려 선택 엉킴(스위치판 실기 확인, 같은 GUI)
+#  → 5줄(95)·스크롤바 같이·패널 66→101(378+101=479, 화면 480 안쪽) — 정수 값만 제자리
+GUI_EXTENT = {'dialog_x': {('LB_REPLIES', 'HEIGHT'): (57, 95), ('SCROLLBAR', 'HEIGHT'): (57, 95), ('TGuiPanel', 'HEIGHT'): (66, 101)}}
+
+
+def gff_extent(d, base, edits):
+    """GFF(bytearray d, 시작 base) 안 TAG 가 붙은 구조의 EXTENT 정수 값만 제자리로 — 칸마다 정확히 한 번"""
+    so, sc, fo, fc, lo, lc, fdo, fdl, fio, fil, lio, lil = struct.unpack_from('<12I', d, base + 8)
+    labels = [bytes(d[base + lo + 16 * i:base + lo + 16 * i + 16]).rstrip(b'\0').decode() for i in range(lc)]
+    def fields(si):
+        t, o, n = struct.unpack_from('<iII', d, base + so + 12 * si)
+        return [o] if n == 1 else list(struct.unpack_from('<%dI' % n, d, base + fio + o))
+    def get(fi): return struct.unpack_from('<III', d, base + fo + 12 * fi)
+    done = {}
+    def walk(si, tag):
+        fl = fields(si); mytag = tag
+        for fi in fl:
+            t, l, v = get(fi)
+            if labels[l] == 'TAG' and t == 10:
+                n = struct.unpack_from('<I', d, base + fdo + v)[0]; mytag = bytes(d[base + fdo + v + 4:base + fdo + v + 4 + n]).decode('latin1')
+        for fi in fl:
+            t, l, v = get(fi)
+            if t == 14:
+                if labels[l] == 'EXTENT':
+                    for fj in fields(v):
+                        t2, l2, v2 = get(fj); key = (mytag, labels[l2])
+                        if key in edits:
+                            old, new = edits[key]; assert t2 == 5 and v2 == old, (key, t2, v2)
+                            struct.pack_into('<i', d, base + fo + 12 * fj + 8, new); done[key] = done.get(key, 0) + 1
+                else: walk(v, mytag)
+            elif t == 15:
+                n = struct.unpack_from('<I', d, base + lio + v)[0]
+                for x in struct.unpack_from('<%dI' % n, d, base + lio + v + 4): walk(x, mytag)
+    walk(0, '')
+    assert set(done) == set(edits) and all(c == 1 for c in done.values()), done
+    return len(done)
+
+
 def build_gui():
     g = bytearray(open(os.path.join(DISC, 'dataxbox', 'gui.bif'), 'rb').read()); n = 0
     for nm in FONT_NAMES:
@@ -134,6 +172,13 @@ def build_gui():
         rid, off, sz, typ = struct.unpack_from('<IIII', g, vo + 16 * k)
         if g[off:off + 4] == b'GUI ': seen += gff_strref(g, off, 'G', 10)
     miss = {t for (k, t) in NEWREF if k == 'G'} - set(seen); assert not miss, ('gui 직접 글 못 찾음', miss)
+    key = aurora.Key(os.path.join(DISC, 'chitin.key')); ne = 0
+    for nm, ed in GUI_EXTENT.items():
+        ri = key.res[(nm, 2047)][1]
+        ent = [(off, sz) for k_ in range(nv) for rid, off, sz, typ in [struct.unpack_from('<IIII', g, vo + 16 * k_)] if rid & 0xFFFFF == ri]
+        assert len(ent) == 1 and g[ent[0][0]:ent[0][0] + 4] == b'GUI ', (nm, ent)
+        ne += gff_extent(g, ent[0][0], ed)
+    print('GUI 칸 크기 %d곳(%s)' % (ne, ', '.join(GUI_EXTENT)))
     g += b'\0' * GUI_PAD
     open(os.path.join(OUT, 'gui.bif'), 'wb').write(g)
     k = bytearray(open(os.path.join(DISC, 'chitin.key'), 'rb').read())

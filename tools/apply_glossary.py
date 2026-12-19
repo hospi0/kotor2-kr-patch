@@ -191,8 +191,14 @@ def main():
     for k, v in check_tr.load(os.path.join(ROOT, 'data', 'ko')).items():
         if v[0].startswith('kotor_') and len(v[2]) > 3 and v[2][3].strip() and (k not in tr or not tr[k][2][3:4] or not tr[k][2][3].strip()):
             tr[k] = v
+    # 12-20: «안 쓰는 줄» 판정이 틀린 화면 글(실행 파일이 «기준 번호 + 오프셋»으로 부름, 하스피 «saving 같은 명확한 문자열이 왜 누락»)
+    p = os.path.join(ROOT, 'data', 'unused_ko.tsv')
+    if os.path.exists(p):
+        for n, ln in enumerate(list(open(p, encoding='utf-8'))[1:], 2):
+            c = ln.rstrip('\n').split('\t')
+            if c[0] not in tr: tr[c[0]] = ('unused_ko.tsv', n, [c[0], '', c[1], c[2]])
     # 12-20: 하스피 말투 손질(data/tone_ko.tsv) — 용어집·머리표·조사 처리를 그대로 탄다
-    for fn in ('tone_ko.tsv', 'tone_claude.tsv', 'term_fix.tsv'):   # tone_claude = Claude 손질(하스피 «알아서 적당히»)
+    for fn in ('tone_ko.tsv', 'tone_claude.tsv', 'term_fix.tsv', 'beep_ko.tsv'):   # beep_ko = 삑소리 규칙 변환(tools/beep_ko.py)   # tone_claude = Claude 손질(하스피 «알아서 적당히»)
         p = os.path.join(ROOT, 'data', fn)
         if not os.path.exists(p): continue
         for ln in list(open(p, encoding='utf-8'))[1:]:

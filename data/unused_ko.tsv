@@ -1,0 +1,1905 @@
+id	EN	KO(12-20 «안 쓰는 줄» 판정 틀림 — 1편 같은 원문 번역 1,585 + Claude 번역 319)
+T397	Dantooine Combat Music For E3 Demo	E3 데모용 단투인 전투 음악
+T415	Kataarn Sound Set	카타른 음향 세트
+T418	Kataarn Death Sound	카타른 죽음 소리
+T889	Daze	현혹
+T894	Lesser Dispel	하급 해제
+T897	Mords Disjunction	모드의 해체
+T898	Silence	침묵
+T907	Slay Alignment	성향 학살
+T1059	Defense	방어
+T1061	Vitality	활력
+T1062	Character	캐릭터
+T1063	Experience	경험치
+T1069	Wh = Feats	흰색 = 특기
+T1070	Bl = Powers	파란색 = 능력
+T1073	Accept	수락
+T1074	Remaining Powers	남은 능력
+T1075	This is the corpse of Crattis Yurkal, the Twi'lek who ran the droid shop on Dantooine. The Sith must have captured him during the attack on the Jedi enclave and then dumped him here to die from his injuries.	단투인에서 드로이드 상점을 운영하던 트와일렉, 크래티스 유르칼의 시체입니다. 시스가 제다이 은거지를 습격할 때 그를 붙잡아 갔다가, 부상으로 죽도록 이곳에 버린 듯합니다.
+T1098	Passive	수동
+T1099	Close Follow	근접 추종
+T1109	The character will use their currently equipped weapon in combat. Characters with Force powers will use them appropriately. Characters will not use special items such as shields or medpacs. Droids will not use droid utility items.	캐릭터가 현재 장비한 무기로 전투합니다. 포스 능력이 있는 캐릭터는 이를 적절히 사용합니다. 방어막이나 메드팩 같은 특수 아이템은 사용하지 않으며, 드로이드는 드로이드 다용도 장치를 사용하지 않습니다.
+T1110	Character will only used ranged weapons.	원거리 무기만 사용합니다.
+T1111	The character will only use melee weapons.	근접 무기만 사용합니다.
+T1113	Whenever possible the character will use Force powers and med kits to heal party members that are below 50% in vitality points. Otherwise the character behaves in the same manner as the 'Default attack' setting.	가능하면 이 캐릭터는 체력이 50% 미만인 파티원을 포스 능력과 메디킷으로 치료합니다. 그 외에는 '기본 공격' 설정과 같은 방식으로 행동합니다.
+T1115	The character will do nothing but basic following of the leader, it will not attack or heal.	이 캐릭터는 리더를 따라다니기만 할 뿐 공격도 치료도 하지 않습니다.
+T1118	Melee attack	근접 공격
+T1122	No Script	스크립트 없음
+T1317	Standard Feats	기본 특기
+T1366	Moderate	보통
+T1369	Overpowering	압도적
+T1394	Mines	지뢰
+T1398	Mind Effect	정신 효과
+T1399	Electricity	전기
+T1453	<CUSTOM0> has Damage Immunity,  <CUSTOM1> point(s) of<CUSTOM2> absorbed	<CUSTOM0>에게 피해 면역 효과가 있어 <CUSTOM1>점의 <CUSTOM2> 피해를 흡수했습니다
+T1462	Detect Mode Activated (Run Disabled)	탐지 모드 켬(달리기 불가)
+T1463	Detect Mode Deactivated (Run Enabled)	탐지 모드 끔(달리기 가능)
+T1465	Stealth Mode Deactivated (Run Enabled)	은신 모드 끔(달리기 가능)
+T1467	Guard Stance Mode Deactivated	경계 자세 모드 끔
+T1469	Item dropped	아이템 버림
+T1474	Weapon Ineffective!	무기가 통하지 않습니다!
+T1517	This mine appears to be a: <CUSTOM0>	이 지뢰의 종류: <CUSTOM0>
+T1518	Difficulty Level: <CUSTOM0>	난이도: <CUSTOM0>
+T1550	Kolto Station Main Ambient	콜토 시설 주변 소리
+T1551	Underwater Ambient	수중 주변 소리
+T1555	The death sound of a turret	터렛의 파괴음
+T1562	Done	완료
+T1563	Messages	메시지
+T1565	Party	파티
+T1577	Demo Kolto	데모 콜토
+T1583	Movies	동영상
+T1586	New Game	새 게임
+T5471	War Droid Mark II	전투 드로이드 마크 II
+T5602	Red Rakatan	붉은 라카타
+T5630	The common Badger is a small but fierce mammal. Its strong forelimbs are armed with long claws, used for both digging and self-defense.	흔한 오소리는 작지만 사나운 포유류입니다. 튼튼한 앞다리에 달린 긴 발톱으로 땅을 파고 자신을 방어합니다.
+T5634	Zabrak Combat Suit	자브라크 전투복
+T5636	Echani Light Armor	에차니 경갑
+T5638	Cinnagar Weave Armor	시나가르 직조 갑옷
+T5639	A complex organic weave protects this armored suit from extremes in temperature. Armor similar to it proved decisive in defending Cinnagar from the Sith under Naga Sadow.	복잡한 유기 직조 구조가 이 갑옷을 극한의 온도로부터 보호한다. 이와 비슷한 갑옷은 나가 사도우가 이끄는 시스로부터 시나가르를 방어하는 데 결정적이었다.
+T5642	Darth Bandon's Fiber Armor	다스 밴던의 섬유 갑옷
+T5646	Heavy Combat Suit	중형 전투복
+T5650	Zabrak Battle Armor	자브라크 전투 갑옷
+T5654	Reinforced Fiber Armor	강화 섬유 갑옷
+T5658	Eriadu Prototype Armor	에리아두 시제품 갑옷
+T5659	Special:\nUpgradeable, Armor\n\nThis armor combines good protection and easy movement to create an impression of competence about the owner, but Eriadu has delayed general production pending further tests.	특수:\n업그레이드 가능, 방어구\n\n뛰어난 방어력과 쉬운 움직임을 결합해 착용자가 유능하다는 인상을 주는 갑옷이지만, 에리아두는 추가 시험이 끝날 때까지 일반 생산을 미루고 있다.
+T5661	Special:\nUpgradeable, Armor\n\nThis armor combines good protection and easy movement to allow even a novice to fight like a seasoned veteran, but Eriadu has delayed general production pending further tests.	특수:\n업그레이드 가능, 방어구\n\n뛰어난 방어력과 쉬운 움직임을 결합해 초보자도 노련한 베테랑처럼 싸울 수 있게 해주는 갑옷이지만, 에리아두는 추가 시험이 끝날 때까지 일반 생산을 미루고 있다.
+T5662	Military Suit	군용 전투복
+T5666	Cinnagar War Suit	시나가르 전쟁복
+T5670	Arkanian Bond Armor	아르카니아 접합 갑옷
+T5671	Ancient Arkanians pioneered many unique alloys that lose heat at a very slow rate, producing armor that is very resistant to sudden changes in temperature.	고대 아르카니아인들은 열을 아주 천천히 잃는 여러 독특한 합금을 개척했고, 그 결과 급격한 온도 변화에 매우 강한 갑옷이 만들어졌다.
+T5672	Exar Kun's Light Battle Suit	엑사 쿤의 경량 전투복
+T5673	Attributed to Exar Kun, this armor may well have been worn by the Dark Lord prior to his defeat forty years ago. He was rarely without considerable, yet flexible, personal armor.	엑사 쿤의 것으로 전해지는 이 갑옷은 40년 전 패배하기 전에 암흑 군주가 입었던 것일지도 모른다. 그는 두툼하면서도 유연한 개인 갑옷 없이는 거의 나서지 않았다.
+T5674	Davik's War Suit	다빅의 전쟁복
+T5675	Davik spent lavishly on his safety, and many a bounty hunter ended up dead in the streets for underestimating both his will to live and the protective qualities of his armor.\n	다빅은 자신의 안전에 아낌없이 돈을 썼고, 그의 생존 의지와 갑옷의 방어력을 모두 얕잡아 본 수많은 현상금 사냥꾼들이 거리에서 죽어 나갔다.\n
+T5678	Light Battle Armor	경량 전투 갑옷
+T5682	Powered Light Battle Armor	동력 경량 전투 갑옷
+T5686	Krath Holy Battle Suit	크라스 성전 전투복
+T5688	Jamoh Hogra's Battle Armor	자모 호그라의 전투 갑옷
+T5690	Battle Armor	전투 갑옷
+T5693	The micro-hydraulics of this armor provides the operator with both protection and strength enhancement. It is rare outside of professional mercenaries and soldiers.	이 갑옷의 마이크로 유압장치는 착용자에게 방어력과 근력 강화를 동시에 제공한다. 전문 용병이나 군인이 아니면 보기 드물다.
+T5694	Cinnagar Plate Armor	시나가르 판금 갑옷
+T5695	While much time was spent on the appearance, this armor is still meant for the personal guards of dignitaries, and is therefore highly effective against many forms of attack.	외관에 많은 공을 들였지만, 이 갑옷은 여전히 고위 인사의 개인 경호원용이므로 여러 형태의 공격에 매우 효과적이다.
+T5696	Mandalorian Armor	만달로리안 갑옷
+T5697	Mandalorians are among the most feared combatants in the galaxy, and the quality of their gear may be why. Even the lowliest warrior is a threat in such protective armor.	만달로리안은 은하에서 가장 두려운 전투 종족 중 하나이며, 그들 장비의 품질이 그 이유일지도 모른다. 이런 갑옷을 입으면 가장 하급 전사조차도 위협적이다.
+T5698	Calo Nord's Battle Armor	칼로 노드의 전투 갑옷
+T5702	Verpine Zal Alloy Mesh	베르핀 잘 합금 메시
+T5704	Heavy Battle Armor	중형 전투 갑옷
+T5705	This is the heaviest armor available for the soldier that requires maximum protection from direct damage. Some consider the fit claustrophobic, but that's the tradeoff for safety.	직접 피해로부터 최대한의 방어가 필요한 병사에게 제공되는 가장 무거운 갑옷이다. 폐쇄공포증을 느끼는 이도 있지만, 안전의 대가라고 할 수 있다.
+T5706	Durasteel Heavy Armor	듀라스틸 중갑
+T5707	Battle armor production is thriving on Bonadan as the Republic recovers from war. This model's thinner skin of durasteel reduces weight, but still restricts movement somewhat.	공화국이 전쟁에서 회복하면서 보나단에서는 전투 갑옷 생산이 활발하다. 이 모델은 듀라스틸의 얇은 외피로 무게를 줄였지만 여전히 움직임이 다소 제한된다.
+T5710	Mandalorian Heavy Armor	만달로리안 중갑
+T5713	Special:\nUpgradeable, Armor\n\nAided by custom armor like this, Jurgan Kalta had no combat equal, so his enemies tried more exotic attacks. It was a gaxxan brain-slug left on a pillow that proved his undoing.	특수:\n업그레이드 가능, 방어구\n\n이와 같은 맞춤 갑옷의 도움으로 저간 칼타는 전투에서 맞수가 없었고, 그러자 적들은 더 특이한 공격을 시도했다. 베개에 놓인 가잔 뇌 벌레가 그의 파멸을 불렀다.
+T5716	Cassus Fett's Battle Armor	카서스 펫의 전투 갑옷
+T5717	Special:\nUpgradeable, Armor\n\nThe armor of Cassus Fett, the most wanted man in known space. Famous for killing the captain of a flagship Republic frigate at the Battle of Jaga's Cluster, he is presumed dead.	특수:\n업그레이드 가능, 방어구\n\n알려진 우주에서 가장 수배가 심한 남자 카서스 펫의 갑옷이다. 자가 성단 전투에서 공화국 주력 호위함의 함장을 사살한 것으로 유명한 그는 사망한 것으로 추정된다.
+T5733	A shot of this enhancer provides a temporary boost in the Strength of the user. The effect wears off after a short time, and side effects are considered minimal.	이 강화제 한 방이 사용자의 힘을 일시적으로 높여 준다. 효과는 짧은 시간 뒤 사라지며 부작용은 미미한 것으로 여겨진다.
+T5735	A shot of this enhancer provides a temporary boost in the Dexterity of the user. The effect wears off after a short time, and side effects are considered minimal.	이 강화제 한 방이 사용자의 민첩을 일시적으로 높여 준다. 효과는 짧은 시간 뒤 사라지며 부작용은 미미한 것으로 여겨진다.
+T5737	A shot of this enhancer provides a temporary boost in the Constitution of the user. The effect wears off after a short time, and side effects are considered minimal.	이 강화제 한 방이 사용자의 건강을 일시적으로 높여 준다. 효과는 짧은 시간 뒤 사라지며 부작용은 미미한 것으로 여겨진다.
+T5742	Verpine Cardio-Regulator	베르핀 심박 조절기
+T5743	This device regulates the body in distress with emergency fortitude support for the wearer. It functions so well that some wonder how many "bodies in distress" the Verpine tested.	이 장치는 위기에 처한 몸을 조절하며 착용자에게 비상 강인함을 지원한다. 성능이 워낙 좋아서, 베르핀이 시험한 '위기에 처한 몸'이 과연 몇 구였는지 궁금해하는 이들도 있다.
+T5746	Advanced Adrenaline Amplifier	고급 아드레날린 증폭기
+T5750	Sound Dampening Stealth Unit	소음 억제 스텔스 장치
+T5751	This Republic unit improves on the basic Stealth Mode field by dampening all sound that the user might make. Opponents must make an Awareness check versus user Stealth skill +2 or remain unaware of them. The user must have paid points into the Stealth skill to gain the use of Stealth Mode. Combat disrupts the field, but mundane tasks do not.	공화국의 이 장치는 사용자가 내는 모든 소리를 억제하여 기본 스텔스 모드 장을 개선한 것이다. 상대는 인지력 판정에서 사용자의 은신 기술 +2를 넘어야 하며, 그렇지 못하면 사용자를 알아채지 못한다. 스텔스 모드를 사용하려면 은신 기술에 포인트를 투자해야 한다. 전투를 하면 장이 교란되지만 일상적인 행동은 그렇지 않다.
+T5752	Advanced Stealth Unit	고급 스텔스 장치
+T5754	Eriadu Stealth Unit	에리아두 스텔스 장치
+T5757	Galduran's name was something of a liability after he became infamous for running an unsanctioned smuggling ring within Hutt space. Eventually cornered, he had to pawn even his personal items to avoid being the last Calrissian. The user must have basic knowledge of Demolitions and Security (paid points into the skills) to gain the respective benefits from this item.	갈두란의 이름은 헛 영역 안에서 비인가 밀수 조직을 운영한 악명 때문에 일종의 걸림돌이 되었다. 결국 궁지에 몰려 마지막 칼리시안이 되지 않으려고 개인 물품까지 전당포에 맡겨야 했다. 이 아이템의 각 효과를 얻으려면 사용자가 폭파와 보안에 대한 기본 지식(해당 기술에 점수를 투자함)이 있어야 한다.
+T5761	This stimulant enables the user to better absorb damage and focuses the mind on the fight, improving the ability to hit. The effect wears off after a short time.	이 각성제는 사용자가 피해를 더 잘 흡수하게 하고 정신을 전투에 집중시켜 명중 능력을 높인다. 효과는 짧은 시간 뒤 사라진다.
+T5763	This stimulant sends a boost of adrenaline through the body, allowing the user to move much quicker than normal. The effect wears off after a short time with minimal side effects.	이 각성제는 몸 전체에 아드레날린을 쏟아 내 사용자가 평소보다 훨씬 빠르게 움직이게 한다. 효과는 짧은 시간 뒤 사라지며 부작용은 미미하다.
+T5765	This convenient collar light frees up the user's hands from having to carry a glow rod or similar device.	이 편리한 목깃 조명 덕분에 사용자는 글로 로드 같은 기구를 손에 들고 다닐 필요가 없다.
+T5775	Computer Probe	컴퓨터 탐침
+T5777	Universal Computer Interface	범용 컴퓨터 인터페이스
+T5778	Like the basic unit, this retractable probe allows droid access to the higher programming functions of any computer terminal, though better interface adapters make it more effective.	기본형과 마찬가지로 이 접이식 탐침은 드로이드가 모든 컴퓨터 단말기의 상위 프로그래밍 기능에 접근할 수 있게 해주며, 인터페이스 어댑터가 더 좋아 효과가 높다.
+T5779	Advanced Computer Tool	고급 컴퓨터 도구
+T5781	Droid Heavy Plating Type 1	드로이드 중장갑 1형
+T5782	Originally used on starship hulls, durasteel is the best protection available for droids. This particular variant of the alloy is the standard for mass-production heavy combat droids.	원래 우주선 선체에 사용되던 듀라스틸은 드로이드에게 가장 좋은 방어재다. 이 합금의 변형은 대량 생산되는 중무장 전투 드로이드의 표준이다.
+T5783	Droid Heavy Plating Type 2	드로이드 중장갑 2형
+T5785	Droid Heavy Plating Type 3	드로이드 중장갑 3형
+T5786	The heaviest protection available, this type of plating is uncommon due to the cost involved in production. It is best suited to specialized assassin or assault droids, though such units are highly regulated.	현존하는 가장 무거운 방어재로, 생산 비용 때문에 흔치 않다. 특수 암살 드로이드나 돌격 드로이드에 가장 적합하지만, 그런 기체는 엄격히 규제된다.
+T5787	Droid Light Plating Type 1	드로이드 경장갑 1형
+T5789	Droid Light Plating Type 2	드로이드 경장갑 2형
+T5790	Though more for the factory floor, plating of this type is seeing more general use. Light but effective, this upgrade can mean the difference between repair and replacement if a droid comes to harm.	공장 작업용에 더 가깝지만, 이 유형의 장갑은 점점 일반적으로 쓰이고 있다. 가볍지만 효과적이며, 드로이드가 손상되었을 때 수리로 끝날지 교체해야 할지를 가를 수 있다.
+T5791	Droid Light Plating Type 3	드로이드 경장갑 3형
+T5793	Droid Medium Plating Type 1	드로이드 중형 장갑 1형
+T5794	Developed by engineer Hoot Calin, this plating relies more on deflecting angles than exotic alloys. Cost can be prohibitive, though this is the most affordable model of the type.	기술자 후트 칼린이 개발한 이 장갑은 특이한 합금보다는 굴절 각도에 의존한다. 비용이 부담스러울 수 있지만, 이 유형 중에서는 가장 저렴한 모델이다.
+T5795	Droid Medium Plating Type 2	드로이드 중형 장갑 2형
+T5797	Droid Medium Plating Type 3	드로이드 중형 장갑 3형
+T5798	To solidify its place in the market, Calin Industries introduced this specialty variant of their medium plating system. Only heavy plating protects better, though the cost is prohibitive for some.	시장에서의 입지를 굳히기 위해 칼린 인더스트리는 중형 장갑 시스템의 특수 변형을 선보였다. 방어력은 중장갑만이 더 낫지만, 비용이 부담스러운 이들도 있다.
+T5799	Droid Motion Sensors Type 1	드로이드 동작 감지기 1형
+T5802	This sensor package greatly enhances droid vision, increasing the likelihood of detecting creatures hidden by stealth fields. This model is marketed mainly to manufacturers of sentry and combat droids.	이 센서 패키지는 드로이드의 시각을 크게 향상시켜 스텔스 장으로 숨은 생물을 탐지할 확률을 높여준다. 주로 경비 및 전투 드로이드 제조사를 대상으로 판매된다.
+T5803	Droid Motion Sensors Type 3	드로이드 동작 감지기 3형
+T5811	Security Interface Tool	보안 인터페이스 도구
+T5813	Security Domination Interface	보안 지배 인터페이스
+T5814	Modified on the aftermarket, this Toshan Gant security breaker is the best available. A droid must have basic Security software (paid points into the skill) to benefit from this item.	시중에서 개조한 이 토샨 갠트 보안 해제기는 구할 수 있는 최고의 제품이다. 이 아이템의 효과를 얻으려면 드로이드가 기본 보안 소프트웨어(보안 기술에 포인트 투자)를 갖추어야 한다.
+T5815	Security Decryption Interface	보안 해독 인터페이스
+T5817	Energy Shield Level 1	에너지 방어막 1단계
+T5818	Deflection: Energy, Electrical 20pts\n\nDuration: 200 seconds,\nor max damage taken\n\nCharges: Using this item consumes one charge. This item is automatically discarded after all available charges are consumed. Items that have charges do not stack in inventory.\n\nThis is a basic model energy shield universally equippable on most droids. The power drain is significant when they are activated, however, and they must be replaced regularly.	방어: 에너지, 전기 20점\n\n지속 시간: 200초,\n또는 최대 피해 흡수 시까지\n\n충전: 이 아이템을 사용하면 충전 1회가 소모된다. 모든 충전이 소모되면 이 아이템은 자동으로 폐기된다. 충전이 있는 아이템은 인벤토리에서 겹쳐지지 않는다.\n\n대부분의 드로이드에 범용으로 장착할 수 있는 기본형 에너지 방어막이다. 작동 시 전력 소모가 크므로 정기적으로 교체해야 한다.
+T5819	Energy Shield Level 2	에너지 방어막 2단계
+T5821	Energy Shield Level 3	에너지 방어막 3단계
+T5822	Deflection: Energy, Electrical 50pts\n\nDuration: 200 seconds,\nor max damage taken\n\nCharges: Using this item consumes one charge. This item is automatically discarded after all available charges are consumed. Items that have charges do not stack in inventory.\n\nThis sophisticated item is designed for top quality combat droids, and produces superior protection for any droid with the necessary software to install it. The power drain is significant when they are equipped and activated, however, and they must be replaced regularly.	방어: 에너지, 전기 50점\n\n지속 시간: 200초,\n또는 최대 피해 흡수 시까지\n\n충전: 이 아이템을 사용하면 충전 1회가 소모된다. 모든 충전이 소모되면 이 아이템은 자동으로 폐기된다. 충전이 있는 아이템은 인벤토리에서 겹쳐지지 않는다.\n\n최고급 전투 드로이드를 위해 설계된 정교한 장비로, 설치에 필요한 소프트웨어를 갖춘 모든 드로이드에게 우수한 방어력을 제공한다. 장착 후 작동 시 전력 소모가 크므로 정기적으로 교체해야 한다.
+T5823	Stealth Field Generator	스텔스 장 발생기
+T5826	Deflection: Energy, Sonic, Cold, Heat, Electrical 20pts total\n\nDuration: 200 seconds,\nor max damage taken\n\nCharges: Using this item consumes one charge. This item is automatically discarded after all available charges are consumed. Items that have charges do not stack in inventory.\n\nInitially designed to resist the harsh conditions of factory floors, these shields provide a droid with basic protection against a broad array of effects. The power drain is significant when they are equipped and activated, however, and they must be replaced regularly.	방어: 에너지, 음파, 냉기, 열, 전기 합계 20점\n\n지속 시간: 200초,\n또는 최대 피해 흡수 시까지\n\n충전: 이 아이템을 사용하면 충전 1회가 소모된다. 모든 충전이 소모되면 이 아이템은 자동으로 폐기된다. 충전이 있는 아이템은 인벤토리에서 겹쳐지지 않는다.\n\n원래 공장 바닥의 가혹한 환경을 견디도록 설계된 방어막으로, 드로이드에게 다양한 효과에 대한 기본 방어를 제공한다. 장착 후 작동 시 전력 소모가 크므로 정기적으로 교체해야 한다.
+T5827	Environment Shield Level 2	환경 방어막 2단계
+T5829	Environment Shield Level 3	환경 방어막 3단계
+T5830	Deflection: Energy, Sonic, Cold, Heat, Electrical 50pts total\n\nDuration: 200 seconds,\nor max damage taken\n\nCharges: Using this item consumes one charge. This item is automatically discarded after all available charges are consumed. Items that have charges do not stack in inventory.\n\nThis variant of environmental shielding is designed for frontline combat droids. It provides broad protection against many effects, but the power drain is significant when it is equipped and activated, and it must be replaced regularly.	방어: 에너지, 음파, 냉기, 열기, 전기 총 50\n\n지속 시간: 200초\n또는 최대 피해량 흡수 시까지\n\n충전: 이 아이템을 사용하면 충전이 1 소모된다. 모든 충전이 소모되면 아이템은 자동으로 폐기된다. 충전이 있는 아이템은 인벤토리에서 중첩되지 않는다.\n\n최전선 전투 드로이드를 위해 설계된 환경 방어막 변형이다. 다양한 효과에 폭넓게 대응하지만, 장착하고 작동시키면 전력 소모가 상당하며 주기적으로 교체해야 한다.
+T5831	Droid Sonic Sensors Type 1	드로이드 음파 센서 1형
+T5839	Droid Search Scope Type 2	드로이드 탐색 조준경 2형
+T5843	Basic Targeting Computer	기본 조준 컴퓨터
+T5845	Superior Targeting Computer	상급 조준 컴퓨터
+T5846	Meant for droids that see regular combat, this targeting unit improves on the basic model and greatly increases battlefield performance.	정기적으로 전투에 투입되는 드로이드를 위한 제품으로, 기본 모델을 개선하여 전장에서의 성능을 크게 높여준다.
+T5847	Advanced Targeting Computer	고급 조준 컴퓨터
+T5850	Damage: None\n\nOn Hit:\nStun, 100% for 9sec\n\nSave: DC15 to negate stun\n\nRange: Medium\n\nCharges: Using this item consumes one charge. This item is automatically discarded after all available charges are consumed. Items that have charges do not stack in inventory.\n\nQuellegh Industrial is becoming the standard in publicly traded non-lethal droid-mounted weapons. Company officials credit aggressive marketing towards any despot with credits.	피해: 없음\n\n명중 시:\n기절, 100% 확률로 9초\n\n내성: 난이도 15로 기절 무효\n\n사거리: 중거리\n\n충전: 이 아이템을 사용하면 충전이 1 소모된다. 모든 충전이 소모되면 아이템은 자동으로 폐기된다. 충전이 있는 아이템은 인벤토리에서 중첩되지 않는다.\n\n퀠레그 인더스트리얼은 상장 기업이 만드는 드로이드 장착형 비살상 무기의 표준으로 자리 잡고 있다. 회사 관계자들은 크레딧이 있는 독재자라면 누구에게나 공격적으로 마케팅한 덕이라고 말한다.
+T5851	Advanced Stun Ray	고급 기절 광선
+T5854	Damage: Ion, 20pts\n\nRange: Medium\n\nCharges: Using this item consumes one charge. This item is automatically discarded after all available charges are consumed. Items that have charges do not stack in inventory.\n\nDesigned for Republic forces, these devices allow a droid to potentially devastate opponent droids or the personal shielding of an enemy, though the energy drain is quite large.	피해: 이온, 20\n\n사거리: 중거리\n\n충전: 이 아이템을 사용하면 충전이 1 소모된다. 모든 충전이 소모되면 아이템은 자동으로 폐기된다. 충전이 있는 아이템은 인벤토리에서 중첩되지 않는다.\n\n공화국군을 위해 설계된 이 장치를 사용하면 드로이드가 적 드로이드나 적의 개인 방어막에 큰 타격을 줄 수 있지만, 에너지 소모가 매우 크다.
+T5855	Advanced Shield Disruptor	고급 방어막 교란기
+T5858	This is a simple, yet effective, upgrade for any droid. A thin film of oil across the path of the enemy can slow their progress, allowing allies to retreat or engage them at range.	모든 드로이드에게 단순하지만 효과적인 업그레이드다. 적의 진로에 얇은 기름막을 깔면 진군 속도를 늦춰 아군이 후퇴하거나 원거리에서 교전할 수 있다.
+T5859	Flame Thrower	화염방사기
+T5861	Advanced Flame Thrower	고급 화염방사기
+T5862	Damage: Heat, 60pts\n\nOn Hit:\nHorror, 100% for 3sec\n\nSpecial: Targets 7th level and up ignore horror effect\n\nSave:\nDC20 for  half damage\n\nRange: Short\n\nCharges: Using this item consumes one charge. This item is automatically discarded after all available charges are consumed. Items that have charges do not stack in inventory.\n\nIntended as a combat upgrade and not generally avaliable to the public, this droid-mounted weapon can inflict a great deal of damage over a broad area. It is widely used by Republic forces.	피해: 열기, 60\n\n명중 시:\n공포, 100% 확률로 3초\n\n특수: 7레벨 이상의 대상은 공포 효과 무시\n\n내성:\n난이도 20으로 피해 절반\n\n사거리: 단거리\n\n충전: 이 아이템을 사용하면 충전이 1 소모된다. 모든 충전이 소모되면 아이템은 자동으로 폐기된다. 충전이 있는 아이템은 인벤토리에서 중첩되지 않는다.\n\n전투용 업그레이드로 만들어져 일반에 널리 공급되지 않는 이 드로이드 장착형 무기는 넓은 범위에 막대한 피해를 줄 수 있다. 공화국군이 널리 사용한다.
+T5863	Carbonite Projector	카보나이트 투사기
+T5865	Carbonite Projector Mark II	카보나이트 투사기 마크 II
+T5866	Damage: Cold, 40pts\n\nOn Hit:\nParalyze, 100% for 15sec\n\nSave:\nDC20 for half damage,\nparalyze reduced to 9sec\n\nRange: Medium\n\nCharges: Using this item consumes one charge. This item is automatically discarded after all available charges are consumed. Items that have charges do not stack in inventory.\n\nLike the basic model, this weapon uses a carbonite freezing technique to super-cool synthetic compounds hurled at a target, though more efficient projectors make it far more effective.	피해: 냉기, 40\n\n명중 시:\n마비, 100% 확률로 15초\n\n내성:\n난이도 20으로 피해 절반,\n마비 9초로 감소\n\n사거리: 중거리\n\n충전: 이 아이템을 사용하면 충전이 1 소모된다. 모든 충전이 소모되면 아이템은 자동으로 폐기된다. 충전이 있는 아이템은 인벤토리에서 중첩되지 않는다.\n\n기본 모델처럼 카보나이트 냉동 기술로 표적에 쏘아 보내는 합성 화합물을 초저온으로 냉각시키지만, 더 효율적인 투사기 덕분에 훨씬 효과적이다.
+T5867	Gravity Generator	중력 발생기
+T5869	Adv. Gravity Generator	고급 중력 발생기
+T5870	Damage: None\n\nOn Hit:\nSlowed, 100% for 9sec\n\nSave: DC20 to negate slow\n\nCharges: Using this item consumes one charge. This item is automatically discarded after all available charges are consumed. Items that have charges do not stack in inventory.\n\nThis device creates a more powerful gravity swell than the basic unit due to an unregulated energy governor. The use of such items is discouraged because of concern over environmental effects.	피해: 없음\n\n명중 시:\n감속, 100% 확률로 9초\n\n내성: 난이도 20으로 감속 무효\n\n충전: 이 아이템을 사용하면 충전이 1 소모된다. 모든 충전이 소모되면 아이템은 자동으로 폐기된다. 충전이 있는 아이템은 인벤토리에서 중첩되지 않는다.\n\n에너지 조절기가 규제되지 않아 기본 장치보다 더 강력한 중력 팽창을 일으킨다. 환경에 미칠 영향이 우려되어 이런 아이템의 사용은 권장되지 않는다.
+T5874	Deflection: Energy, Sonic, Electrical 30pts total\n\nDuration: 200 seconds,\nor max damage taken\n\nCharges: Using this item consumes one charge. This item is automatically discarded after all available charges are consumed. Items that have charges do not stack in inventory.\n\nThe Sith have made many improvements to personal forearm shielding, much to the dismay of the Jedi. Though efficient, the unit must be replaced often as it burns out when repeatedly activated.	방어: 에너지, 음파, 전기 총 30\n\n지속 시간: 200초\n또는 최대 피해량 흡수 시까지\n\n충전: 이 아이템을 사용하면 충전이 1 소모된다. 모든 충전이 소모되면 아이템은 자동으로 폐기된다. 충전이 있는 아이템은 인벤토리에서 중첩되지 않는다.\n\n시스는 제다이가 질색하는 가운데 개인용 팔 방어막을 여러 면에서 개선했다. 효율적이지만, 반복 작동하면 타버리기 때문에 자주 교체해야 한다.
+T5886	Deflection: Energy, Electrical 100pts\n\nDuration: 200 seconds,\nor max damage taken\n\nCharges: Using this item consumes one charge. This item is automatically discarded after all available charges are consumed. Items that have charges do not stack in inventory.\n\nYusanis sponsored many of the advances the Echani people are known for. Produced in his honor, these forearm shields are unmatched on the battlefield. The unit must be replaced when the maximum number of activations is depleted.	방어: 에너지, 전기 100\n\n지속 시간: 200초\n또는 최대 피해량 흡수 시까지\n\n충전: 이 아이템을 사용하면 충전이 1 소모된다. 모든 충전이 소모되면 아이템은 자동으로 폐기된다. 충전이 있는 아이템은 인벤토리에서 중첩되지 않는다.\n\n유사니스는 에차니인이 자랑하는 수많은 발전의 후원자였다. 그를 기려 제작된 이 팔 방어막은 전장에서 견줄 것이 없다. 최대 작동 횟수를 소진하면 장치를 교체해야 한다.
+T5891	This device creates a holo-image of the user that can be used to mislead attackers or observers. A camouflage field hides the user while the image is in use, allowing him or her to sneak away undetected.	이 장치는 사용자의 홀로 영상을 만들어 공격자나 관찰자를 속이는 데 쓸 수 있다. 영상이 작동하는 동안 위장장이 사용자를 숨겨 들키지 않고 몰래 빠져나가게 해 준다.
+T5893	This unit misdirects opponents by creating 3 holo-projections of the user. A successful attack on one of the projections disrupts energy flow and causes that image to fail.	이 장치는 사용자의 홀로 투영을 3개 만들어 상대를 교란한다. 투영 중 하나를 성공적으로 공격하면 에너지 흐름이 끊겨 그 영상이 사라진다.
+T5895	This unit misdirects opponents by creating 5 holo-projections of the user. A successful attack on one of the projections disrupts energy flow and causes that image to fail.	이 장치는 사용자의 홀로 투영을 5개 만들어 상대를 교란한다. 투영 중 하나를 성공적으로 공격하면 에너지 흐름이 끊겨 그 영상이 사라진다.
+T5897	This inducer from the Verpine R&D labs misdirects opponents with 7 holo-projections of the user. It's a great advantage in combat, even if images fail when successfully attacked.	버파인 연구개발 연구소에서 만든 이 유도 장치는 사용자의 홀로 투영 7개로 상대를 교란한다. 공격을 받으면 영상이 사라지긴 해도 전투에서 큰 이점이 된다.
+T5898	Strength Gauntlets	근력 건틀릿
+T5902	Sith Power Gauntlets	시스 동력 건틀릿
+T5904	Stabilizer Gauntlets	안정화 건틀릿
+T5905	These gauntlets are quite stiff, minimizing actions that might interfere with the manipulation of volatile materials. The user must have basic knowledge of Demolitions (paid points into the skill) to benefit from this item.	이 건틀릿은 상당히 뻣뻣해서 휘발성 물질을 다루는 데 방해가 될 수 있는 동작을 최소화한다. 이 아이템의 효과를 얻으려면 사용자는 폭발물 기술에 대한 기본 지식(기술에 포인트 투자)이 있어야 한다.
+T5907	This item uses microbursts of counter-current energy to calm unsteady nerves, increasing accuracy in the handling of volatile materials. The user must have basic knowledge of Demolitions (paid points into the skill) to benefit from this item.	이 장치는 역전류 에너지의 미세한 분출로 불안정한 신경을 진정시켜 휘발성 물질을 다룰 때의 정확도를 높인다. 이 아이템의 효과를 얻으려면 사용자는 폭발물 기술에 대한 기본 지식(기술에 포인트 투자)이 있어야 한다.
+T5909	Tensor-mesh stiffens the forearm for steady handling of volatile materials. The insect-like Verpine don't personally use these items, claiming they merely mimic their own exoskeletons. The user must have basic knowledge of Demolitions (paid points into the skill) to benefit from this item.	텐서 메시가 팔뚝을 단단히 고정시켜 휘발성 물질을 안정적으로 다룰 수 있게 한다. 곤충을 닮은 베르핀은 자신들의 외골격을 흉내 낸 것에 불과하다며 이 장치를 직접 사용하지 않는다. 이 아이템의 효과를 얻으려면 사용자는 폭발물 기술에 대한 기본 지식(기술에 포인트 투자)이 있어야 한다.
+T5911	This is a cheap, handheld light source of limited range.	값싼 휴대용 조명으로, 비추는 범위가 좁습니다.
+T5916	Memory Package	기억 패키지
+T5917	This implant stimulates the brain, effectively increasing the user's capacity for intelligent thought, all at a price cheaper than a trip to the libraries of Coruscant.	이 이식물은 뇌를 자극해 사용자의 지적 사고 능력을 효과적으로 높이는데, 코루산트의 도서관에 다녀오는 비용보다 저렴하다.
+T5919	This implant releases synthetic versions of the natural stimulants produced by the body, temporarily boosting the user's stamina.	이 임플란트는 몸이 만들어 내는 천연 각성 물질의 합성 버전을 분비해 사용자의 지구력을 일시적으로 높인다.
+T5922	Retinal Combat Implant	망막 전투 이식물
+T5924	Nerve Enhancement Package	신경 강화 패키지
+T5927	This implant bolsters the immune system, prompting it to react immediately aggressively toward any virus or bacterium that might have otherwise resulted in a debilitating sickness.	이 임플란트는 면역계를 강화해, 그렇지 않았다면 쇠약성 질병을 일으켰을 바이러스나 세균에 즉시 공격적으로 반응하게 한다.
+T5929	This implant stimulates cardiovascular performance well beyond the user's norm. The Bavakar Medical Research Labs are at the forefront of developmental cybernetics.	이 이식물은 사용자의 보통 수준을 훨씬 뛰어넘도록 심혈관 기능을 자극한다. 바바카르 의학 연구소는 발전하는 사이버네틱스의 최전선에 있다.
+T5930	Bavakar Reflex Enhancement	바바카르 반사 신경 강화
+T5931	Stimulants and energy bursts allow this implant to boost a user's reflexes well beyond normal. The Bavakar Medical Research Labs are at the forefront of developmental cybernetics.	이 이식물은 자극제와 에너지 분출을 이용해 사용자의 반사 신경을 보통 수준 이상으로 끌어올린다. 바바카르 의학 연구소는 발전하는 사이버네틱스의 최전선에 있다.
+T5933	This implant controls a cocktail of synthetic nutrients, encouraging quick thought in the user. The Bavakar Medical Research Labs are at the forefront of developmental cybernetics.	이 이식물은 합성 영양소 혼합물을 조절하여 사용자의 사고 속도를 높인다. 바바카르 의학 연구소는 발전하는 사이버네틱스의 최전선에 있다.
+T5934	Bio-Antidote Package 	생체 해독제 패키지 
+T5937	Restricted:\nnot useable by Wookiees\n\nThese are invaluable tools that increase visual acuity by analyzing light on several frequencies above those of normal sight.	제한:\n우키는 사용할 수 없음\n\n일반 시야보다 높은 여러 주파수의 빛을 분석해 시력을 높여주는, 대단히 귀중한 도구다.
+T5938	Motion Detection Goggles	동작 감지 고글
+T5939	Restricted:\nnot useable by Wookiees\n\nA built-in micro tracking processor means a user wearing these goggles can detect almost any movement.	제한:\n우키는 사용할 수 없음\n\n내장된 초소형 추적 프로세서 덕분에 이 고글을 쓴 사용자는 거의 모든 움직임을 감지할 수 있다.
+T5940	Bothan Perception Visor	보탄 인지 바이저
+T5942	Verpine Ocular Enhancer	베르핀 안구 강화기
+T5943	Restricted:\nnot useable by Wookiees\n\nThe Verpine only manufacture this product for export, having no need of it themselves. They have highly evolved sight, a quality they smugly say the visors mimic but do not exceed.	제한:\n우키는 사용할 수 없음\n\n베르핀은 이 제품을 직접 쓸 필요가 없어서 수출용으로만 제조한다. 그들은 고도로 진화한 시력을 가졌고, 이 바이저는 그것을 흉내 낼 뿐 능가하지는 못한다고 우쭐대며 말한다.
+T5946	Vacuum Mask	진공 마스크
+T5950	Aural Amplifier	청각 증폭기
+T5951	Restricted:\nnot useable by Wookiees\n\nWith this item, Durkish Corporation abandoned visual detection in favor of aural, citing that most creatures breathe, and even camouflage fields can't blend the sound of that away.	제한:\n우키는 사용할 수 없음\n\n더키시 사는 이 제품으로 시각 탐지 대신 청각 탐지를 택했다. 대부분의 생물은 숨을 쉬고, 스텔스 장으로도 그 소리까지 감출 수는 없기 때문이라는 이유에서다.
+T5954	Neural Band	신경 밴드
+T5957	Restricted:\nnot useable by Wookiees\n\nNot subject to Republic regulations, the Verpine increased neural band effectiveness with brute electrical force. The market is there, but long-term effects on users are unknown.	제한:\n우키는 사용할 수 없음\n\n공화국의 규제를 받지 않는 베르핀은 강한 전기 자극으로 신경 밴드의 효과를 높였다. 시장은 있지만 사용자에게 미치는 장기적 영향은 알려지지 않았다.
+T5958	Breath Mask	호흡 마스크
+T5961	Restricted:\nnot useable by Wookiees\n\nThis "royal band" is attributed to Empress Teta, a warrior leader of Cinnagar. She was instrumental in defeating the Sith in the Great Hyperspace War over a thousand years ago.	제한:\n우키는 사용할 수 없음\n\n이 "왕실 밴드"는 시나가르의 전사 지도자 테타 여제의 것으로 전해진다. 그녀는 천 년도 더 전에 대하이퍼스페이스 전쟁에서 시스를 물리치는 데 결정적인 역할을 했다.
+T5963	A medpac contains essential equipment for the treatment of wounds. They cannot be used by droids. Basic medpacs heal 10 vitality points + user's skill in Treat Injury.	메드팩에는 상처 치료에 필수적인 장비가 들어 있다. 드로이드는 사용할 수 없다. 기본 메드팩은 활력 10 + 사용자의 부상 치료 기술만큼 회복시킨다.
+T5965	An advanced medpac contains an improved array of equipment for the treatment of wounds. They cannot be used by droids. Advanced medpacs heal 20 vitality points + (2 x user's skill in Treat Injury).	고급 메드팩에는 상처 치료를 위한 개선된 장비가 들어 있다. 드로이드는 사용할 수 없다. 고급 메드팩은 활력 20 + (2 x 사용자의 부상 치료 기술)만큼 회복시킨다.
+T5967	A life support pack contains dermal regenerators and other equipment for the treatment of wounds. They cannot be used by droids. Advanced medpacs heal 30 vitality points + (3 x user's skill in Treat Injury).	생명 유지 팩에는 피부 재생기와 기타 상처 치료 장비가 들어 있다. 드로이드는 사용할 수 없다. 고급 메디팩은 체력 30점 + (3 x 사용자의 부상 치료 기술)을 회복시킨다.
+T5971	This kit contains an array of hypospray injectors filled with a broad chemical mix that quickly overwhelms viral or bacterial infections, effectively curing most known diseases.	이 키트에는 광범위한 화학 혼합물이 든 하이포스프레이 주입기가 갖춰져 있어 바이러스나 세균 감염을 빠르게 제압하며 알려진 대부분의 질병을 효과적으로 치료한다.
+T5977	This advanced tool improves the user's ability to slice computer programs by overwhelming system security with garbage data and standard encryption codes. It is a one-use item.	이 고급 도구는 쓰레기 데이터와 표준 암호 코드로 시스템 보안을 압도해 사용자의 컴퓨터 프로그램 슬라이스 능력을 높여 준다. 일회용 아이템이다.
+T5979	These items are used to record audio logs. They are popular among researchers and politicians.	이 물품은 음성 기록을 남기는 데 쓰인다. 연구자와 정치인들에게 인기가 많다.
+T5985	A wooden stake wrapped in oil-soaked rags that can be ignited to provide a light source.	기름에 적신 천을 감아 불을 붙여 광원으로 쓸 수 있는 나무 말뚝.
+T5987	Flash mines explode in a blast of light and sound that can temporarily blind or deafen, as well as inflict damage. The user must have adequate skill to place them effectively.	섬광 지뢰는 빛과 소리의 폭발로 일시적으로 눈을 멀게 하거나 귀를 멀게 하고 피해도 입힌다. 효과적으로 설치하려면 충분한 기술이 필요하다.
+T5989	When triggered, frag mines spread shrapnel across a wide blast range, inflicting painful physical damage. The user must have adequate skill to place them effectively.	파편 지뢰는 작동하면 넓은 폭발 범위에 파편을 흩뿌려 고통스러운 물리 피해를 입힌다. 효과적으로 설치하려면 충분한 기술이 필요하다.
+T5991	When triggered, laser mines launch a small emitter that inflicts energy damage on a wide area. The user must have adequate skill to place them effectively.	레이저 지뢰는 작동하면 작은 방출기를 쏘아 넓은 지역에 에너지 피해를 입힌다. 효과적으로 설치하려면 충분한 기술이 필요하다.
+T5993	When triggered, gas mines emit a noxious cloud of poisonous neurotoxins, affecting everyone nearby. The user must have adequate skill to place them effectively.	가스 지뢰는 작동하면 유독한 신경독 구름을 내뿜어 주변 모두에게 영향을 준다. 효과적으로 설치하려면 충분한 기술이 필요하다.
+T5995	Damage:\nBludgeoning, 36pts\nSecondary:\nEntangle for 15sec\nArea of Effect: 4m\nRange: Medium\nSave:\nDC25 to negate entangle\n\nThese grenades cover the target area in a gooey bio-adhesive that slows or traps anyone caught within the effect. It quickly degrades, allowing allies to soon pass unhindered.	피해:\n타격, 36점\n보조:\n15초간 속박\n효과 범위: 4m\n사거리: 중거리\n내성 굴림:\n속박 무효화 DC25\n\n이 수류탄은 목표 지역을 끈적한 생체 접착제로 뒤덮어 그 안에 있는 모든 이를 느리게 하거나 가둔다. 접착제는 금방 분해되므로 아군도 곧 방해 없이 지나갈 수 있다.
+T5997	Created initially by Gungis X Weapons, blaster carbine rifles have become very popular in recent years, helped by falling prices due to competition from other companies.	건기스 X 웨폰스가 처음 만든 블래스터 카빈 소총은 다른 회사들과의 경쟁으로 가격이 내려가면서 최근 몇 년 사이 매우 인기를 얻었다.
+T5998	Sith Assault Gun	시스 돌격총
+T5999	This is a modification on the blaster carbine rarely seen outside of Sith-controlled space.	시스가 장악한 우주 밖에서는 거의 볼 수 없는, 블래스터 카빈을 개조한 총이다.
+T6004	Jamoh Hogra's Carbine	자모 호그라의 카빈
+T6014	Arkanian Pistol	아르카니아 권총
+T6015	This is a versatile blaster variant possibly of ancient Arkanian origin. The Arkanians are very proud that such early efforts continue to be prized among collectors and soldiers.	고대 아르카니안에서 유래했을 가능성이 있는 다용도 블래스터 변형이다. 아르카니안은 이런 초기 작품이 수집가와 병사들에게 여전히 귀하게 여겨지는 데 큰 자부심을 느낀다.
+T6017	This blaster is the staple of the Zabrak mercenary, known for deadly accuracy and exceptional damage.	이 블래스터는 치명적인 정확도와 뛰어난 피해량으로 유명한 자브라크 용병의 주력 무기다.
+T6018	Bendak's Blaster	벤댁의 블래스터
+T6026	Sith Sniper Rifle	시스 저격 소총
+T6027	Despite its effectiveness, these modified blaster rifles are not often employed by the Sith. They prefer to engage their enemies up close and personal.	효과적이지만 이 개조 블래스터 소총은 시스가 자주 쓰지 않는다. 그들은 적과 가까이에서 맞붙는 것을 선호한다.
+T6028	Mandalorian Assault Rifle	만달로리안 돌격 소총
+T6029	These weapons are almost overpowered for their size, but the Mandalorians prefer them that way. They do not make a habit of being subtle in their war making.	이 무기는 크기에 비해 지나치게 강력하지만, 만달로리안은 그걸 선호한다. 그들은 전쟁을 할 때 은밀함 같은 건 신경 쓰지 않는다.
+T6030	Zabrak Battle Cannon	자브라크 전투포
+T6031	These weapons are almost beginning to cross the line to light artillery. Armor is generally ineffective against such a weapon, unless it is of the highest quality.	이 무기는 거의 경포의 영역에 발을 들이기 시작했다. 최고급이 아니라면 갑옷은 이런 무기 앞에서 대체로 소용이 없다.
+T6039	The bowcaster is the invention of the Wookiees of Kashyyyk. Also known as a laser crossbow, the bowcaster uses a magnetic accelerator to hurtle an explosive missile at its target.	보우캐스터는 카쉬크의 우키들이 발명한 무기다. 레이저 석궁이라고도 하며, 자기 가속기로 폭발성 투사체를 표적에 쏘아 보낸다.
+T6040	Chuundar's Bowcaster	춘다르의 보우캐스터
+T6041	Chuundar's personal weapon is a bowcaster with some unusual Czerka modifications. Most Wookiees would likely not appreciate such outside influence.	춘다르의 개인 무기는 체르카 사의 특이한 개조가 가해진 보우캐스터다. 대부분의 우키는 이런 외부의 영향을 달가워하지 않을 것이다.
+T6057	Damage: Cold, 24pts\nSecondary:\nParalyzation for 15sec\nArea of Effect: 4m\nRange: Medium\nSave:\nDC15 for half damage, negates paralyzation\n\nA CryoBan grenade releases a supercooled liquid that freezes on contact, causing intense pain and damage to victims caught in the effect.	피해: 냉기, 24점\n보조:\n15초간 마비\n효과 범위: 4m\n사거리: 중거리\n내성 굴림:\n피해 절반, 마비 무효화 DC15\n\n크라이오밴 수류탄은 초냉각 액체를 방출하며, 이는 닿는 즉시 얼어붙어 범위 안의 피해자에게 극심한 고통과 피해를 준다.
+T6062	Echani Ritual Brand	에차니 의식 낙인
+T6063	Echani Firedancers use the double bladed Ritual Brand in a dodging and slicing pattern so graceful it looks more like a dance than combat.	에차니 불꽃 무용수들은 쌍날 의식 낙인을 피하고 베는 동작으로 휘두르는데, 그 우아함이 전투라기보다 춤처럼 보일 정도다.
+T6064	Krath Double Sword	크라스 쌍날검
+T6065	Twisted by the dark side, the Krath favored weapons of fearsome appearance requiring brute strength to wield, and the blades of this weapon are certainly effective, if not elegant.	다크 사이드에 비틀린 크라스는 휘두르는 데 완력이 필요한 무시무시한 모양의 무기를 선호했고, 이 무기의 칼날은 우아하진 않아도 분명 효과적이다.
+T6066	Ajunta Pall's Blade	아준타 폴의 검
+T6067	Held by the Dark Jedi even before he fell to the dark side, this may be one of the few truly personal items owned by Ajunta Pall, and remains as thoroughly corrupted as he.	어둠의 편으로 타락하기 전부터 다크 제다이가 지니고 있던 이 검은 아준타 폴이 소유했던 진정으로 개인적인 몇 안 되는 물건 중 하나로, 그와 마찬가지로 완전히 타락해 있다.
+T6070	Mandalorian Ripper	만달로리안 리퍼
+T6071	A similar weapon belonged to Jigger Wraith, a bounty hunter that plagued the Republic years ago. 37 Mandalorians were executed for being him until sightings declined.	비슷한 무기가 지거 레이스의 것이었다. 그는 수년 전 공화국을 괴롭힌 현상금 사냥꾼이었다. 목격이 줄어들 때까지 만달로리안 37명이 그라는 이유로 처형되었다.
+T6074	Zabrak Disruptor Cannon	자브라크 디스럽터 캐논
+T6075	Zabrak always command respect, especially with the aid of weapons that are even more damaging than already-outlawed standard disruptors. Unlike typical blasters, disruptors ignore most types of personal energy shields.	자브라크는 늘 존경을 받지만, 이미 불법인 표준 디스럽터보다 더 큰 피해를 주는 무기의 도움을 받으면 더욱 그렇다. 일반 블래스터와 달리 디스럽터는 대부분의 개인 에너지 방어막을 무시한다.
+T6077	Damage: Heat, 36pts\nArea of Effect: 4m\nRange: Medium\nSave:\nDC15 for half damage\n\nThese grenades release a quick burst of an incendiary agent that ignites immediately, damaging all enemies within the area of effect.	피해: 열, 36점\n효과 범위: 4m\n사거리: 중거리\n내성 굴림:\n피해 절반 DC15\n\n이 수류탄은 즉시 점화되는 발화제를 순식간에 방출해 효과 범위 안의 모든 적에게 피해를 입힌다.
+T6081	Damage: Piercing, 24pts\nArea of Effect: 4 meters\nRange: Medium\nSave :\nDC15 for half damage\n\nFragmentation grenades are very basic. They explode when thrown, showering the enemy in shrapnel. It's not elegant, but it's definitely effective.	피해: 관통, 24점\n효과 범위: 4미터\n사거리: 중거리\n내성 굴림:\n피해 절반 DC15\n\n파편 수류탄은 매우 기본적인 무기다. 던지면 폭발해 적에게 파편을 퍼붓는다. 우아하지는 않지만 확실히 효과적이다.
+T6085	Bothan Quick Draw	보탄 속사 권총
+T6086	An unconscious opponent is a quiet opponent. This weapon is a Bothan favorite, designed to "create opportunities."	의식을 잃은 상대는 조용한 상대다. 이 무기는 "기회를 만들어내기" 위해 설계된 보탄이 즐겨 쓰는 무기다.
+T6087	Sith Assassin Pistol	시스 암살 권총
+T6088	These weapons are designed to incapacitate so death may be quick or lingered upon as desired. Droids are simply dispatched, as cruelty is best rationed among the living.	이 무기들은 죽음을 빠르게 하든 질질 끌든 원하는 대로 할 수 있도록 상대를 무력화하게 설계되었다. 드로이드는 간단히 처리한다. 잔인함은 살아 있는 이들에게 아껴 쓰는 게 최선이므로.
+T6089	Bothan Needler	보탄 니들러
+T6090	For serious espionage, this is the weapon of choice. Simple ownership can get you arrested in some systems, or invited to dine with royalty, depending on what it helped you learn.	본격적인 첩보 활동에는 이 무기가 제격이다. 어떤 항성계에서는 소지만 해도 체포될 수 있고, 이 무기로 알아낸 정보에 따라서는 왕족과 식사에 초대될 수도 있다.
+T6092	This weapon again increases the firepower available to the foot soldier or mercenary, but it is not for the lightly armored that wish to be quick on their feet.	이 무기는 보병이나 용병이 쓸 수 있는 화력을 다시 한번 높여 주지만, 발이 빨라야 하는 경무장 병사에게는 맞지 않는다.
+T6093	Mandalorian Heavy Repeater	만달로리안 중형 연발총
+T6094	With this weapon, the Mandalorians again demonstrate a complete lack of subtlety. The only thing better than a big blaster apparently, is one that shoots faster.	이 무기로 만달로리안은 섬세함이라고는 전혀 없음을 다시 한번 보여 준다. 큰 블래스터보다 나은 것은 더 빨리 쏘는 큰 블래스터뿐인 모양이다.
+T6098	Arkanian Heavy Pistol	아르카니아 중형 권총
+T6099	Arkanian designs of this kind predated mass acceptance of heavier pistols, but 2000 years later they are still superior performers.	이런 종류의 아르카니아 설계는 더 무거운 권총이 대중적으로 받아들여지기 훨씬 전에 나온 것이지만, 2000년이 지난 지금도 여전히 뛰어난 성능을 자랑한다.
+T6100	Zabrak Tystel Mark III	자브라크 티스텔 마크 III
+T6101	The Zabrak killed many pirates who were attempting to seize shipments of these weapons and then sold them on the black market anyway. It's not a matter of where they end up, but of who gets paid.	자브라크는 이 무기의 운송품을 탈취하려던 해적을 여럿 죽이고 나서 어쨌든 암시장에 팔아넘겼다. 어디로 흘러가느냐가 문제가 아니라 누가 돈을 받느냐가 문제다.
+T6102	Mandalorian Heavy Pistol	만달로리안 중형 권총
+T6103	Mandalorians boast that a shot from one of these pistols can take a starship out of commission. It's an obvious exaggeration, but for safety's sake, most listeners just smile and nod.	만달로리안은 이 권총 한 발이면 우주선도 무력화할 수 있다고 자랑한다. 분명한 과장이지만, 안전을 위해 대부분의 청중은 그저 미소 지으며 고개를 끄덕인다.
+T6104	Special:\nUpgradeable, Ranged\n\nCassus Fett was rarely seen without this adaptable blaster. Famous for killing the captain of a flagship Republic frigate at the Battle of Jaga's Cluster, he is presumed dead.	특수:\n업그레이드 가능, 원거리\n\n카서스 펫은 이 적응력 좋은 블래스터 없이 보이는 일이 드물었다. 자가 성단 전투에서 공화국 주력 호위함의 함장을 사살한 것으로 유명한 그는 사망한 것으로 추정된다.
+T6111	Verpine Prototype Ion Blaster	베르핀 시제품 이온 블래스터
+T6112	Demonstrating this weapon, the insect-like Verpine destroyed legions of droids, doing nothing to quell the public's suspicions of what testing their stun guns must have been like.	곤충을 닮은 베르핀은 이 무기를 시연하며 드로이드 군단을 파괴했지만, 그들의 기절총 시험이 어땠을지에 대한 대중의 의심을 가라앉히는 데는 아무런 도움이 되지 않았다.
+T6114	Damage: Ion, 48pts\nArea of Effect: 4m\nRange: Medium\nSave:\nDC15 for half damage\n\nThese grenades emit an extremely strong burst of energy devastating to any droids or personal shields unfortunate enough to be caught in the effect.	피해: 이온, 48점\n효과 범위: 4m\n사거리: 중거리\n내성 굴림:\n피해 절반 DC15\n\n이 수류탄은 효과 범위에 불운하게 걸린 모든 드로이드나 개인 방어막을 파괴하는 극도로 강력한 에너지 폭발을 방출한다.
+T6117	Bothan Droid Disruptor	보탄 드로이드 교란기
+T6118	Droids can be difficult obstacles for a spy, but these weapons take all the guesswork out of dealing with them. 	드로이드는 스파이에게 까다로운 장애물일 수 있지만, 이 무기들은 드로이드를 상대하는 데 필요한 추측을 모조리 없애준다. 
+T6119	Verpine Droid Disruptor	베르핀 드로이드 교란기
+T6125	Krath War Blade	크라스 전쟁검
+T6126	Twisted by the dark side, the Krath tempered swords with the power of the Force perhaps even before lightsabers became the weapon of the Jedi, both dark and light.	어둠의 힘에 비틀린 크라스는 라이트세이버가 어둠과 빛 양쪽 제다이의 무기가 되기도 전부터 검을 포스의 힘으로 단련했을지도 모른다.
+T6127	Naga Sadow's Poison Blade	나가 사도우의 독검
+T6139	Massassi Battle Staff	마사시 전투봉
+T6140	The Massassi were a proud race altered by the Sith millennia ago, and subsequently exterminated along with Exar Kun. This weapon was the symbol of a proven warrior.	마사시는 수천 년 전 시스에게 변형당했고 이후 엑사 쿤과 함께 말살된 자긍심 높은 종족이었다. 이 무기는 검증된 전사의 상징이었다.
+T6141	Raito's Gaderffii	라이토의 가데르피
+T6142	This may have belonged to a Sand People warrior famous among his kind for killing a young Jedi, but the one tribe that kept the oral history of this event was wiped out long ago.	젊은 제다이를 죽여 같은 종족 사이에서 유명했던 샌드 피플 전사의 것일지도 모르지만, 이 사건의 구전을 간직했던 유일한 부족은 오래전에 멸망했다.
+T6143	Light Repeating Blaster	경량 연발 블래스터
+T6145	Blaster Cannon	블래스터 캐논
+T6146	The blaster cannon is a favorite among those that have become wealthy enough to hire experienced, dangerous crew and might need a way to take them out quick if things go bad.	블래스터 캐논은 경험 많고 위험한 승무원을 고용할 만큼 부유해졌고, 일이 틀어지면 그들을 재빨리 제압할 수단이 필요할지도 모르는 이들이 즐겨 쓴다.
+T6147	Crystal, Rubat	크리스탈, 루뱃
+T6149	Crystal, Damind	크리스탈, 다마인드
+T6151	Crystal, Eralam	크리스탈, 에랄람
+T6153	Crystal, Sapith	크리스탈, 사피스
+T6155	Crystal, Nextor	크리스탈, 넥스터
+T6157	Crystal, Opila	크리스탈, 오필라
+T6159	Crystal, Jenruax	크리스탈, 젠룩스
+T6161	Crystal, Phond	크리스탈, 폰드
+T6163	Crystal, Luxum	크리스탈, 룩섬
+T6165	Crystal, Firkrann	크리스탈, 퍼크란
+T6167	Crystal, Bondar	크리스탈, 본다르
+T6169	Crystal, Sigil	크리스탈, 시길
+T6171	Crystal, Upari	크리스탈, 우파리
+T6177	Massassi Brand	마사시 낙인
+T6178	During the reign of Naga Sadow the Massassi were transformed into foot soldiers for the Sith. This was their traditional weapon, altered, as they were, to serve the dark side.	나가 사도우의 치세에 마사시는 시스의 보병으로 변형되었다. 이것은 그들의 전통 무기로, 그들 자신이 그랬던 것처럼 다크 사이드를 섬기도록 변형되었다.
+T6179	Teta's Blade	테타의 검
+T6182	Damage: Sonic, 36pts\nSecondary: Stun for 9sec\nArea of Effect: 4m\nRange: Medium\nSave:\nDC15 for half damage, negates stun\n\nThese grenades explode loudly, but the majority of their effect is delivered in extreme frequencies the ear can barely perceive, even as it is damaged.	피해: 음파, 36점\n보조: 9초간 기절\n효과 범위: 4m\n사거리: 중거리\n내성 굴림:\n피해 절반, 기절 무효화 DC15\n\n이 수류탄은 크게 폭발하지만 효과 대부분은 귀가 손상되는 동안에도 거의 인지하지 못하는 극단적인 주파수로 전달된다.
+T6185	Bothan Shrieker	보탄 비명총
+T6186	This is an improvement over the standard sonic pistol design that must seem doubly shrill to the large ears of the Bothans.	보탄의 큰 귀에는 두 배는 더 날카롭게 들릴 것이 분명한, 표준 음파 권총 설계를 개량한 제품이다.
+T6189	Bothan Discord Gun	보탄 불협화음총
+T6190	This was conceived as a "last resort" weapon should espionage fail and a quick retreat be called for. It is effective, but the Bothans would prefer that it not be needed.	첩보 활동이 실패하여 신속한 후퇴가 필요할 때를 위한 "최후의 수단" 무기로 고안되었다. 효과적이지만 보탄은 이 무기가 필요한 일이 없기를 바란다.
+T6191	Arkanian Sonic Rifle	아르카니아 음파 소총
+T6194	A common weapon, stun batons do minimal damage but can incapacitate a target. The high-density cells needed for repeated discharge are unwieldy, making it unusable in the off-hand.	흔한 무기인 기절봉은 최소한의 피해를 주지만 대상을 무력화할 수 있다. 반복 방전에 필요한 고밀도 셀은 다루기 불편해서 보조 손에는 사용할 수 없다.
+T6195	Bothan Stun Stick	보탄 기절 막대
+T6197	Bothan Chuka	보탄 추카
+T6198	A very effective device used by Bothan elite. Some systems consider simple possession of one as grounds for execution as a spy. High-density discharge cells make this item unwieldy and unusable in the off-hand.	보탄 정예가 사용하는 매우 효과적인 장치다. 일부 항성계에서는 이것을 소지하기만 해도 스파이로 몰려 처형당할 사유가 된다. 고밀도 방전 셀 때문에 다루기 불편하고 보조 손에는 사용할 수 없다.
+T6199	Rakatan Battle Wand	라카탄 전투 지팡이
+T6200	Special:\nUpgradeable, Melee\n\nWeighted to fit a Rakatan grip, this item is most like a stun baton. It seems more adaptable than one of Republic issue, though similar high-density cells make it unwieldy and unusable in the off-hand.	특수:\n업그레이드 가능, 근접\n\n라카탄의 손아귀에 맞게 무게가 배분된 이 무기는 기절봉과 가장 비슷하다. 공화국 지급품보다 적응력이 높아 보이지만, 비슷한 고밀도 셀 때문에 다루기 불편하고 보조 손에는 사용할 수 없다.
+T6205	Damage: None\nSecondary: Stun for 9sec\nArea of Effect: 4m\nRange: Medium\nSave:\nDC20 for no effect\n\nThis type of grenade explodes in a concussive wave of force that can render anyone in the area of effect temporarily senseless.	피해: 없음\n보조: 9초간 기절\n효과 범위: 4m\n사거리: 중거리\n내성 굴림:\n효과 없음 DC20\n\n이 유형의 수류탄은 충격파로 폭발해 효과 범위 안의 모두를 일시적으로 무감각하게 만든다.
+T6207	Damage: Energy, 60pts\nSecondary: Knockdown\nArea of Effect: 4m\nRange: Medium\nSave:\nDC15 for half damage\n\nThis Republic device contains a baradium explosive that produces a small fusion energy explosion of great force. Civilian possession of these items is outlawed almost everywhere.	피해: 에너지, 60점\n보조: 넘어뜨림\n효과 범위: 4m\n사거리: 중거리\n내성 굴림:\n피해 절반 DC15\n\n이 공화국 장비에는 바라디움 폭약이 들어 있어 작지만 강력한 핵융합 에너지 폭발을 일으킨다. 민간인의 소지는 거의 모든 곳에서 불법이다.
+T6209	Ultrasonic vibrations make this double-bladed sword exceptionally deadly, and a rare Echani cortosis weave protects it against lightsaber sparring damage, ensuring effectiveness even against Jedi and Sith.	초음파 진동이 이 쌍날검을 매우 치명적으로 만들며, 희귀한 에차니 코르토시스 직조가 라이트세이버와의 격돌에서 오는 손상을 막아주어 제다이와 시스를 상대로도 효과를 보장한다.
+T6210	Sith War Sword	시스 전쟁검
+T6211	Though most favor lightsabers, some Sith prefer the more visceral feel of metal cutting flesh. These blades are usually impregnated with rare cortosis to protect against lightsaber sparring damage.	대부분은 라이트세이버를 선호하지만, 일부 시스는 금속이 살을 가르는 더 본능적인 느낌을 좋아한다. 이 검들은 보통 희귀한 코르토시스를 주입하여 라이트세이버와의 격돌에서 오는 손상을 막는다.
+T6212	Echani Double-Brand	에차니 쌍날 낙인검
+T6213	Excess energy from the generator in this vibrosword is conducted through the blades directly. Also possessing a rare lightsaber-deflecting cortosis weave, this weapon is a deadly Echani masterpiece.	이 진동검의 발전기에서 나오는 잉여 에너지는 칼날을 통해 곧바로 전도된다. 라이트세이버를 막아내는 희귀한 코르토시스 직조까지 갖춘 이 무기는 치명적인 에차니의 걸작이다.
+T6214	Yusanis' Brand	유사니스의 낙인검
+T6219	Vibroblade	진동검
+T6222	Twisted by the dark side, this Krath weapon is as deadly as a modern vibroblade. It was meant for assassination, and a cortosis weave that prevents lightsaber sparring damage ensured that even Jedi must respect it.	다크 사이드에 비틀린 이 크라스 무기는 현대의 진동검만큼 치명적이다. 암살을 위해 만들어졌으며, 라이트세이버와의 격돌에서 오는 손상을 막는 코르토시스 직조 덕분에 제다이조차 이 무기를 존중할 수밖에 없다.
+T6223	Echani Vibroblade	에차니 진동 단검
+T6225	Sanasiki's Blade	사나시키의 검
+T6230	Vibrosword	진동검
+T6233	This was a weapon of distinction in the time of the Krath. Protected against lightsaber sparring damage, Sith would grant these cortosis-laced blades to only the most loyal underlings.	크라스 시대에 신분을 상징하던 무기였다. 라이트세이버와의 격돌에서 오는 손상을 막아주는 이 코르토시스 합금 검은 시스가 가장 충직한 부하에게만 하사했다.
+T6234	Sith Tremor Sword	시스 진동 검
+T6235	Traced to the Bladeborn, a Sith offshoot dedicated to sword mastery, these cortosis-laced weapons were given to "masterblades" who survived no less than ten lightsaber-wielding warriors in combat.	검술 숙달에 헌신한 시스의 분파인 블레이드본에서 유래한 이 코르토시스 합금 무기는 라이트세이버를 든 전사 열 명 이상을 전투에서 살아남은 "마스터블레이드"에게 주어졌다.
+T6237	These swords were crafted to honor Raskta Fenni, the best Echani duelist of her time. Many were sold, but imperfections in the difficult lightsaber-deflecting cortosis weave caused few to survive.	이 검들은 당대 최고의 에차니 결투가였던 라스크타 페니를 기려 제작되었다. 많이 팔렸지만, 라이트세이버를 막아내는 코르토시스 직조의 어려움에서 비롯된 결함 때문에 살아남은 것은 드물다.
+T6238	Bacca's Ceremonial Blade	바카의 의식용 검
+T6245	Rakghoul Serum	라크굴 혈청
+T6246	This vial is filled with green, bubbling liquid.	이 약병에는 녹색의 거품이 이는 액체가 들어 있다.
+T6249	This appears to be a standard Sith trooper ID card.	표준 시스 병사 신분증으로 보인다.
+T6251	Heavy Blaster Pistol	중형 블래스터 권총
+T6255	Manaan - Assault Droid Encounter	마나안 - 공격 드로이드 조우
+T6263	Dantooine - Kath Hound Encounter	단투인 - 캐스 하운드 조우
+T6317	Admiral Karath	카라스 제독
+T7305	Assistant Droid	보조 드로이드
+T7306	Ahlan	알란
+T7307	Matale	마탈레
+T7309	Belaya	벨라야
+T7312	Crattis	크래티스
+T7313	Yurkal	유르칼
+T7314	Dorak	도락
+T7315	Elise	엘리스
+T7316	Jedi Droid	제다이 드로이드
+T7322	Karal	카랄
+T7323	Kaar	카르
+T7324	Kel	켈
+T7325	Algwinn	알그윈
+T7327	Rahasia	라하시아
+T7329	Samnt	삼트
+T7335	Tokare	토카레
+T7337	Vrook	브룩
+T7338	Lamar	라마르
+T7339	Yuthura	유투라
+T7341	Zhar	자르
+T7342	Lestin	레스틴
+T7783	Jon	존
+T7786	Sentry Droid	경비 드로이드
+T7789	Rilka	릴카
+T7790	Gar	가르
+T7930	Matale Droid	마탈레 드로이드
+T7938	Matale War Droid	마탈레 전투 드로이드
+T7942	Casus Sandral	카수스 샌드럴
+T8651	Bolook	볼룩
+T8654	Handon	핸던
+T8655	Guld	걸드
+T8659	Rickard	리카드
+T8660	Lusoff	루소프
+T8661	Sherruk	셰루크
+T9048	Nurik	누릭
+T9052	Sandral Droid	샌드랄 드로이드
+T9056	War Droid	전투 드로이드
+T9067	Lightsaber crystal	라이트세이버 크리스탈
+T9069	White crystal	하얀 크리스탈
+T9146	Black Crystal	검은 크리스탈
+T9147	White Crystal	하얀 크리스탈
+T9414	Ancient Droid	고대 드로이드
+T9416	droid	드로이드
+T9417	Guardian Droid	수호자 드로이드
+T9576	Sandral War Droid	샌드랄 전투 드로이드
+T9577	Rahasia's Key	라하시아의 열쇠
+T9711	Swoop Droid	스웁 드로이드
+T10367	Bridge Republic	함교 공화국
+T10368	Bridge Sith	함교 시스
+T10369	Security Panel	보안 패널
+T10398	Bindo	빈도
+T10869	Czerka Guard	체르카 경비
+T10870	Czerka Guard Captain	체르카 경비대장
+T10874	Czerka Merchant	체르카 상인
+T10875	Czerka Scientist	체르카 과학자
+T10877	Dasol	다솔
+T10878	Eli	엘리
+T10880	Janos	재노스
+T10881	Wertka	워트카
+T10883	Caged Wookiee	갇힌 우키
+T10885	Wookiee Guard	우키 경비
+T10886	Junior Czerka Scientist	체르카 수습 과학자
+T10888	Czerka Liaison Officer	체르카 연락 장교
+T10890	Czerka Rebels	체르카 반군
+T10891	Wookiee Rebels	우키 반군
+T11211	Chorrawl	초로울
+T11216	Patrol Captain Dehno	순찰대장 데노
+T11217	Gorwooken	고르우켄
+T11221	Czerka Corp. Resource ID	체르카 사 자원 ID
+T11222	This grants access to a Czerka resource station, which are usually deployed in areas where patrols may need emergency supplies. Most shut down if tampered with to minimize theft.	순찰 중 비상 보급품이 필요할 수 있는 지역에 주로 배치되는 체르카 자원 보급소에 접근할 수 있게 해 준다. 대부분은 도난을 최소화하기 위해 조작 시 종료된다.
+T11224	Supply Station	보급소
+T11521	Woorwill	우어윌
+T11623	Worrroznor	워로즈노르
+T11938	Chuundar	춘다르
+T11944	Bacca's Sword	바카의 검
+T11946	Bacca's sword hilt	바카의 검 손잡이
+T12336	Commander Dern	데른 사령관
+T12338	Uller	울러
+T12342	Bowcaster Bolt Casing	보우캐스터 볼트 탄피
+T12343	This was abandoned next to Rorworr's corpse, likely by whoever killed him. Bowcasters and casings are very personal items adorned with family symbols and other marks. It's possible a knowledgeable Wookiee could identify the owner.	이것은 로워의 시체 옆에 버려져 있었다. 아마 그를 죽인 자가 버렸을 것이다. 보우캐스터와 탄피는 가문의 문장과 다른 표식으로 장식된 매우 개인적인 물건이다. 아는 것이 많은 우키라면 주인을 알아볼 수 있을지도 모른다.
+T12344	Slaver Contract	노예 계약서
+T12345	This datapad card contains a contract to trade weapons for slaves, and a manifest of goods already delivered. It would seem that Rorworr had sold a number of Wookiees previously, and intended to do so again.	무기를 노예와 교환하는 계약서와 이미 인도된 물품 목록이 담긴 데이터패드 카드다. 로워가 앞서 우키 여럿을 팔았고 다시 팔려 했던 것으로 보인다.
+T12346	Droid Head	드로이드 머리
+T12347	Hortuth Berries	호르투스 열매
+T12348	Though unpalatable to most outsiders, hortuth berries are an adequate source of nourishment for a number of species native to Kashyyyk.	대부분의 외부인에게는 맛이 없지만, 호르투스 열매는 카쉬크 토착 종 여럿에게 충분한 영양원이 된다.
+T12349	Crystal Amulet	수정 부적
+T12350	Tach gland	타크 분비샘
+T12351	This gland was cut from the corpse of a tach, a small primate. It can supposedly be powdered to produce a powerful stimulant.	작은 영장류인 타크의 시체에서 잘라 낸 분비샘이다. 가루로 내면 강력한 자극제가 된다고 한다.
+T12355	Hortuth Vine	호르투스 덩굴
+T12819	Mandalorian Commander	만달로리안 사령관
+T12823	Mandalorian Datapad 1	만달로리안 데이터패드 1
+T12824	This request is in the Mandalorian language. "A stump disabled the stabilizers on my swoop. I request parts before other systems fail. If the generator goes, my blending field will stop working and I'll be visible to our prey."	만달로리안어로 된 요청이다. "그루터기가 스웁의 안정기를 망가뜨렸다. 다른 시스템이 고장 나기 전에 부품을 요청한다. 발전기가 나가면 위장 역장이 작동을 멈춰 사냥감에게 모습이 보이게 된다."
+T12826	Mandalorian Datapad 2	만달로리안 데이터패드 2
+T12827	This is a personal log in the Mandalorian language. "This hunt is no challenge. How will attacking unarmed creatures train us to use these Jedi toys? You want new warriors to learn? Watching a comrade lop his own arm off fighting a real opponent would teach more than these pointless battles. I obey, Mandalore, but with protest. The blending field generators on the swoops grant near perfect camouflage. Why only attack unarmed opponents?"	만달로어리안어로 된 개인 일지다. "이 사냥은 도전이라고 할 수 없다. 무장하지 않은 생물을 공격해서 어떻게 이 제다이 장난감 쓰는 법을 익힌다는 말인가? 신입 전사에게 가르치고 싶다면, 진짜 적과 싸우다 동료가 제 팔을 잘라 내는 걸 보여 주는 편이 이 무의미한 전투보다 더 많이 가르친다. 나는 복종한다, 만달로어, 하지만 항의와 함께다. 스윕의 위장 역장 발생기는 거의 완벽한 위장을 준다. 왜 무장하지 않은 적만 공격하는가?"
+T12828	A personal log in the Mandalorian language: "We coddle our recruits! Why train them against unarmed opponents? Pointless slaughter teaches them nothing about being a soldier. I obey, Mandalore, but with protest. The generators on our swoops grant perfect camouflage, so why only attack unarmed opponents?"	만달로어리안어로 된 개인 일지다. "우리는 신병을 너무 감싸 준다! 왜 무장하지 않은 적을 상대로 훈련시키는가? 무의미한 학살은 군인이 되는 법을 아무것도 가르치지 않는다. 나는 복종한다, 만달로어, 하지만 항의와 함께다. 스윕의 발생기가 완벽한 위장을 주는데 왜 무장하지 않은 적만 공격하는가?"
+T12829	Viper Kinrath Body	독사 킨라스 사체
+T12830	The corpse of an exceptionally large viper kinrath, freshly killed.	갓 죽인 유난히 큰 독사 킨라스의 사체.
+T12831	Mandalorian Helmet	만달로리안 투구
+T12833	Scrawled note	휘갈겨 쓴 메모
+T12834	A Wookiee's dying message, it claims he was attacked by off-worlders very unlike the Czerka. They came out of nowhere when his party was unarmed, taking sport in his fear. He died hoping someone takes vengeance on these monsters.	우키의 마지막 메시지로, 체르카와는 전혀 다른 외계인에게 공격당했다고 한다. 일행이 무장하지 않았을 때 어디선가 갑자기 나타나 그의 공포를 즐겼다. 그는 누군가 이 괴물들에게 복수해 주길 바라며 죽었다.
+T12835	A Wookiee's dying message, it says he was attacked by off-worlders different from the Czerka. They were camouflaged, and attacked only when his group put their weapons away. He died hoping someone takes vengeance on these monsters.	우키의 마지막 메시지로, 체르카와는 다른 외계인에게 공격당했다고 한다. 그들은 위장하고 있었고 일행이 무기를 거둘 때만 공격했다. 그는 누군가 이 괴물들에게 복수해 주길 바라며 죽었다.
+T12838	Rough-cut Upari Amulet	거칠게 깎은 우파리 부적
+T12839	Special:\nUpgrade Item, Lightsaber\n\nDamage: Physical +3, +1-6 Physical Damage vs Droids\n\nAlthough as jewelry it is merely decorative, the crystal in this Wookiee hunting clan amulet looks similar to those used in lightsaber construction and may have interesting properties.\n	특수:\n개조 아이템, 라이트세이버\n\n피해: 물리 +3, 드로이드에게 물리 피해 +1-6\n\n장신구로서는 단순한 장식이지만 이 우키 사냥 부족 부적의 수정은 라이트세이버 제작에 쓰이는 것과 비슷해 보이며 흥미로운 특성이 있을지도 모른다.\n
+T12843	Ritual Marker	의식 표지
+T12845	Dangling Vine	늘어진 덩굴
+T13643	Citizen	시민
+T13653	Prospective Sith Student	시스 지원자 학생
+T13656	Sith Thug	시스 깡패
+T13659	Sith Thug Leader	시스 깡패 두목
+T13661	Freighter Crewman	화물선 승무원
+T13665	Mechanic	정비공
+T13666	Pilot	조종사
+T13668	Port Authority	항만청
+T13669	Shaardan	샤르단
+T13893	Sith Academy Guard	시스 아카데미 경비병
+T13894	Mekel	메켈
+T13898	Door to Sith Academy	시스 아카데미 문
+T13975	Sith Rebel	시스 반란자
+T13977	Thalia	탈리아
+T13978	May	메이
+T13979	Shyrack Droppings	샤이랙 배설물
+T15116	Captive Republic Soldier	포로로 잡힌 공화국 병사
+T15127	Sith Duelist	시스 결투자
+T15134	Sith Teacher	시스 교사
+T15140	Sith Victim	시스 희생자
+T15145	This datapad appears to contain numerous entries of notes made by Master Uthar of the Sith Academy. Most prominent of the recent entries is the following:\n\n"The pupil known as Dustil has shown remarkable progress. His talent with the Force is great. The same, however, cannot be said for the human female that he arrived with, Selene.\nShe has little talent. Moreover, Dustil holds a great degree of affection for her. This is a weakness in the boy and has been slowing down his training.\nOrders were sent this morning to have the girl removed from the academy and terminated. I will tell Dustil that she was killed in the valley. He will forget her soon enough, I think... he is too promising to lose at this juncture."	이 데이터패드에는 시스 아카데미의 우타르 마스터가 작성한 수많은 메모가 들어 있는 듯하다. 최근 기록 중 가장 눈에 띄는 것은 다음과 같다:\n\n"더스틸이라는 제자는 놀라운 진전을 보이고 있다. 그의 포스 재능은 대단하다. 하지만 함께 온 인간 여자인 셀레네는 그렇지 않다.\n그녀는 재능이 거의 없다. 게다가 더스틸은 그녀에게 큰 애착을 품고 있다. 이것은 소년의 약점이며 그의 수련을 늦추고 있다.\n오늘 아침 소녀를 아카데미에서 제거하고 처분하라는 명령을 내렸다. 더스틸에게는 그녀가 골짜기에서 죽었다고 말할 것이다. 곧 그녀를 잊을 것이다... 이 시점에서 잃기엔 너무 유망하다."
+T15146	Sith Datapad	시스 데이터패드
+T15147	Sith Device	시스 장치
+T15148	Sith Passcard	시스 통행증
+T15152	Uthar Wynn's Room	우타르 윈의 방
+T15158	Computer Panel	컴퓨터 패널
+T15426	Sith Archaeologist	시스 고고학자
+T15434	Tuk'ata Queen	투카타 여왕
+T15441	Transition to Shyrack Caves	샤이랙 동굴로 이동
+T15442	Transition to Monastery	수도원으로 이동
+T15443	Transition to First Tomb	첫 번째 무덤으로 이동
+T15444	Transition to Second Tomb	두 번째 무덤으로 이동
+T15445	Transition to Third Tomb	세 번째 무덤으로 이동
+T15446	Transition to Final Tomb	마지막 무덤으로 이동
+T15680	Battle Droid	전투 드로이드
+T15681	Spirit of Ajunta Pall	아준타 팔의 영혼
+T15683	Silver Lined Sword	은빛 선이 새겨진 검
+T15684	This blade is long and straight and sparkles with a silver glow that becomes brighter as the hilt is touched. It is quite warm, and it almost appears that the blade becomes white-hot once it is equipped. Such a fiery weapon would be devastating against an unarmored opponent. A small insignia of a flame is impressed upon the hilt.	이 검은 길고 곧으며, 자루를 만지면 더 밝아지는 은빛 광채로 반짝인다. 꽤 따뜻하고, 장착하면 칼날이 백열에 달하는 것처럼 보인다. 이런 불타는 무기는 방어구가 없는 상대에게 치명적일 것이다. 자루에는 작은 불꽃 문양이 새겨져 있다.
+T15685	Like most vibro blades, this weapon lets off a dim humming sound once activated. Its length shimmers with a deep blue-colored force field, and its hilt is the black of charcoal. A single insignia upon the hilt shows that of a red, baleful eye.	대부분의 진동검과 마찬가지로 이 무기는 작동하면 희미한 웅웅 소리를 낸다. 칼날 전체가 짙푸른 역장으로 어른거리고, 자루는 숯처럼 검다. 자루에 새겨진 단 하나의 문양은 붉고 사악한 눈이다.
+T15686	Notched Steel Sword	이가 빠진 강철 검
+T15687	The blade of this sword is an ebony black and notched along its length to give it a cruel and jagged appearance. There is a strange visual effect upon the sword which makes it seem as if shadows pulse and ebb along its surface. It is very cool to the touch, and upon close inspection a small insignia of a dark circle can be spotted on its hilt.	이 검의 칼날은 칠흑같이 검고, 날을 따라 이가 빠져 있어 잔혹하고 들쭉날쭉한 모양이다. 그림자가 칼날 표면을 따라 맥동하며 사그라지는 듯한 기묘한 시각 효과가 있다. 만지면 매우 차갑고, 자세히 보면 자루에 작은 검은 원 문양이 새겨져 있다.
+T15691	Spirit of Freedon Nadd	프리던 나드의 영혼
+T15692	First Cold Shield	첫 번째 냉기 방어막
+T15695	Third Heat Effect	세 번째 열기 효과
+T15698	Ancient Console	고대 콘솔
+T15704	Cold Trap One	냉기 함정 1
+T15705	Cold Trap Five	냉기 함정 5
+T15706	Electrical Trap Two	전기 함정 2
+T15707	Heat Trap Three	열기 함정 3
+T15835	Rogue Assassin Droid	폭주한 암살 드로이드
+T15839	Data Recorder	데이터 레코더
+T15840	The data recorder flashes to life:\n\nI haven't been able to catch my poor creation as yet. We've been trying to capture it without destroying it; the thing is too valuable. It is hard to be so quiet as is necessary, however; it identifies targets through sound. I'm glad we brought sound dampeners with us. Provided that idiot Ben Hu'al uses his.	데이터 레코더가 켜진다:\n\n내 불쌍한 피조물을 아직 붙잡지 못했다. 파괴하지 않고 포획하려 애쓰고 있지만, 그것은 너무 귀중하다. 그러나 필요한 만큼 조용히 있기란 어렵다. 그것은 소리로 표적을 식별한다. 소음 감쇠기를 가져와서 다행이다. 그 멍청이 벤 후알이 자기 것을 제대로 쓴다면 말이지만.
+T16016	Ancient Sith Tablet	고대 시스 석판
+T16023	Tuk'ata Warrior Encounter	투카타 전사 조우
+T16370	Special Cold Grenade	특수 냉기 수류탄
+T16371	Special Fire Grenade	특수 화염 수류탄
+T16380	Pillar of Ice	얼음 기둥
+T16381	Pillar of Fire	불꽃 기둥
+T16390	Sith Initiate Trigger	시스 입문자 트리거
+T16766	Insane Gamorrean	미친 가모리안
+T16774	Rodian Prisoner	로디안 죄수
+T16775	Saul Karath	사울 카라스
+T16779	Sith Commander	시스 지휘관
+T16795	Starboard Brig Computer	우현 영창 컴퓨터
+T16796	Port Brig Computer	좌현 영창 컴퓨터
+T16797	Computer Terminal	컴퓨터 단말기
+T16800	Crattis Yurkal	크래티스 유르칼
+T16801	Elevator Controls	엘리베이터 제어판
+T17020	Security Droid	경비 드로이드
+T17022	Airlock	에어록
+T17141	Airlock Inner Door	에어록 안쪽 문
+T17142	Airlock Outer Door	에어록 바깥쪽 문
+T18441	Duan	듀안
+T18442	Echani Mercenary	에차니 용병
+T18445	Elora	엘로라
+T18446	Firith	피리스
+T18448	Gluupor	글루푸르
+T18449	Gonto	곤토
+T18450	Yas	야스
+T18451	Ignus	이그너스
+T18452	Iridorian Mercenary	이리도리안 용병
+T18453	Mandalorian Mercenary	만달로리안 용병
+T18455	Nilko	닐코
+T18456	Bwaas	브와스
+T18457	Prisoner	죄수
+T18458	Republic Diplomat	공화국 외교관
+T18459	Republic Negotiator	공화국 협상가
+T18465	Selkath Guard	셀카스 경비병
+T18467	Judge Shelkar	재판관 셸카르
+T18468	Judge Jhosa	재판관 조사
+T18469	Judge Naleshekan	재판관 날레셰칸
+T18470	Judge Kota	재판관 코타
+T18471	Judge Duula	재판관 두울라
+T18472	Selkath Warden	셀카스 간수장
+T18473	Shaelas	셰일라스
+T18474	Sith Diplomat	시스 외교관
+T18475	Sith Negotiator	시스 협상가
+T18476	Sunry	선리
+T18479	Trial Guy	재판 관계자
+T18480	Viglo	비글로
+T18489	Court argument	법정 논쟁
+T18490	Ellora initiates	엘로라 시작
+T19236	Novice Swoop Racer	신입 스웁 레이서
+T19237	Casandra	카산드라
+T19238	Mateil	마테일
+T19239	Hukta	훅타
+T19240	Jax	잭스
+T19242	Queedle	퀴들
+T19243	Sith Droid	시스 드로이드
+T19255	Swoop Fan	스웁 팬
+T19258	Sslamoth	슬라모스
+T19260	Yortal	요르탈
+T19261	Ixlis	익슬리스
+T19263	T'sllth	츠슬스
+T19271	Swoop Records Panel	스웁 기록 패널
+T19272	Bullies	불량배들
+T20045	Mysterious Man	수수께끼의 남자
+T20047	Roland	롤랜드
+T20048	Wann	완
+T20049	Republic Intelligence Officer	공화국 정보 장교
+T20057	Republic Technician	공화국 기술자
+T20064	Selkath Coordinator	셀카스 조정관
+T20066	Selkath Port Official	셀카스 항구 관리
+T20070	Sith Prisoner	시스 죄수
+T20075	Tyvark	타이바크
+T20076	Luowan	루오완
+T20079	Key to The Submarine bay	잠수함 베이 열쇠
+T20080	Tape	테이프
+T20088	Large Computer	대형 컴퓨터
+T20438	Selkath Apprentice	셀카스 견습생
+T20443	Shasa	샤사
+T20445	Sith Security Officer	시스 보안관
+T20454	Republic Key	공화국 열쇠
+T20457	Sith Key	시스 열쇠
+T20648	Patrol Droid	순찰 드로이드
+T20650	Survivor	생존자
+T20659	Envirosuit	환경 보호복
+T20662	Sonic Attachment	음파 부착물
+T20663	Temp Selk	임시 셀카스
+T20675	Foot Locker	사물함
+T20678	Airlock Control	에어록 제어
+T20757	Envirosuit dude2	보호복 친구2
+T20758	Envirosuit dude3	보호복 친구3
+T20767	Welded Door	용접된 문
+T21006	Kono	코노
+T21007	Nolan	놀란
+T21008	Sami	사미
+T21016	Airlock Control Panel	에어록 제어판
+T21078	Sea Beast	바다 괴수
+T21081	Air Lock Control	에어록 제어
+T21092	Kolto Control Panel	콜토 제어판
+T21431	Generator Computer Panel	발전기 컴퓨터 패널
+T21432	Assassin Droid Generator	암살 드로이드 생성기
+T21436	Probe Droid Generator	탐사 드로이드 생성기
+T21438	OOC Computer Panel	OOC 컴퓨터 패널
+T21725	Dia	디아
+T21726	Janitor	청소부
+T22098	(Test Droid)	(테스트 드로이드)
+T22100	Bounty Hunter	현상금 사냥꾼
+T22102	Bullied Merchant	협박당하는 상인
+T22106	Drunk Man	술 취한 남자
+T22111	Gorton Colu	고튼 콜루
+T22113	Janice Nall	재니스 날
+T22116	Taris Merchant	타리스 상인
+T22117	Taunting Boy	놀리는 소년
+T22118	Taunting Girl	놀리는 소녀
+T22122	Elevator	엘리베이터
+T22489	Gurney	거니
+T22490	Kebla	케블라
+T22491	Yurt	유르트
+T22492	Lavin Thug	라빈 부하 불량배
+T22499	Zelka Forn	젤카 폰
+T22501	Lab Personnel Only	연구소 직원 외 출입금지
+T22860	Alien Prisoner	외계인 포로
+T22865	Party Goer	파티 참석자
+T22867	Sarna	사르나
+T22877	Sith Backpack	시스 배낭
+T23750	Bendak Starkiller	벤댁 스타킬러
+T23752	Christya	크리스티아
+T23753	Deadeye Duncan 	데드아이 던컨
+T23754	Duel Announcer	결투 아나운서
+T23755	Ajuur	아주르
+T23757	Music Room Patron	음악실 손님
+T23759	Noble Youth	귀족 청년
+T23761	Waiter	웨이터
+T23762	Garouk	가룩
+T23763	Gerlon Two-Fingers	두 손가락 거론
+T23764	Ice	아이스
+T23765	Jergan	저건
+T23769	Marl	말
+T23773	Niklos	니클로스
+T23774	Tarisian Noble	타리스 귀족
+T23776	Sith Patron	시스 손님
+T23779	Twitch	트위치
+T23783	A standard ID card for Sith troopers	시스 병사용 표준 신분증
+T24163	Black Vulkar	블랙 벌카
+T24169	Davik's Agent	다빅의 요원
+T24170	Hidden Bek	히든 벡
+T24172	Hidden Bek Lookout	히든 벡 감시병
+T24175	Race Announcer	레이스 사회자
+T24181	Kandon Ark	칸돈 아크
+T24182	Hidden Bek Base	히든 벡 기지
+T24183	Vulkar Base Entrance	벌카 기지 입구
+T24184	Undercity Entrance	지하 도시 입구
+T24186	Javyar's Cantina	자비야르의 칸티나
+T24189	Directions to Bek Base	벡 기지로 가는 길
+T24190	Get Directions	길 안내 받기
+T24419	Davik's Gem	다빅의 보석
+T24424	ACME Detonators	ACME 폭약
+T24884	Lower Taris Citizen	로어 타리스 시민
+T25654	Infected Outcast	감염된 추방자
+T25660	Gendar	겐다르
+T25662	Igear	이기어
+T25666	Gate Guard	게이트 경비병
+T25667	Hendar	헨다르
+T25670	Outcast Beggar	추방자 거지
+T25674	Outcast Woman	추방자 여자
+T25676	Hester	헤스터
+T25677	Outcast Healer	추방자 치료사
+T25684	Rukil	루킬
+T25685	Shaleena	샬리나
+T25686	Sith Patrol Leader	시스 순찰대장
+T25690	Promised Land Apprentice Journal	약속의 땅 견습생 일지
+T25691	Promised Land Journal	약속의 땅 일지
+T25695	Main Gate	정문
+T25697	Journals for Rukil	루킬에게 줄 일지
+T25698	Rukil's Apprentice	루킬의 견습생
+T25897	Force Field Control	포스 필드 제어
+T25963	Black Vulkar Guard	블랙 벌카 경비병
+T26215	Hudrow	허드로
+T26222	Spice Lab Tech	스파이스 연구소 기술자
+T26226	Davik Kang	다빅 캉
+T26236	Hangar Bay Door	격납고 출입문
+T26292	Sith Governor	시스 총독
+T26298	Taris Launch Codes	타리스 발사 코드
+T26398	Vulkar Bartender	벌카 바텐더
+T26399	Bouncer Droid	경비 드로이드
+T26401	Pool Droid	수영장 드로이드
+T26402	Vulkar Patrol Droid	벌카 순찰 드로이드
+T26405	Vulkar Cook	벌카 요리사
+T26579	Vulkar Gang Member	벌카 갱 조직원
+T26583	Vulkar Guard	벌카 경비병
+T26678	Garage Head	차고 책임자
+T26679	Kandon's Bodyguard	칸돈의 경호원
+T26685	Junkpile Droid	고철 더미 드로이드
+T26689	Garage Head Key Card	차고 책임자 키 카드
+T26691	Swoop Accelerator	스웁 가속기
+T26935	Gadon Thek	가돈 텍
+T26943	Zaerdra	자에드라
+T26970	Kaeira	카에이라
+T27362	Sharina	샤리나
+T27363	Fizark	피자크
+T27364	Sandcrawler Mechanic	샌드크롤러 정비공
+T27366	Gate Guard Billan	게이트 경비병 빌란
+T27367	Iziz	이지즈
+T27368	Citizen of Anchorhead	앵커헤드 시민
+T27369	Service Droid	서비스 드로이드
+T27372	Czerka Trade Officer	체르카 교역 담당관
+T27373	Anchorhead Tradesman	앵커헤드 상인
+T27374	Fizark's Pearl	피자크의 진주
+T27375	Special:\nUpgrade Item, Lightsaber\n\nDamage: +2\n\nAttack: +3\n\nTaken from the gullet of a krayt dragon, this crystalline "pearl" appears to have refractory qualities that might allow it to function as a lightsaber crystal once properly adapted.	특수:\n업그레이드 아이템, 라이트세이버\n\n데미지: +2\n\n공격: +3\n\n크레이트 용의 목구멍에서 얻은 이 결정질 "진주"는 굴절 특성이 있어, 적절히 개조하면 라이트세이버 크리스탈로 기능할 수 있을 것으로 보인다.
+T27376	Sharina's Wraid Plate	샤리나의 레이드 판
+T27377	This is the incredibly dense bone skull plate of a Tatooine desert wraid.	타투인 사막 레이드의 믿기 어려울 만큼 조밀한 뼈 두개골 판이다.
+T27378	Map of the Eastern Dune Sea	동부 듄 해 지도
+T27379	By showing how to interpret ancient marker stones, this map can be used to find a safe route through the Eastern Dune Sea. Only intimate local knowledge could take the place of such a document.	고대 표지석을 해석하는 법을 보여 줌으로써, 이 지도는 동부 듄 해를 통과하는 안전한 경로를 찾는 데 쓸 수 있다. 이런 문서를 대신할 수 있는 것은 현지의 깊은 지식뿐이다.
+T27381	Sandperson Faction	샌드 피플 세력
+T27383	Sharina Trigger	샤리나 트리거
+T27554	Customs Officer	세관원
+T27555	Docking Bay Guard	정박장 경비병
+T27556	Docking Bay Mechanic	정박장 정비공
+T27557	Griff	그리프
+T27559	Customs Trigger	세관 트리거
+T27560	Griff Trigger	그리프 트리거
+T28207	Quinn	퀸
+T28208	Fazza	파자
+T28209	Utral	우트랄
+T28210	Gurke	거크
+T28211	Komad	코마드
+T28212	Fortuna	포르투나
+T28213	Narkal	나르칼
+T28214	Tanis	타니스
+T28215	Venn	벤
+T28216	Ugzak	우그작
+T28217	Hunter's License	사냥 면허
+T28762	Motta the Hutt	헛 모타
+T28763	Garm	가름
+T28764	Totryl	토트릴
+T28765	Nico	니코
+T28766	Senvi	센비
+T28768	Swoop Groupie	스웁 그루피
+T28770	Swoop Racer	스웁 레이서
+T28771	Yuka Rill	유카 릴
+T28772	Zoriis	조리스
+T28773	Bafka	바프카
+T28774	Race Bond	레이스 채권
+T28775	Issued by Motta the Hutt, these bonds are honored throughout the galaxy. Each digital certificate can usually be redeemed for around 60 credits simply by selling them to any merchant or at any store.	헛 모타가 발행한 채권으로, 은하 전역에서 통용된다. 디지털 증서 한 장은 대개 아무 상인이나 가게에 팔아서 약 60크레딧으로 바꿀 수 있다.
+T29138	Helena	헬레나
+T29139	Furko	푸르코
+T29140	Nellis	넬리스
+T29141	Gandroff	간드로프
+T29142	Ithorian Patron	이소리안 손님
+T29143	Jawa Server	자와 종업원
+T29144	Junix	주닉스
+T29145	Nard	나드
+T29147	Czerka Merchant Officer	체르카 상업 담당관
+T29433	Protocol Officer	의전 담당관
+T29435	Greeta	그리타
+T29436	Holda	홀다
+T29438	Bounty Writ	현상금 영장
+T29439	This signifies that the bearer may exit Anchorhead to hunt out on the deserts of Tatooine, having acknowledged that Czerka Corporation bears no responsibility for any harm that may come to them.	이 문서는 소지자가 앵커헤드를 떠나 타투인 사막에서 사냥할 수 있음을 나타내며, 소지자는 체르카 주식회사가 발생하는 어떠한 피해에 대해서도 책임지지 않음을 인정한다.
+T29440	Moisture Vaporators	수분 증발기
+T29857	K-X12a Battle Droid	K-X12a 전투 드로이드
+T29858	K-X12b Battle Droid	K-X12b 전투 드로이드
+T29859	K-X12c Battle Droid	K-X12c 전투 드로이드
+T29860	K-X12d Battle Droid	K-X12d 전투 드로이드
+T29863	Marlena	말레나
+T29868	Miner	광부
+T29869	Mining Team Captain	채굴 팀 대장
+T29875	Desert Wraid	사막 레이드
+T29877	Sand People Clothing	샌드 피플 의복
+T29878	Desert Wraid Skull Plate	사막 레이드 두개판
+T29879	This is the incredibly dense bone skull plate cut from a desert wraid. They are rumored to have medical uses, but the market for them is very specific.	사막 레이드에게서 잘라 낸 믿기 어려울 만큼 조밀한 뼈 두개판입니다. 의료용으로 쓰인다는 소문이 있지만, 시장은 아주 한정적입니다.
+T29880	Desert Wraid Encounter	사막 레이드 조우
+T29881	Sandperson Encounter	샌드 피플 조우
+T29884	This tattered pack is half-buried in the sand amidst a few scattered bleached human bones.	모래에 반쯤 묻힌 이 너덜너덜한 가방은 하얗게 바랜 인간의 뼈 몇 조각 사이에 놓여 있습니다.
+T29887	Anchorhead Entrance	앵커헤드 입구
+T29888	Gamorrean Ambush Lure	가모리안 매복 유인책
+T29889	Jagi Trigger	자기 트리거
+T29890	Marlena Trigger	말레나 트리거
+T29891	Swoop Trigger 5	스웁 트리거 5
+T29892	Tanis Call	타니스 호출
+T29954	Sand People Guard	샌드 피플 경비병
+T29955	Sand People Turret	샌드 피플 포탑
+T29962	Sandperson Transition	샌드 피플 전환
+T29963	Swoop Trigger 6	스웁 트리거 6
+T30075	Hunter	사냥꾼
+T30077	Krayt Dragon Pearl	크레이트 드래곤 진주
+T30079	Krayt Dragon Speaker	크레이트 드래곤 대변자
+T30081	Bantha Lure	밴사 유인책
+T30082	Hunter Talk	사냥꾼 대화
+T30083	Krayt Dragon Cave	크레이트 드래곤 동굴
+T30084	Swoop Trigger 7	스웁 트리거 7
+T30518	Sand People Chieftain	샌드 피플 족장
+T30522	The Storyteller	이야기꾼
+T30523	Bantha Fodder	밴사 먹이
+T30524	Chieftain's Gaffi Stick	족장의 가피 스틱
+T30526	Sandperson faction	샌드 피플 진영
+T30735	Temple Entrance	사원 입구
+T30783	Ship Parts	함선 부품
+T30841	Rakatan Guide	라카타 안내인
+T30994	Conch Shell	소라 껍데기
+T30995	Computer Room	컴퓨터실
+T31102	The One	유일자
+T31103	Portcullis	쇠창살문
+T31106	Cage Lever	감옥 레버
+T31198	Training Droid	훈련용 드로이드
+T31201	Star Gem	별 보석
+T31202	This unusual gemstone seems to be a key of some sort.	이 특이한 보석은 일종의 열쇠인 듯하다.
+T31237	Guard Droid	경비 드로이드
+T31364	Rakatan Computer	라카타 컴퓨터
+T31375	Head	머리
+T31376	Left Arm	왼팔
+T31377	Right Arm	오른팔
+T31378	Left Weapon	왼손 무기
+T31379	Right Weapon	오른손 무기
+T31380	Body	몸
+T31383	Hands	손
+T31384	Quickslot	빠른 칸
+T31386	To Hit	명중
+T31388	Implant	임플란트
+T31828	These rods are used to record audio logs. They are popular among researchers and politicians.	이 막대는 음성 기록을 남기는 데 쓰입니다. 연구자와 정치인들에게 인기가 많습니다.
+T31833	The Zabrak mercenary Jurgan Kalta commissioned this rifle, a weapon he liked to think of as "amusingly destructive."	자브라크 용병 저건 칼타가 주문 제작한 소총으로, 그는 이 무기를 "유쾌하게 파괴적"이라고 생각하길 즐겼습니다.
+T31837	This is a versatile blaster variant, possibly of ancient Arkanian origin. The Arkanians are very proud that such early efforts continue to be prized among collectors and soldiers.	고대 아르카니아 기원으로 추정되는 다용도 블래스터 변종입니다. 아르카니아인들은 이런 초기 작품이 여전히 수집가와 군인들에게 귀하게 여겨지는 것을 매우 자랑스러워합니다.
+T31851	A weapon similar to this energy-propelled slug-thrower belonged to Jigger Wraith, a bounty hunter who plagued the Republic years ago. Thirty-seven Mandalorians were executed for being him until sightings declined. As a type of disruptor, this weapon ignores most personal energy shields.	이 에너지 추진식 탄환 발사기와 비슷한 무기는 수년 전 공화국을 괴롭힌 현상금 사냥꾼 지거 레이스의 것이었습니다. 목격담이 줄어들 때까지 만달로리안 서른일곱 명이 그 사람이라는 이유로 처형되었습니다. 일종의 파괴기로서 이 무기는 대부분의 개인 에너지 방어막을 무시합니다.
+T31861	This weapon again increases the firepower available to the foot soldier or mercenary, but it is not for the lightly armored who wish to be quick on their feet.	이 무기는 보병이나 용병이 쓸 수 있는 화력을 다시 한번 늘려 주지만, 가벼운 방어구로 빠르게 움직이고 싶은 이들에게는 맞지 않습니다.
+T31862	With this weapon, the Mandalorians again demonstrate a complete lack of subtlety. The only thing better than a big blaster, apparently, is one that shoots faster.	이 무기로 만달로리안들은 또다시 섬세함이 전혀 없음을 보여 줍니다. 큰 블래스터보다 나은 것은 더 빨리 쏘는 큰 블래스터뿐인 모양입니다.
+T31872	Droids can be difficult obstacles for a spy, but these weapons take all the guesswork out of dealing with them while doing nominal damage against organics as well.	드로이드는 스파이에게 까다로운 장애물일 수 있지만, 이 무기를 쓰면 대처가 간단해지며 유기 생명체에게도 어느 정도 피해를 줍니다.
+T31881	The blaster cannon is a favorite among captains wealthy enough to hire experienced, dangerous crews and who might need a way to take them out quick if things go bad.	블래스터 대포는 경험 많고 위험한 선원들을 고용할 만큼 부유하고, 상황이 나빠지면 그들을 재빨리 처리할 수단이 필요할 수 있는 선장들이 즐겨 찾는 무기입니다.
+T31883	Attributed to Empress Teta, this blade speaks of her background as a warrior and her willingness to be on the frontline of the Great Hyperspace War a thousand years ago.	테타 여제의 것으로 알려진 이 검은 그녀의 전사 출신 배경과, 천 년 전 대하이퍼스페이스 전쟁에서 기꺼이 최전선에 섰던 의지를 말해 줍니다.
+T31897	Excess energy from the generator in this vibrosword is conducted directly through the blades. Also possessing a rare lightsaber-deflecting cortosis weave, this weapon is a deadly Echani masterpiece.	이 진동검의 발전기에서 나오는 잉여 에너지는 칼날을 통해 곧바로 전도됩니다. 라이트세이버를 튕겨 내는 희귀한 코르토시스 직조까지 갖춘 이 무기는 치명적인 에차니의 걸작입니다.
+T31898	Special:\nUpgradeable, Melee\n\nYusanis was the most famous of Echani warriors, fighting against oppression and villainy until encountering Darth Revan. Discovering that Revan had killed an Echani senator, Yusanis attempted to tell authorities but fell to the powers of the Sith Lord despite his own impressive abilities and the cortosis weave inherent in all Echani vibroblades.	특수:\n개조 가능, 근접\n\n유사니스는 가장 유명한 에차니 전사로, 다스 레반을 만나기 전까지 억압과 악에 맞서 싸웠습니다. 레반이 에차니 원로원 의원을 죽였음을 알게 된 유사니스는 당국에 알리려 했지만, 자신의 뛰어난 능력과 모든 에차니 진동날에 내재한 코르토시스 직조에도 불구하고 시스 군주의 힘에 쓰러졌습니다.
+T31906	Special:\nUpgradeable, Melee\n\nThe great Bacca was hunting the Shadowlands ages ago when an alien ship crashed through the forest. He saw that first contact as a warning of the destruction outsiders could bring. Made from the debris, this sword is a reminder for his people that trust must be given cautiously, and only to those who have earned it.	특수:\n개조 가능, 근접\n\n위대한 바카는 아주 오래전 그림자 지대에서 사냥하던 중 외계 우주선이 숲을 뚫고 추락하는 것을 보았습니다. 그는 그 첫 접촉을 외부인이 가져올 파괴의 경고로 받아들였습니다. 잔해로 만든 이 검은 그의 부족에게 신뢰는 조심스럽게, 그리고 자격을 얻은 자에게만 주어야 한다는 것을 일깨워 줍니다.
+T31961	Shari	샤리
+T31972	Sandral Droids	샌드랄 드로이드
+T31973	Rahasia in her room	자기 방에 있는 라하시아
+T32017	Duncan initiates	던컨 입문자
+T32031	Incomplete Droid	미완성 드로이드
+T32033	Shop Droid	상점 드로이드
+T32036	Slave	노예
+T32058	Krayt Dragon Transition	크레이트 드래곤 전환
+T32062	Remaining Feats	남은 특기
+T32109	A skillful rogue that gets by on stealth and guile.	은신과 잔꾀로 살아가는 노련한 무뢰한입니다.
+T32110	An explorer most at home on the fringes of space.	우주의 변경에서 가장 편안함을 느끼는 탐험가입니다.
+T32111	A battle-ready fighter with no equal in combat.	전투에서 견줄 자가 없는 백전노장 전사입니다.
+T32112	Modifier	수정치
+T32121	Action	행동
+T32122	Leader	리더
+T32125	A crystal is found in the remains of the egg.	알의 잔해에서 크리스탈이 발견되었다.
+T32128	[The chamber beyond this door is filled with water.]	[이 문 너머의 방은 물로 가득 차 있다.]
+T32133	Select Store List	상점 목록 선택
+T32134	Select Inventory List	인벤토리 목록 선택
+T32157	The body of Calder Nettic. He was apparently shot from behind with a blaster.	칼더 네틱의 시신. 블래스터에 뒤에서 맞은 것으로 보인다.
+T32158	These devices use a pair of vaporators to condense moisture from the air, albeit in small amounts over a long period of time. Droughts can last for centuries on some desert worlds, so this may be the only means to obtain water.	이 장치는 증발기 한 쌍으로 공기 중의 수분을 응축하는데, 오랜 시간에 걸쳐 소량만 얻을 수 있다. 일부 사막 행성에서는 가뭄이 수백 년씩 이어지기도 하니, 이것이 물을 얻는 유일한 수단일 수도 있다.
+T32159	This is a highly pungent mixture of local plants and fungus. Banthas apparently find it irresistible, though it's doubtful any intelligent species would willingly call it food.	이 지역 식물과 균류를 섞은 지독한 냄새의 혼합물이다. 밴사들은 이것을 뿌리치지 못하는 듯하지만, 지성을 가진 종족이 기꺼이 음식이라 부를 만한 것은 못 된다.
+T32171	Party Inventory	파티 소지품
+T32177	Completed Quests	완료한 퀘스트
+T32178	Active Quests	진행 중인 퀘스트
+T32180	Party Selection	파티 선택
+T32181	Map	지도
+T32182	Quest Items	퀘스트 아이템
+T32203	Granted	획득
+T32204	Selected	선택됨
+T32210	A day passes in preperation. Uthar then takes you and Yuthura to the Sith tomb.	준비로 하루가 흐른다. 이후 우타르가 당신과 유투라를 시스 무덤으로 데려간다.
+T32220	[This door has been damaged and will not open.]	[이 문은 손상되어 열리지 않는다.]
+T32235	[Water has been transferred to an adjoining pressure chamber.]	[물이 인접한 압력실로 옮겨졌다.]
+T32273	These are the intricate robes of a Sand People warrior. They seem to be in good condition, and might allow a wearer to superficially appear to be a member of the Sand People species.	샌드 피플 전사의 정교한 로브다. 상태가 좋아 보이며, 입으면 겉보기에는 샌드 피플 종족의 일원처럼 보일 수 있다.
+T32274	The gaffi is the traditional melee weapon of the Sand People, and while they may also use stolen blasters from time to time, these remain very personal items.	가피는 샌드 피플의 전통 근접 무기입니다. 이따금 훔친 블래스터를 쓰기도 하지만 그것들은 아주 개인적인 물건으로 남습니다.
+T32275	The gaffi stick, or gaderffii, is the traditional melee weapon of the Sand People. Crafted out of whatever salvage is at hand, they can be very effective in close combat.	가피 스틱, 즉 가데르피는 샌드 피플의 전통 근접 무기다. 손에 닿는 폐품으로 만들어졌지만 근접전에서 매우 효과적일 수 있다.
+T32276	A variation of the traditional gaffi stick, or gaderffii, marked as a chieftain's weapon by its slightly more ornate appearance and better construction.	전통 가피 스틱, 즉 가데르피의 변형으로, 약간 더 화려한 외양과 더 나은 제작 솜씨로 족장의 무기임을 알 수 있다.
+T32289	not available	사용 불가
+T32320	How much do you wager?	얼마를 걸겠습니까?
+T32323	Choose Sidedeck	사이드 덱 고르기
+T32324	Select Card	카드 선택
+T32326	Available cards	고를 수 있는 카드
+T32327	Chosen cards	고른 카드
+T32328	Player Hand	플레이어 패
+T32329	Opponent Hand	상대 패
+T32331	Flip Hand Card	패 카드 뒤집기
+T32340	Opponent	상대
+T32341	<CUSTOM51> seconds to complete depressurization. 	감압 완료까지 <CUSTOM51>초.
+T32342	This full body armor could be used to fool people into thinking the wearer was one of the Sith.	이 전신 갑옷을 입으면 사람들이 착용자를 시스로 착각하게 만들 수 있다.
+T32362	Concerning demolitions, the Bothans prefer well-equipped droids for the task of explosives management, and invest research accordingly. A droid must have basic Demolitions software (paid points into the skill) to benefit from this item.	폭파 작업에 있어 보선족은 폭발물 관리를 장비가 잘 갖춰진 드로이드에게 맡기는 것을 선호하며 그에 맞춰 연구에 투자한다. 이 아이템의 혜택을 받으려면 드로이드에게 기본 폭파 소프트웨어(기술에 포인트 투자)가 있어야 한다.
+T32363	This basic probe improves a droid's demolitions capabilities, allowing for more sensitive adjustments of volatile substances. A droid must have basic Demolitions software (paid points into the skill) to benefit from this item.	이 기본형 탐사기는 드로이드의 폭파 능력을 향상시켜 휘발성 물질을 더 정밀하게 조정할 수 있게 한다. 이 아이템의 혜택을 받으려면 드로이드에게 기본 폭파 소프트웨어(기술에 포인트 투자)가 있어야 한다.
+T32364	Wartime contracts over the last forty years saw a great deal of money poured into Verpine droid modifications, particularly in the area of demolitions. A droid must have basic Demolitions software (paid points into the skill) to benefit from this item.	지난 40년간의 전시 계약으로 베르핀 드로이드 개조, 특히 폭파 분야에 막대한 자금이 투입되었다. 이 아이템의 혜택을 받으려면 드로이드에게 기본 폭파 소프트웨어(기술에 포인트 투자)가 있어야 한다.
+T32365	Gamorrean Battleaxes, much like their namesake species, are heavy, unsubtle, and generally a very damaging influence in almost any situation.	가모리안 전투 도끼는 이름의 유래가 된 종족처럼 무겁고 투박하며, 거의 어떤 상황에서도 대체로 매우 큰 피해를 입히는 존재다.
+T32366	Though initially they might seem cumbersome, Wookiee Warblades are actually a very efficient design. Kept in continual motion, they can cut a swath through almost anything.	처음에는 다루기 번거로워 보이지만 우키 워블레이드는 사실 매우 효율적인 설계다. 계속 움직이게 두면 거의 무엇이든 베어 낼 수 있다.
+T32378	This droid appears to be heavily armed, though it is ignoring you for now.	이 드로이드는 중무장한 것 같지만 지금은 당신을 무시하고 있다.
+T32420	The Star Forge is under assault from the entire Republic fleet! If I don't use my Battle Meditation to turn the tide, Admiral Dodonna's capital ships will destroy the Star Forge.	스타 포지가 공화국 함대 전체의 공격을 받고 있어! 내가 전투 명상으로 전세를 뒤집지 않으면, 도도나 제독의 주력함들이 스타 포지를 파괴할 거야.
+T32466	Dark Jedi Robe	다크 제다이 로브
+T32467	Dark Jedi Knight Robe	다크 제다이 기사 로브
+T32468	Dark Jedi Master Robe	다크 제다이 마스터 로브
+T32469	Sensor Probe	감지 탐사기
+T32470	Verpine Demolitions Probe	베르핀 폭파 탐사기
+T32471	Bothan Demolitions Probe	보선 폭파 탐사기
+T32496	Insta-kill Pistol	즉사 권총
+T32497	The most common weapon of bravados and smugglers, the blaster pistol fires a high-energy particle beam designed for short-range combat.	허풍쟁이와 밀수업자들이 가장 흔히 쓰는 무기인 블래스터 권총은 근거리 전투용으로 설계된 고에너지 입자 광선을 발사합니다.
+T32498	These exotic weapons are rare, and most often associated with Jedi attracted to the dark side of the Force, for whom reckless aggression is sometimes considered an asset.	이 이색적인 무기는 드물며, 대개 포스의 다크 사이드에 끌린 제다이와 연관됩니다. 그들에게 무모한 공격성은 때로 장점으로 여겨집니다.
+T32501	Crystal, Blue	크리스탈, 파랑
+T32503	Crystal, Yellow	크리스탈, 노랑
+T32505	Crystal, Green	크리스탈, 초록
+T32507	Crystal, Violet	크리스탈, 보라
+T32509	Crystal, Red	크리스탈, 빨강
+T32511	Lightsabers can come in shorter styles, often used in the offhand during two-weapon fighting. As in larger versions, different focusing crystals can produce additional effects.	라이트세이버는 더 짧은 형태로도 나오며 주로 쌍수 전투에서 보조 손에 쓰입니다. 큰 것과 마찬가지로 서로 다른 집속 크리스털이 추가 효과를 낼 수 있습니다.
+T33210	Conversation Weapon Tester	대화 무기 테스터
+T33215	Static Door	고정 문
+T33383	Lur Arka	루르 아카
+T33384	Sulas	술라스
+T33385	Lightsaber Crystal, Blue	라이트세이버 크리스탈, 파랑
+T33386	Lightsaber Crystal, Yellow	라이트세이버 크리스탈, 노랑
+T33390	General Store	잡화점
+T33391	Jedi Quarter	제다이 구역
+T33394	Council Chamber	평의회 회의실
+T33395	Enclave Exit	엔클레이브 출구
+T33397	Auto door	자동문
+T33418	Farmer	농부
+T33419	Casus' Diary	카서스의 일기
+T33420	This is the diary of Casus Sandral, amateur archeologist. It details his efforts to discover the source of the ancient ruins found across the surface of Dantooine. Upon reading it, you gather that he had found some correlation between the ruins and something called the 'Rak'.	아마추어 고고학자 카서스 샌드랄의 일기다. 단투인 지표면 곳곳에서 발견되는 고대 유적의 근원을 밝히려던 그의 노력이 상세히 적혀 있다. 읽어 보니 그는 유적과 '라크'라는 무언가 사이에 어떤 연관이 있음을 알아낸 듯하다.
+T33421	Mandalorian Datapad	만달로리안 데이터패드
+T33422	  Jarg, did you remember not to take the XT-model bike out today?  There was something funny with one of the intakes, and I thought it could jam.\n  Ha!  Consider yourself lucky!  If someone was dumb enough to take that thing out he would have ploughed right into the ground within a kilometer.	  자그, XT형 바이크는 오늘 타지 말라고 한 거 기억해? 흡기구 쪽에 이상한 문제가 있어서 걸릴 수 있겠다고 생각했거든.\n  하! 운 좋은 줄 알아! 어떤 멍청이가 그걸 끌고 나갔다면 1킬로미터도 못 가서 땅바닥에 곤두박질쳤을 거야.
+T33423	Dead Settler	죽은 정착민
+T33440	  Jarg went missing in Sector B, then Reeza saw someone moving south of there.  Take a couple troops and find out who it is.\n  If they look suspicious: terminate.	  자그는 B 구역에서 실종됐고, 그 뒤 리자가 그 남쪽에서 누군가 움직이는 걸 봤다. 병력 몇 명을 데리고 누군지 확인해라.\n  수상해 보이면: 제거해.
+T33441	Calder Nettic	칼더 네틱
+T33458	  Tandore, the damn farmers in Sector E aren't giving up their stuff.  We're going to go pay them a visit and crush the spirit out of them.  Make sure no one runs across this stash, or Sherruk will have your hide!\n  We're going to meet with him south of the Matale estate in a couple hours, and go from there. Don't screw it up this time!	  탄도르, E 구역의 빌어먹을 농부들이 물건을 내놓지 않고 있다. 우리가 찾아가서 기를 꺾어 놓을 거다. 아무도 이 은닉처를 발견하지 못하게 해라. 안 그러면 셰룩이 네 가죽을 벗길 거다!\n  두어 시간 뒤에 마탈레 저택 남쪽에서 그와 만나 거기서부터 움직일 거다. 이번에는 망치지 마라!
+T33561	Faulty War Droid	결함 있는 전쟁 드로이드
+T33562	Sandral Sentry Droid	샌드랄 감시 드로이드
+T33563	This key opens the rear door to the Sandral Estate.	이 열쇠는 샌드랄 저택의 뒷문을 연다.
+T33565	Security Control Room	보안 통제실
+T34209	Jor Ul	조르 울
+T34210	Kurax	쿠락스
+T34211	Lurze	루르제
+T34212	Kesh	케쉬
+T34213	Nubassa	누바사
+T34214	Sasha	사샤
+T34215	Gizka Poison	기즈카 독
+T34216	Spice	향신료
+T34217	There are several kilograms of illegal spice here, tightly wrapped and sealed.	단단히 포장되고 봉인된 불법 스파이스가 몇 킬로그램 있다.
+T34218	Strange Box	이상한 상자
+T34219	The box is rather light and small, made out of an odd metal allow. It appears to have no lock and could probably be opened quite easily.	상자는 꽤 가볍고 작으며 이상한 합금으로 만들어졌다. 자물쇠가 없는 듯해서 아마 쉽게 열 수 있을 것이다.
+T34221	This locker is made of a very sturdy metal and has a complex lock with an attached pad. It will likely be very difficult to break into without the proper code.	이 사물함은 매우 튼튼한 금속으로 만들어졌고 패드가 달린 복잡한 잠금장치가 있다. 올바른 코드 없이는 열기가 매우 어려울 것이다.
+T34298	Starboard Section	우현 구역
+T34343	Power Conduit	동력 도관
+T34355	To the Great Walkway	대보행로로
+T34358	Eli Gand's Outpost	엘리 간드의 전초기지
+T34382	Damaged Sentry Droid	손상된 경비 드로이드
+T34383	A sentry droid damaged by hostile wildlife.	야생 동물에게 손상된 경비 드로이드다.
+T34384	To the Czerka Dock	체르카 부두로
+T34385	Rwookrrorro Village	르우크로로 마을
+T34392	Chieftain's Hall	족장의 회관
+T34393	Holder of the Laws	율법 수호자
+T34394	Home of Woorwill	우어윌의 집
+T34402	This bolt casing was abandoned next to Rorworr's corpse, likely by whoever killed him. Bowcasters and the accompanying bolt casings are very personal items among the Wookiees, and are adorned with traditional family symbols and other identifying marks. It is possible the owner of this one could be identified by a knowledgeable Wookiee.	로워의 시신 옆에 버려져 있던 볼트 탄피다. 그를 죽인 자가 남긴 것일 가능성이 높다. 우키에게 보우캐스터와 그 탄피는 매우 개인적인 물건으로, 가문의 전통 문양과 식별 표식으로 장식되어 있다. 아는 우키라면 이 탄피의 주인을 알아볼 수도 있다.
+T34403	Replaying the last memory of this damaged droid reveals that it and its owners were the victims of an ambush by someone named Eli. The name "Matton" was also mentioned.	손상된 드로이드의 마지막 기억을 재생해 보니, 이 드로이드와 주인들은 엘리라는 자에게 매복 공격을 당한 것으로 보인다. '매튼'이라는 이름도 언급되었다.
+T34406	Ritual Beast	의식용 짐승
+T34535	Toll	톨
+T34536	Apkar	앱카
+T34537	Sith Medallion	시스 메달리온
+T34538	This medallion is clearly marked with the insignia of the Sith, and otherwise consists of a shiny black onyx-like material. It is unlikely to be very valuable, but is quite distinctive.	시스의 문장이 뚜렷하게 새겨진 메달리온으로, 오닉스 같은 윤기 나는 검은 소재로 만들어졌다. 값어치가 클 것 같지는 않지만 매우 독특하게 생겼다.
+T34539	Exit from Dreshdae	드레시데이 출구
+T34540	Terminal 1	단말기 1
+T34541	Terminal 2	단말기 2
+T34542	Kiosk 1	키오스크 1
+T34543	Kiosk 2	키오스크 2
+T34544	Kiosk 3	키오스크 3
+T34545	Space Ship	우주선
+T34550	Czerka Store	체르카 상점
+T34572	This medallion is clearly marked with the insignia of the Sith. It is made with an unknown onyx-like material, and while it is distinctive it is probably not very valuable in and of itself.	시스의 문장이 뚜렷하게 새겨진 메달리온이다. 정체불명의 오닉스 같은 소재로 만들어졌으며, 독특하기는 하지만 그 자체로 값어치가 크지는 않을 것이다.
+T34581	These animal droppings have a disgusting, phosphorous-like odor as well as a very acidic nature. While handling the substance is not pleasant, it may prove useful.	이 동물의 배설물은 인 같은 역겨운 냄새가 나고 산성이 매우 강하다. 다루기 불쾌하지만 쓸모가 있을지도 모른다.
+T34632	This datapad contains coded instructions from Master Uthar to someone by the name of Adrenas. You are not sure what the instructions detail, save that he requires the chamberlain to go to Dreshdae to gather the ingredients.	마스터 우타르가 아드레나스라는 자에게 보낸 암호화된 지시가 담긴 데이터패드다. 지시 내용이 정확히 무엇인지는 알 수 없지만, 시종장에게 재료를 모으러 드레시데이로 가라고 요구하고 있다는 것은 알 수 있다.
+T34633	This small electronic device appears to be completely self-operating. Once attached to a specific surface, it will begin deploying whatever trap is inside. Yuthura has not explained exactly what the device does... simply that it must be placed inside Master Uthar's bed in order to function.	완전 자동으로 작동하는 듯한 작은 전자 장치다. 특정한 표면에 부착하면 내부에 든 함정이 가동되기 시작한다. 유투라는 이 장치가 정확히 무슨 일을 하는지 설명하지 않았다... 다만 마스터 우타르의 침대 안에 설치해야 작동한다는 말뿐이었다.
+T34634	This is a small identification card marking you as a student within the Sith monastery on Korriban. It will allow you to come and go as you wish.	코리반의 시스 수도원 학생임을 나타내는 작은 신분증이다. 이걸 가지고 있으면 마음대로 출입할 수 있다.
+T34635	Passcard	출입 카드
+T34636	These passcards act as keys to the academy bedrooms... this one specifically meant for the bedroom of Master Uthar.	아카데미 침실의 열쇠 역할을 하는 출입 카드다... 이것은 마스터 우타르의 침실 전용이다.
+T34637	Guard Room	경비실
+T34638	Interrogation Room	심문실
+T34639	Dueling Room	결투실
+T34640	Dreshdae	드레시데이
+T34666	Sith Patrol	시스 순찰대
+T34667	This small crystal supposedly holds holographic recordings of the ancient Sith... information which could be incredibly valuable. There's no telling how long the holocron has been lost in the area, nor how well it works.	고대 시스의 홀로그램 기록이 담겼다고 알려진 작은 수정이다... 엄청난 가치가 있을 수도 있는 정보다. 이 홀로크론이 이 지역에서 얼마나 오래 분실되어 있었는지, 얼마나 제대로 작동할지는 알 수 없다.
+T34668	Entrance to Academy	아카데미 입구
+T34670	Tomb of Marko Ragnos	마르코 라그노스의 무덤
+T34718	The datapad appears to be the journal of a Sith archaeologist by the name of Veren Gal. Most of it consists of uninteresting notes on the geology of the tomb's caverns, but the final entry is as follows:\n\n"Strangely enough, I've found traces of Therangen in the tomb. This is an unstable black rock used as fuel by lesser races... perhaps the ancient Sith on Korriban used it as a power source? It is a volatile and dangerous substance, and reacts violently to fire. I will have to be careful."	베렌 갈이라는 시스 고고학자의 일지로 보이는 데이터패드다. 대부분은 무덤 동굴의 지질에 관한 따분한 기록이지만, 마지막 기록은 다음과 같다.\n\n"이상하게도 무덤에서 세랑겐의 흔적을 발견했다. 하급 종족들이 연료로 쓰는 불안정한 검은 암석이다... 어쩌면 고대 코리반의 시스들은 이것을 동력원으로 썼을지도 모른다. 휘발성이 강하고 위험한 물질이며 불에 격렬하게 반응한다. 조심해야겠다."
+T34719	This datapad seems to have once belonged to an enterprising young Sith student who had ventured into the tomb in search of Ajunta Pall's sword. One of his entries is of particular note:\n\n"There has got to be a way to get past this obelisk blocking the bridge! It seems to be made of some kind of unstable material... I'm willing to bet some kind of energy discharge will set it off. Blaster fire isn't doing the trick, however. I'll have to try some kind of explosive. I just hope that guard droid over there is as defunct as it looks."	아준타 팔의 검을 찾으러 무덤에 들어간 진취적인 젊은 시스 학생의 것으로 보이는 데이터패드다. 특히 눈에 띄는 기록이 하나 있다.\n\n"다리를 가로막은 이 오벨리스크를 지나갈 방법이 반드시 있을 거다! 불안정한 물질로 만들어진 모양인데... 에너지 방전을 가하면 터질 게 분명하다. 하지만 블래스터로는 소용이 없다. 폭발물 같은 걸 써 봐야겠다. 저기 있는 경비 드로이드가 보기처럼 고장 났기를 바랄 뿐이다."
+T34729	Therangen Obelisk	세랑겐 오벨리스크
+T34772	This thick stone tablet is covered with ancient runes of an unknown language. It is extremely cold to the touch and has almost a sinister aura about it.\nRecently carved into the side of the tablet appears to be a primer... no doubt intended to provide a means to translate the runes.	미지의 언어로 된 고대 룬 문자가 빽빽이 새겨진 두꺼운 석판이다. 만지면 몹시 차갑고 어딘가 불길한 기운이 감돈다.\n최근 석판 옆면에 입문서 같은 것이 새겨져 있다... 룬 문자를 해독하는 데 쓰라는 의도가 분명하다.
+T34790	Sith Lightsaber	시스 라이트세이버
+T34791	This lightsaber is quite intricate in its design, the hilt covered in delicate runes and inlaid with black markings. No doubt the purpose of the weapon is primarily ceremonial, though it certainly seems to perform as a lightsaber should.	매우 정교하게 만들어진 라이트세이버로, 손잡이에 섬세한 룬 문자와 검은 상감 무늬가 새겨져 있다. 주된 용도는 의식용일 것이 분명하지만, 라이트세이버로서의 성능에도 부족함은 없어 보인다.
+T34792	This is an incredibly large and powerful version of a standard cold grenade. When used, its blast will likely affect quite a large area.	표준 냉각 수류탄을 엄청나게 크고 강력하게 만든 것이다. 사용하면 아주 넓은 범위에 폭발이 미칠 것이다.
+T34793	This is an incredibly large and powerful version of a standard fire grenade. When used, its blast will likely affect quite a large area.	표준 화염 수류탄을 엄청나게 크고 강력하게 만든 것이다. 사용하면 아주 넓은 범위에 폭발이 미칠 것이다.
+T34794	This datapad appears to be the journal of a Sith who quite obviously did not make it past this portion of his final test. Most of the journal consists of the Sith's account of gaining enough prestige with Master Uthar to take this test... only the final entry appears to concern the test, itself:\n\n"It seems I need to get across the pool of acid in the central chamber if I am to complete my test, here, but that is not going to be easy. The runes name one obelisk the 'Pillar of Fire'... while the other is the 'Pillar of Ice'. I can only assume that one of the pillars leads to a way to remove the acid pool. Fire or ice... wouldn't fire create toxic fumes? I'm not sure. Maybe freezing the pool would be safer. Well... I'll worry about that once I bypass the terentatek beasts. If I can. I suppose it's now or never."	최종 시험의 이 구간조차 넘지 못한 것이 분명한 시스의 일지로 보이는 데이터패드다. 일지의 대부분은 이 시험에 도전할 만큼 마스터 우타르에게 인정받기까지의 과정을 적은 것이고... 시험 자체에 관한 내용은 마지막 기록뿐이다.\n\n"시험을 마치려면 중앙 홀의 산성 웅덩이를 건너야 하는 모양인데, 쉽지 않을 것 같다. 룬 문자에 따르면 오벨리스크 하나는 '불의 기둥', 다른 하나는 '얼음의 기둥'이다. 둘 중 하나가 산성 웅덩이를 없앨 방법으로 이어지리라 짐작할 뿐이다. 불 아니면 얼음... 불을 쓰면 독성 연기가 나지 않을까? 잘 모르겠다. 웅덩이를 얼리는 편이 더 안전할지도. 뭐... 그건 터렌테텍 놈들을 따돌린 뒤에 걱정하자. 따돌릴 수 있다면 말이지. 이제 하느냐 마느냐다."
+T34872	Decommisioned Droid	폐기된 드로이드
+T34873	Torturer	고문관
+T34878	Bandoleer	탄띠
+T34879	Droid Upgrades	드로이드 업그레이드
+T34880	Torture Cage	고문 우리
+T34881	Torture Control	고문 제어 장치
+T34882	Storage Cylinder	저장 실린더
+T34883	Storage Box	보관 상자
+T34977	Decomissioned Droid	폐기된 드로이드
+T34978	Datapad entry: \nWe've set up a repair station at the storage room airlock to fix the damage to the bridge hull. Get the space suits from the armory and send a team out as soon as possible.	데이터패드 기록: \n함교 선체 손상을 수리할 정비소를 보관실 기밀실에 설치했다. 무기고에서 우주복을 챙겨 최대한 빨리 팀을 내보내라.
+T34981	Bridge Storage	함교 보관실
+T34982	Armory	무기고
+T34983	Security Equipment	보안 장비
+T34984	Armor Locker	방어구 보관함
+T34985	Grenades	수류탄
+T34986	Gun Locker	총기 보관함
+T35007	Ahto City Prison	아토 시티 감옥
+T35008	West Central Courtyard	중앙 서쪽 광장
+T35011	Sith recruiter	시스 모집관
+T35015	Cleaning Droid	청소 드로이드
+T35016	Swoop Racers Only	스웁 레이서 전용
+T35017	Swoop Registration	스웁 등록소
+T35019	Sith Embassy	시스 대사관
+T35020	East Central Courtyard	중앙 동쪽 광장
+T35021	Shop	상점
+T35036	Republic Enclave Key	공화국 거주구 열쇠
+T35037	An access key to the outer doors of the Republic Enclave in Ahto City.	아토 시티 공화국 거주구의 외부 출입문 열쇠다.
+T35038	Visitor's Area	방문객 구역
+T35039	Kolto Distribution Center	콜토 유통 센터
+T35040	West Courtyard	서쪽 광장
+T35041	Docking Bay	정박장
+T35042	Ahto City	아토 시티
+T35043	Raw Kolto	원시 콜토
+T35168	Submersible Bay Key	잠수정 정박장 열쇠
+T35169	Key to the Submarine Bay in the Republic Enclave in Ahto City.	아토 시티 공화국 거주구의 잠수함 정박장 열쇠다.
+T35170	Murder Recording	살인 녹화 영상
+T35171	A recording of an older man murdering a young Sith woman.	나이 든 남자가 젊은 시스 여자를 살해하는 장면이 담긴 녹화 영상이다.
+T35172	A passcard used to enter the Sith Base in Ahto City.	아토 시티의 시스 기지에 출입할 때 쓰는 출입 카드다.
+T35173	Sith Hangar Key	시스 격납고 열쇠
+T35174	A key card to the Sith Reserved Hangar in Ahto City.	아토 시티의 시스 전용 격납고 키 카드다.
+T35175	Visitor's Hotel	방문객 호텔
+T35176	Republic Embassy	공화국 대사관
+T35177	Restricted Access	출입 제한 구역
+T35178	East Courtyard	동쪽 광장
+T35179	Submersible	잠수정
+T35285	  In regards to the system in place to cycle water from the ocean to the thermal heaters:\n  What were you thinking?!? What made you put that airlock mechanism on the only other path to the north side of the base?? Now everyone has to know how to cycle the water out of one room and into the adjoining one for each of the three rooms in sequence without accidental flooding the room they're in. We lost seven troopers just this week!\n  Next time I'm there you better show me how to do it properly! I can't afford to lose any more of my aides while trying to get to the Selkath!	  바닷물을 열 히터로 순환시키는 시스템 건에 대해:\n  대체 무슨 생각이었나?!? 왜 기지 북쪽으로 가는 유일한 다른 길에 에어록 장치를 설치했지?? 이제 모두가 세 개의 방을 차례로 지나며, 자기가 있는 방이 갑자기 잠기지 않게 한 방에서 물을 빼고 인접한 방으로 넣는 법을 알아야 한다. 이번 주에만 병사 일곱 명을 잃었다!\n  다음에 내가 갈 때 제대로 하는 법을 보여 줘! 셀카스에게 가려다 내 보좌관들을 더 잃을 여유는 없다!
+T35286	Data Module	데이터 모듈
+T35287	This is an encrypted data module retrieved from the remains of a Republic droid.	공화국 드로이드의 잔해에서 회수한 암호화된 데이터 모듈이다.
+T35288	  These appear to be the personal notes of the Dark Jedi Master in charge of the Sith base on Manaan. It seems that the Sith have been trying to turn impressionable young Selkath over to the dark side.\n  After reading the lengthy progress reports on this topic, it seems that the final plan was to use these young Selkath to overthrow the current government and install a puppet government that the Sith would dominate.	  마나안 시스 기지를 책임지는 다크 제다이 마스터의 개인 기록으로 보인다. 시스가 감수성 강한 젊은 셀카스들을 어둠의 편으로 끌어들이려 해 왔던 모양이다.\n  이에 관한 방대한 진행 보고서를 읽어 보니, 최종 계획은 이 젊은 셀카스들을 이용해 현 정부를 전복하고 시스가 지배할 괴뢰 정부를 세우는 것이었던 듯하다.
+T35290	Flow Control Room	유량 제어실
+T35291	East Barracks	동쪽 막사
+T35293	Information Analysis Room	정보 분석실
+T35294	West Barracks	서쪽 막사
+T35295	Disassembly Room	분해실
+T35296	South Computer Room	남쪽 컴퓨터실
+T35297	West Lounge	서쪽 휴게실
+T35298	Diagnostic Room	진단실
+T35299	Dormitory	기숙사
+T35300	North Computer Room	북쪽 컴퓨터실
+T35302	Desk	책상
+T35303	Door Control	문 제어
+T35304	Flow Control	유량 제어
+T35306	Steam vent	증기 배출구
+T35308	Steam Vent 1	증기 배출구 1
+T35309	Steam Vent 2	증기 배출구 2
+T35310	Steam Vent 3	증기 배출구 3
+T35311	Steam Vent 4	증기 배출구 4
+T35312	Steam Vent 5	증기 배출구 5
+T35313	Steam Vent 6	증기 배출구 6
+T35314	Steam Vent 7	증기 배출구 7
+T35385	Faulty Patrol Droid	고장 난 순찰 드로이드
+T35386	Heavy Sentry Droid	중무장 경비 드로이드
+T35388	Scientist's Memo	과학자의 메모
+T35389	  In response to those firaxan sharks outside I managed to whip up a little something in one of the workrooms. This is a sonic emitter which should scare them off. The sound seems to work a lot better underwater than through the air and if you fix it on the outside of an envirosuit, just push the button every time they get near and you'll have no problems.\n  So I was just wondering... when am I going to get that raise?\n                      -- Caal Jordan	  밖에 있는 파이락산 상어 놈들 때문에 작업실에서 뭘 좀 만들어 봤다. 놈들을 쫓아낼 음파 발생기다. 소리는 공기 중보다 물속에서 훨씬 잘 퍼지니까, 환경복 바깥에 달아 놓고 놈들이 다가올 때마다 버튼만 누르면 아무 문제 없을 거다.\n  그런데 말이야... 내 월급은 언제 오르는 거지?\n                      -- 칼 조던
+T35390	Body Parts	신체 일부
+T35391	The mangled and bloody remains of humans, Twi'leks and less identifiable species.	인간, 트와일렉, 그리고 정체를 알 수 없는 종족들의 처참하고 피투성이인 잔해다.
+T35392	This is a variant of a standard model envirosuit used to protect its occupant from hostile environmental conditions. In this case it has been specifically modified to withstand tremendous undersea pressures.	착용자를 적대적인 환경 조건으로부터 보호하는 표준형 환경복의 변형 모델이다. 이 제품은 엄청난 해저 수압을 견디도록 특별히 개조되었다.
+T35393	Sonic Emitter	음파 발생기
+T35394	This device emits a powerful sonic pulse useful for scaring off or stunning various wildlife. It normally has an extremely limited range, but in an underwater environment the signal would travel quite a distance. It has proven quite lethal to several species of firaxan sharks.	강력한 음파 펄스를 발생시켜 각종 야생 동물을 쫓거나 기절시키는 장치다. 보통은 유효 범위가 극히 짧지만, 물속에서는 신호가 훨씬 멀리 퍼진다. 파이락산 상어 몇 종에게는 치명적인 것으로 입증되었다.
+T35397	Whimpering Locker	흐느끼는 보관함
+T35419	Chemical Cannister	화학 약품 통
+T35420	A cannister containing a chemical toxic to firaxan sharks.	파이락산 상어에게 유독한 화학 물질이 든 통이다.
+T35430	Captive Jedi	사로잡힌 제다이
+T35456	East Door	동쪽 문
+T35457	Elevator Door	승강기 문
+T35458	West Door	서쪽 문
+T35507	Star Forge - Trooper Encounter	스타 포지 - 병사 조우
+T35508	Star Forge - Apprentice Encounter	스타 포지 - 도제 조우
+T35511	Metal Cylinder	금속 실린더
+T35566	Generator Terminal Assassin	발전기 단말기 암살자
+T35568	Generator Terminal Assault 2	발전기 단말기 공격 2
+T35569	Generator Terminal Assault 4	발전기 단말기 공격 4
+T35629	Admiral Saul Karath	솔 카라스 제독
+T35832	Larrim	라림
+T35834	To Upper City	상층 도시로
+T35835	Apartment Door	아파트 문
+T35843	This full body armor doesn't look as if provides much protection, but it could be used to fool people into thinking the wearer was one of the Sith.	이 전신 갑옷은 별로 방어력이 좋아 보이지 않지만, 착용자를 시스로 착각하게 만들 수는 있다.
+T35844	These official looking papers identify the bearer as being on special assignment by order of the Sith government of Taris. They also warn of gruesome penalties for anyone foolish enough to challenge the bearer.	소지자가 타리스 시스 정부의 명령에 따라 특별 임무를 수행 중임을 증명하는 공식 서류다. 소지자에게 맞서는 어리석은 자에게는 끔찍한 처벌이 따를 것이라는 경고도 적혀 있다.
+T35845	To Apartments	아파트로
+T35846	To Upper City South	상층 도시 남부로
+T35847	Droid Shop	드로이드 상점
+T35854	Salvage Droid	구조 드로이드
+T35855	This powerful detonator is extremely complicated. Only someone trained in its use could set and activate it.	이 강력한 기폭 장치는 극히 복잡하다. 사용법을 훈련받은 사람만 설정하고 작동시킬 수 있다.
+T35856	Kebla's Shop	케블라의 상점
+T35858	To Upper City North	상층 도시 북부로
+T35859	Equipment Emporium	장비 전문점
+T35871	Largo	라르고
+T35886	Arena Door	경기장 문
+T35887	Arena Monitor	경기장 모니터
+T35893	To Apartment Complex	아파트 단지로
+T35916	Strong Box	금고
+T35970	Ja'Gatcha	자가차
+T36002	Malfunctioning Droid	오작동하는 드로이드
+T36003	Rusted Droid	녹슨 드로이드
+T36005	This journal details the search for the Promised Land carried out by Rukil's Apprentice.  Most of the entries are mundane; however, the last entry is quite interesting:\n\n"I have uncovered evidence that others have been seeking out the fabled land, and that their treks have led them into the sewers.  I have decided that I must go there as well."	루킬의 제자가 약속의 땅을 찾아 나선 여정을 기록한 일지다. 대부분은 평범한 기록이지만, 마지막 기록은 매우 흥미롭다.\n\n"전설의 땅을 찾는 이들이 또 있고, 그들의 여정이 하수도로 이어졌다는 증거를 찾았다. 나도 그곳으로 가기로 했다."
+T36006	This journal is a record of the long and difficult search to find the Promised Land. It contains many half completed maps and cryptic notes, all attempting to decipher whether the legend is true or simply a child's fable. By itself this journal does not contain enough information to solve the mystery, however it could be a valuable piece of the puzzle.	약속의 땅을 찾기 위한 길고 험난한 탐색을 기록한 일지다. 그 전설이 사실인지 아이들 동화에 불과한지 판독하려는 반쯤 완성된 지도와 의미를 알 수 없는 메모가 가득하다. 이 일지만으로는 수수께끼를 풀 정보가 충분하지 않지만, 퍼즐의 귀중한 한 조각이 될 수 있다.
+T36007	Sewer Entrance	하수도 입구
+T36008	Gate	문
+T36012	Outcast Corpse	추방자의 시신
+T36055	Service Elevator	업무용 승강기
+T36056	Trash Compactor	쓰레기 압축기
+T36058	Weapons Locker	무기 보관함
+T36059	Ladder	사다리
+T36073	Bek Datapad	벡의 데이터패드
+T36074	This datapad seems to detail plans the Hidden Bek had to get into the Black Vulkar base.  Of note is the following:\n\n"We have synthesized a substance with an odor that resembles a favorite prey of rancors. If we place the bait properly, we can lure the rancor into eating something lethal enough to kill it."	히든 벡이 블랙 벌카 기지에 침입하려고 세운 계획이 적힌 데이터패드로 보인다. 특히 주목할 만한 내용은 다음과 같다.\n\n"우리는 랭코어가 좋아하는 먹잇감 냄새와 비슷한 물질을 합성했다. 미끼를 제대로 놓으면 랭코어를 꾀어 치명적인 것을 먹게 해서 죽일 수 있다."
+T36075	Synthesized Odor	합성 냄새
+T36076	This appears to be a timed release device for a strange substance.  The liquid has a very pungent odor.	이상한 물질을 일정 시간 뒤 방출하는 장치로 보인다. 액체에서 코를 찌르는 냄새가 난다.
+T36077	Severed Arm	잘린 팔
+T36078	Corpse Pile	시체 더미
+T36135	Cage Release	우리 해제
+T36136	Hangar Security Terminal	격납고 보안 단말기
+T36137	Rubble Pile	잔해 더미
+T36184	Rusted Sentry	녹슨 경비 드로이드
+T36185	This datapad contains the codes necessary to launch a ship from the planet's surface without being destroyed by the Sith autotargeting cannons.	시스의 자동 조준 대포에 격추되지 않고 행성 지표에서 함선을 발진시키는 데 필요한 코드가 담긴 데이터패드다.
+T36190	Control Terminal	제어 단말기
+T36283	This is a pass card used to grant access at security terminals.	보안 단말기 접근을 허가하는 출입 카드다.
+T36325	This card is used by mechanics to gain access to the various levels of the Vulkar base.	이 카드는 정비공이 벌카 기지의 여러 층에 접근하는 데 쓰인다.
+T36376	Though not overly large the prototype swoop accelerator is surprisingly heavy. Without being an expert on swoop bike construction it is difficult to imagine how this simple device could be so valuable.	시제품 스웁 가속기는 크지 않은데도 놀랄 만큼 무겁다. 스웁 바이크 제작 전문가가 아니면 이 단순한 장치가 왜 그리 귀중한지 상상하기 어렵다.
+T36377	This key card will give access to most of the restricted areas in the Vulkar garage.	벌카 차고의 출입 제한 구역 대부분에 들어갈 수 있는 키 카드다.
+T36378	Loading Dock	하역장
+T36379	Radiation Shields	방사선 차폐막
+T36400	A typical utility droid.	평범한 다용도 드로이드다.
+T36401	Maana	마나
+T36402	Demknot	뎀노트
+T36403	An agitated Duros, clearly in a foul mood.	기분이 몹시 언짢아 보이는 흥분한 듀로스다.
+T36404	Spaceport	우주 공항
+T36405	Hunting Lodge	사냥꾼 숙소
+T36406	Czerka Office	체르카 사무소
+T36407	Anchorhead Cantina	앵커헤드 칸티나
+T36465	Mic'Tunan'Jus	믹'투난'주스
+T36466	Orgu	오르구
+T36467	An unusual merchant. Or pair of merchants.	특이한 상인, 혹은 상인 한 쌍이다.
+T36468	Exit to Anchorhead	앵커헤드로 나가기
+T36470	Orgultoovak's Kiosk	오르굴투바크의 가판
+T36472	Inoperative Droid	고장 난 드로이드
+T36473	A damaged protocol droid. It has not been kept in good repair.	손상된 프로토콜 드로이드다. 정비가 제대로 이루어지지 않았다.
+T36474	Yuka Laka's Droid Shop	유카 라카의 드로이드 상점
+T36475	Fazza's Depot	파자의 창고
+T36501	Track Coordinator	경주 진행 요원
+T36502	Cantina Shop	칸티나 상점
+T36503	Czerka Warehouse	체르카 창고
+T36504	Gaffi Bounty Depot	가피 현상금 집합소
+T36574	Krayt Dragon Claw	크레이트 드래곤의 발톱
+T36591	Sand People Female	샌드 피플 여성
+T36592	Wood Slat Door	나무 살문
+T36593	Exit to Dune Sea	듄 바다로 나가기
+T36599	Battered Foot Locker	낡아빠진 간이 사물함
+T36621	Settlement Entrance	거주지 입구
+T36660	Rancor Grenade	랭코어 수류탄
+T36661	Settlement Exit	거주지 출구
+T36662	Storage Basket	저장 바구니
+T36663	Storage Bin	저장함
+T36673	  These ship parts appear to be similar enough to those on the Ebon Hawk that they could be used to repair it.	에본 호크의 부품과 충분히 비슷해 보여서 수리에 쓸 수 있을 것 같은 함선 부품이다.
+T36734	Sith Sentry Droid	시스 경비 드로이드
+T36735	Sith Assault Droid	시스 돌격 드로이드
+T36736	Sith Acolyte	시스 아콜라이트
+T36738	Prototype Droid	시제품 드로이드
+T36802	This will provide some protection from bone-chilling extremes of cold.	살을 에는 극한의 추위로부터 어느 정도 보호해 준다.
+T36803	Rakata Computer	라카타 컴퓨터
+T36839	Weapons such as this are not usually available for public purchase. They are best utilized during quick troop deployment and other situations where rapid suppressing fire is required.	이런 무기는 보통 일반인에게 판매되지 않는다. 신속한 병력 전개나 빠른 제압 사격이 필요한 상황에 가장 적합하다.
+T36841	Select Crystal	크리스탈 선택
+T36842	[This door seems to be blocked and cannot be opened.]	[이 문은 막혀 있는 것 같아 열 수 없다.]
+T36845	Are you sure you want to complete this transaction?	정말 이 거래를 하시겠습니까?
+T36850	You cannot win!	이길 수 없습니다!
+T36885	Die!	죽어라!
+T36894	Huh?	네?
+T36902	That'll show ya!	맛 좀 봐라!
+T36903	I need a better weapon!\n	더 좋은 무기가 필요해!\n
+T36905	This one's gone.	이놈은 끝났어.
+T36906	No one's gonna see me.\n	아무도 날 못 볼 거야.\n
+T36907	I'll see it. Don't worry.	내가 볼게. 걱정 마.
+T36924	[This control panel is currently malfunctioning. ]	[이 제어판은 현재 오작동 중이다. ]
+T36937	I will try.	노력해 볼게요.
+T36976	You will need space suits to exit the airlock.	기밀실을 나가려면 우주복이 필요하다.
+T37174	The dark side is strong in this place - I can feel its power!	이곳에는 다크 사이드가 강하게 깃들어 있어요. 그 힘이 느껴져요!
+T37175	Is this wise? The ancient Jedi sealed the archway. If we pass beyond this door, we can never go back. The Order will surely banish us.	이게 현명한 일일까요? 고대 제다이들은 이 아치길을 봉인했어요. 이 문을 넘으면 되돌아올 수 없어요. 기사단은 분명 우리를 추방할 거예요.
+T37192	 Oh, great!\n	 오, 좋네!\n
+T37193	Time to rumble!\n	한판 붙어 볼까!\n
+T37223	I'm keeping my eyes open.\n	계속 지켜보고 있을게.\n
+T37224	On it.\n	맡겨 둬.\n
+T37228	It's open.\n	열렸어.\n
+T37309	This should be fun!	재미있겠군!
+T37343	Down you go!	쓰러져라!
+T37345	Dantooine Exterior Ambient Singles\n	단투인 외부 환경음 모음\n
+T37368	Done!	완료!
+T37426	No problem.	별거 아닙니다.
+T37434	Costly to produce, this unit refines the Stealth Mode field to better camouflage the user. Opponents must make an Awareness check versus user Stealth skill +4 or remain unaware of them. The user must have paid points into the Stealth skill to use Stealth Mode. Combat disrupts the field, but mundane tasks do not.	제작비가 많이 드는 이 장치는 스텔스 모드 필드를 개선해 사용자를 더 잘 위장한다. 상대는 사용자의 은신 기술 +4에 맞서 인지력 판정에 성공해야 사용자를 알아챌 수 있다. 스텔스 모드를 사용하려면 은신 기술에 점수를 투자해야 한다. 전투는 필드를 방해하지만 일상적인 행동은 방해하지 않는다.
+T37596	Sith Base	시스 기지
+T37613	Manaan - Hrakert Station	마나안 - 흐라케르트 기지
+T37642	Battle: Sleheyron Arena Battle	전투: 슬레헤이론 경기장 전투
+T37645	Item will activate once gameplay resumes. Are you sure you want to use this item?	게임이 재개되면 아이템이 작동합니다. 이 아이템을 사용하시겠습니까?
+T37659	Any gizka ingesting one of these toxic pellets will die within a few seconds. It will also cause the creature to attack all other gizka in the area, infecting them as well.	이 독성 알약을 삼킨 기즈카는 몇 초 안에 죽는다. 또한 그 생물이 주변의 다른 기즈카를 모두 공격하게 만들어 그들도 감염시킨다.
+T37660	Are the secrets of the Star Forge so valuable, Revan? Can its power truly be worth the risk?	스타 포지의 비밀이 그렇게 값진가, 레반? 그 힘이 정말 위험을 감수할 가치가 있나?
+T37668	[This appears to be some type of hidden smuggling compartment. Without proper codes you will not be able to open it.]	[어떤 숨겨진 밀수품 은닉 칸 같다. 제대로 된 코드 없이는 열 수 없다.]
+T37916	Patience, Commander. ## My new apprentice is nearly ready. ## Once Bastila joins her Battle Meditation to our enormous fleet, we shall be invincible.  Then we shall begin our final conquest of the Core Worlds, and the Republic will be crushed forever.\n	참으시오, 사령관. ## 내 새로운 제자가 거의 준비됐소. ## 바스틸라가 전투 명상을 우리의 거대한 함대에 더하면 우리는 무적이 될 것이오. 그러면 중심 성계에 대한 최후의 정복을 시작하고, 공화국은 영원히 짓밟힐 것이오.\n
+T37928	If they can find Bastila, they may be able to distract her attention from the battle overhead. ## That should allow you to move your capital ships into postion for a final assault on the Star Forge itself.	바스틸라를 찾을 수 있다면, 머리 위에서 벌어지는 전투에서 그녀의 주의를 돌릴 수 있을지도 모르오. ## 그러면 주력함들을 스타 포지에 대한 최종 공격 위치로 이동시킬 수 있을 것이오.
+T37929	Admiral Dodonna	도도나 제독
+T37935	His loss is a great blow to the Republic. We could have used him in this battle.	그의 죽음은 공화국에 큰 타격이오. 이번 전투에서 그가 있었다면 큰 도움이 되었을 텐데.
+T37936	We were about to pull back.	막 후퇴하려던 참이었다.
+T37937	We're taking heavy losses against the Star Forge.	스타 포지를 상대로 큰 손실을 입고 있다.
+T37946	A small squadron of Jedi Knights in snub fighters could penetrate the Sith blockade and dock on the space station.  If they can find Malak we can end the threat of the Sith ## ...forever.	소형 전투기를 탄 제다이 기사 소규모 편대라면 시스의 봉쇄선을 뚫고 우주 정거장에 도킹할 수 있소. 그들이 말락을 찾을 수 있다면 시스의 위협을 끝낼 수 있소 ## ...영원히.
+T37951	The fools! Even Master Vandar did not realize you have reclaimed your identity as the Dark Lord! ## The Jedi strike team and the Republic forces will provide the perfect distraction as we hunt down your ex-apprentice.  And once we have slain Malak, I can use my Battle Meditation ## and the power of the Star Forge to crush the Republic fleet.	어리석은 자들! 반다르 마스터조차 당신이 암흑 군주로서의 정체성을 되찾았다는 걸 모르는군요! ## 제다이 타격대와 공화국 군대가 당신의 옛 제자를 사냥하는 동안 완벽한 눈속임이 되어 줄 거예요. 그리고 말락을 처치하고 나면 나는 전투 명상 ## 과 스타 포지의 힘으로 공화국 함대를 짓밟을 수 있어요.
+T37952	All our enemies will be destroyed in a single glorious day!	우리의 모든 적이 단 하루, 영광스러운 날에 파멸할 것이다!
+T37965	From Coruscant to the farthest reaches of the Outer Rims you will be known as the saviors of the Republic!	코루산트에서 외곽 변방의 가장 먼 곳에 이르기까지, 여러분은 공화국의 구원자로 기억될 것입니다!
+T37966	On behalf of the Jedi Council, defenders of the galaxy and sworn protectors of the Republic... ## I too would like to honor you for your actions. ##   ## We Jedi now have another tale to weave... ## into the grand history of our eternal Order - the Redemption... of Revan, the prodigal knight.	은하의 수호자이자 공화국의 맹세한 보호자인 제다이 평의회를 대표하여... ## 저 역시 여러분의 행동을 기리고자 합니다. ##   ## 이제 우리 제다이에게는 엮어 낼 또 하나의 이야기가 생겼습니다... ## 우리 영원한 기사단의 위대한 역사 속으로... 탕아가 된 기사 레반의... 구원을.
+T37967	Wherever you go you will be recognized as the saviors of the galaxy. ## The heroes of our age.  But you must remain ever vigilant. ## For one day you may be called upon yet again to defend the glory of the Republic against the tyranny of the dark side, for this is the destiny of the Jedi.	어디를 가든 여러분은 은하의 구원자로 인정받을 것입니다. ## 이 시대의 영웅으로서. 하지만 늘 경계를 늦추지 마십시오. ## 언젠가 다크 사이드의 폭정에 맞서 공화국의 영광을 지키기 위해 다시 부름을 받을 수 있습니다. 그것이 제다이의 운명이니까요.
+T37970	Cantina Music\n	칸티나 음악\n
+T37990	The Jedi do not believe in killing their prisoners. No one deserves execution, no matter what their crimes.	제다이는 포로를 죽이지 않는다. 어떤 죄를 지었더라도 처형당해 마땅한 자는 없다.
+T37991	The Council would not normally accept an adult for training, but this is a special case.	평의회는 보통 성인을 수련생으로 받아들이지 않지만, 이번은 특별한 경우다.
+T37992	They say the Force can do terrible things to a mind: it can wipe away your memories and destroy your very identity!	포스가 정신에 끔찍한 짓을 할 수 있다고들 해. 기억을 지우고 정체성 자체를 파괴할 수도 있대!
+T37993	Tatooine, Kashyyyk, Manaan, Korriban: Revan visited each of these worlds searching for clues to reveal the hidden location of the Star Forge.	타투인, 카쉬크, 마나안, 코리반. 레반은 이 세계들을 하나하나 찾아다니며 스타 포지의 숨겨진 위치를 밝혀줄 단서를 찾았던 거예요.
+T37994	The lure of the dark side is difficult to resist. I fear this quest to find the Star Forge could lead you down an all too familiar path.	다크 사이드의 유혹은 거부하기 어렵소. 스타 포지를 찾는 이 여정이 자네를 너무나 익숙한 길로 이끌지 모른다는 것이 두렵소.
+T37995	What greater weapon is there than to turn an enemy to your cause? To use their own knowledge against them?	적을 자기 편으로 돌리는 것, 그들의 지식을 그들에게 맞서 쓰는 것보다 더 큰 무기가 있을까요?
+T37996	Are you certain Revan is truly dead? What if we undertake to train this one, and the Dark Lord should return?	레반이 정말로 죽은 것이 확실하오? 이자를 수련시키기로 했는데 암흑 군주가 돌아온다면 어쩌겠소?
+T37998	Red squadron into the breach! Capital ships - reinforce their position!	레드 중대, 돌파구로 진입하라! 주력함은 그들의 위치를 증원하라!
+T37999	Bastila is no longer using her Battle Meditation against us. The tide has turned!	바스틸라가 더 이상 우리에게 전투 명상을 쓰지 않아! 전세가 뒤집혔다!
+T38001	With the power of the Star Forge you are invincible, and all the planets tremble at your might! The time of the Republic is over, the reign of the Dark Lord has begun!	스타 포지의 힘으로 당신은 무적이며 모든 행성이 당신의 위력 앞에 떱니다! 공화국의 시대는 끝났고, 암흑 군주의 치세가 시작되었습니다!
+T38003	We couldn't let you start the victory party without us, Admiral!	제독님, 우리 없이 승리 파티를 시작하게 둘 수는 없죠!
+T38004	I'm sending an honor guard to escort you in. You'll be getting a hero's welcome when we all get home!	귀관을 에스코트할 의장대를 보내겠소. 우리 모두 집에 돌아가면 영웅의 환대를 받게 될 거요!
+T38006	<CUSTOM0> has been awarded <CUSTOM1> stealth experience point bonus.	<CUSTOM0>이(가) 은신 경험치 보너스 <CUSTOM1>점을 획득했습니다.
+T38009	The exit at the top of the ladder seems to be blocked with no way to clear it.	사다리 꼭대기의 출구가 막혀 있고 치울 방법이 없는 것 같다.
+T38010	Engage	교전
+T38025	Clay Container 4	진흙 그릇 4
+T38026	Clay Container 5	진흙 그릇 5
+T38028	Combat is real time, but you can manually pause (<whbutton>) to give orders to party members. You can also set the game to auto-pause after each combat round using the OPTIONS menu.	전투는 실시간으로 진행되지만 수동으로 일시정지(<whbutton>)하여 파티원에게 명령을 내릴 수 있습니다. 옵션 메뉴에서 매 전투 라운드 후 자동 일시정지하도록 설정할 수도 있습니다.
+T38035	When wielding a single one-handed weapon, a character's Strength bonus to damage is 50% greater.	한 손 무기 하나만 들면 피해에 더해지는 근력 보너스가 50% 늘어납니다.
+T38103	The end of the Mandalorian War came 4 years ago, and should have brought an age of peace. It didn't.	만달로리안 전쟁이 끝난 지 4년이 지났고, 평화의 시대가 와야 했습니다. 하지만 오지 않았습니다.
+T38104	The Republic was weak after the Mandalorian war, and former allies used that to their advantage.	공화국은 만달로어 전쟁 이후 약해졌고, 과거의 동맹들이 이를 자신들에게 유리하게 이용했습니다.
+T38105	The Sith War began 2-1/2 years ago when the heroes of the Mandalorian War seized the Republic fleet.	시스 전쟁은 2년 반 전, 만달로리안 전쟁의 영웅들이 공화국 함대를 장악하면서 시작되었습니다.
+T38118	Once a galactic hub, new trade routes have rendered Taris nearly obsolete. It is decaying rapidly.	한때 은하의 중심지였던 타리스는 새로운 교역로 때문에 거의 쓸모가 없어졌고, 빠르게 쇠락하고 있습니다.
+T38119	The sprawling capital of Taris covers most of the planet. It was built over a century of prosperity.	광대한 수도 타리스는 행성 대부분을 뒤덮고 있습니다. 한 세기에 걸친 번영 속에 건설되었습니다.
+T38120	You can turn off subtitles in the Options menu under Feedback. This makes for a more cinematic game experience.	옵션 메뉴의 피드백에서 자막을 끌 수 있습니다. 더 영화 같은 경험을 즐길 수 있습니다.
+T38146	No Music	음악 없음
+T38360	Droid - Mark IV	드로이드 - 마크 IV
+T38361	Droid - Mark I	드로이드 - 마크 I
+T38362	Droid - Mark II	드로이드 - 마크 II
+T38366	Droid - Spyder	드로이드 - 스파이더
+T38367	Firixa	피릭사
+T38419	Sith Commoner - Female	시스 주민 - 여성
+T38420	Sith Commoner - Male	시스 주민 - 남성
+T38434	Jolee Bindo	졸리 빈도
+T38450	You cannot equip this item.  You don't have the prerequisites.  Please see the item description.	이 아이템을 장착할 수 없습니다. 필요 조건을 충족하지 못했습니다. 아이템 설명을 확인하세요.
+T38453	SECURITY BREACH!!	보안 침해!!
+T38567	Droids	드로이드
+T38568	Humans	인간
+T38607	Disengage <bbutton>	교전 해제 <bbutton>
+T38684	Terrain: desert, canyons\nNative Species: Jawas, Sand People\nDocking: Anchorhead settlement	지형: 사막, 협곡\n토착 종족: 자와, 샌드 피플\n정박: 앵커헤드 정착지
+T38685	Terrain: temperate forest\nNative Species: Wookiees\nDocking: Czerka Corp. outpost	지형: 온대림\n토착 종족: 우키\n정박: 체르카 사 전초기지
+T38686	Terrain: worldwide cityscape\nNative Species: mixed, Human majority\nDocking: docking not available	지형: 행성 전체 도시\n토착 종족: 혼합, 인간이 다수\n정박: 정박 불가
+T38687	Terrain: volcanic mountain range\nNative Species: none known, now settled\nDocking: Dreshdae settlement	지형: 화산 산맥\n토착 종족: 알려진 바 없음, 현재 정착지 존재\n정박: 드레시데이 정착지
+T38688	This planet has no entry in the Republic archives.	이 행성은 공화국 기록 보관소에 등재되어 있지 않다.
+T38689	Terrain: worldwide ocean\nNative Species: Selkath\nDocking: city of Ahto	지형: 행성 전체 바다\n토착 종족: 셀카스\n정박: 아토 시
+T38690	This space station is of an unknown configuration and has no entry in the Republic archives.	이 우주 정거장은 알려지지 않은 구조이며 공화국 기록 보관소에 등재되어 있지 않다.
+T38691	Climate: Temperate grassland\nNative Species: none native, now settled\nDocking: Jedi Academy	기후: 온대 초원\n토착 종족: 토착민 없음, 현재 정착지 존재\n정박: 제다이 아카데미
+T38692	Class	클래스
+T38927	Terentatek	테렌타텍
+T38931	Galduran Calrissian's name was something of a liability after he became infamous for running an unsanctioned smuggling ring within Hutt space. Eventually cornered, he had to pawn even his personal items to avoid being the last Calrissian. The user must have paid points into the Demolitions and Security skills to gain the respective benefits from this belt.	갈두란 칼리지안의 이름은 헛 영역에서 허가받지 않은 밀수 조직을 운영하다 악명을 얻은 뒤 일종의 오점이 되었다. 결국 궁지에 몰린 그는 마지막 칼리지안이 되지 않으려고 개인 소지품까지 전당포에 맡겨야 했다. 이 벨트의 각 이점을 얻으려면 사용자가 폭파와 보안 기술에 포인트를 투자해야 한다.
+T38937	Deflection: Energy, 30pts\nDuration: 200 seconds,\nor max damage taken\n\nUpgraded from the basic portable energy shield, these units are marketed to companies and governments that keep large standing forces of combat droids. The power drain is significant, however, and they must be replaced regularly.	방어: 에너지, 30포인트\n지속 시간: 200초,\n또는 최대 피해 흡수까지\n\n기본 휴대용 에너지 실드를 개량한 것으로, 전투 드로이드를 대규모로 상시 운용하는 기업과 정부를 대상으로 판매된다. 전력 소모가 크므로 정기적으로 교체해야 한다.
+T38938	Deflection: Energy, 50pts\nDuration: 200 seconds,\nor max damage taken\n\nThis sophisticated item is designed for top quality combat droids, and produces superior protection for any droid with the necessary software to install it. The power drain is significant, however, and it must be replaced regularly.	방어: 에너지, 50포인트\n지속 시간: 200초,\n또는 최대 피해 흡수까지\n\n최고급 전투 드로이드를 위해 설계된 정교한 장치로, 설치에 필요한 소프트웨어를 갖춘 모든 드로이드에게 우수한 보호를 제공한다. 전력 소모가 크므로 정기적으로 교체해야 한다.
+T38940	Deflection: Energy, Sonic, Cold, Heat, 30pts total\nDuration: 200 seconds,\nor max damage taken\n\nThis unit is an aftermarket modification of the shielding typically found on deep-core mining droids. It provides broad protection against many effects, but the power drain is significant and it must be replaced regularly.	방어: 에너지, 음파, 냉기, 열기 총 30포인트\n지속 시간: 200초,\n또는 최대 피해 흡수까지\n\n심층 중심부 채굴 드로이드에 흔히 쓰이는 실드를 사후 개조한 장치. 다양한 영향에 대해 폭넓은 보호를 제공하지만 전력 소모가 크므로 정기적으로 교체해야 한다.
+T38941	Deflection: Energy, Sonic, Cold, Heat, 50pts total\nDuration: 200 seconds,\nor max damage taken\n\nThis variant of environmental shielding is designed for frontline combat droids. It provides broad protection against many effects, but the power drain is significant and it must be replaced regularly.	방어: 에너지, 음파, 냉기, 열기 총 50포인트\n지속 시간: 200초,\n또는 최대 피해 흡수까지\n\n최전선 전투 드로이드용으로 설계된 환경 실드의 변형. 다양한 영향에 대해 폭넓은 보호를 제공하지만 전력 소모가 크므로 정기적으로 교체해야 한다.
+T38942	Sith Mask	시스 마스크
+T38948	Bastila's Lightsaber	바스틸라의 라이트세이버
+T38951	Malak's Lightsaber	말락의 라이트세이버
+T38953	This vial of green, bubbling liquid is the only hope of a cure for anyone infected with the rakghoul disease.	이 초록색으로 거품이 이는 액체가 든 약병은 라크굴병에 감염된 사람을 치료할 유일한 희망이다.
+T39138	Sol'aa	솔라
+T39143	Work Bench	작업대
+T39293	Positional Stream	위치 지정 개울
+T39294	Waterfall Basin	폭포 웅덩이
+T39306	Albino Kath Hound	알비노 캐스 하운드
+T39325	Star Map: Dantooine	스타 맵: 단투인
+T39326	You have recorded the coordinates from the Star Map you found on Dantooine into a datapad.	단투인에서 발견한 스타 맵의 좌표를 데이터패드에 기록했습니다.
+T39333	Random Positional Electronic	무작위 위치 전자음
+T39388	The term "spice" has come to describe a wide variety of stimulants mined on a number of worlds, but the highly coveted glitterstim found on Kessel is by far the most precious.	"스파이스"라는 말은 여러 행성에서 채굴되는 다양한 자극제를 가리키게 되었지만, 케셀에서 나는 몹시 탐나는 글리터스팀이 단연 가장 귀하다.
+T39394	Medical Bed	의료용 침대
+T39396	Compartment	수납 칸
+T39397	Mysterious Box	수상한 상자
+T39399	Supplies	보급품
+T39407	Exit Ebon Hawk	에본 호크에서 나간다
+T39408	Unlock Compartment	수납 칸 잠금 해제
+T39445	Rakatan	라카타
+T39574	Trask on Bridge	함교의 트래스크
+T39669	Captured Wookiee	포로가 된 우키
+T39670	Fodo	포도
+T39671	Medoo	메두
+T39672	random wildlife	임의 야생동물
+T39673	Captive Speaker	포로 화자
+T39674	Party Speaker 1	파티 화자 1
+T39675	Rebel Speaker 1	반란군 화자 1
+T39676	Rebel Speaker 2	반란군 화자 2
+T39677	CaptiveTrigger	포로 트리거
+T39678	Rebel Trigger 1	반란군 트리거 1
+T39679	Rebel Trigger 2	반란군 트리거 2
+T39702	Damaged Defense Turret	손상된 방어 포탑
+T39703	Bastila has escaped Taris. Whoever can find and dispose of her and her Jedi companion will be greatly rewarded by Lord Malak himself.	바스틸라가 타리스를 탈출했다. 그녀와 그녀의 제다이 동료를 찾아내 처치하는 자에게 말락 경이 직접 후한 보상을 내릴 것이다.
+T39704	area wide wook animal noises	지역 전체 우키 동물 소리
+T39707	Wookiee Fight Speaker 2	우키 전투 화자 2
+T39708	Katarnn Fight Speaker 2	카탄 전투 화자 2
+T39709	Party Speaker 2	파티 화자 2
+T39710	Attack Fade Trigger	공격 페이드 트리거
+T39711	Katarn Fight Trigger	카탄 전투 트리거
+T39712	Dark Jedi Trigger	다크 제다이 트리거
+T39713	Stealth Trigger 1	은신 트리거 1
+T39714	Stealth Trigger 2	은신 트리거 2
+T39715	Wookiee Fight Trigger 2	우키 전투 트리거 2
+T39716	Wookiee Fight Trigger	우키 전투 트리거
+T39725	rnd wook nite life	임의 우키 야간 소리
+T39726	Main Hall Speaker	대회당 화자
+T39727	Leave Audience	청중 퇴장
+T39733	rnd wook animals	임의 우키 동물 소리
+T39735	Wicker Basket	고리버들 바구니
+T39746	forcefield loop	역장 루프
+T39747	large fireplace	대형 벽난로
+T39748	rand shadow life	임의 그림자 생물 소리
+T39749	small campfire	소형 모닥불
+T39750	Basket	바구니
+T39752	Jolee Dummy 1	졸리 더미 1
+T39753	Jolee Dummy 2	졸리 더미 2
+T39754	Jolee Speaker	졸리 화자
+T39755	Gorwooken Ambush	고르우켄 매복
+T39756	Stealth Trigger	은신 트리거
+T39872	Swoop Bike Signal Device	스웁 바이크 신호 장치
+T39873	This device attaches to a swoop bike , transmitting any field data that has been collected on it to the Commander.	이 장치는 스웁 바이크에 부착되어, 수집된 현장 데이터를 사령관에게 전송한다.
+T39876	Star Map: Kashyyyk	스타 맵: 카쉬크
+T39877	You have recorded the coordinates from the Star Map you found on Kashyyyk into a datapad.	카쉬크에서 발견한 스타 맵의 좌표를 데이터패드에 기록했습니다.
+T39906	Cantina Sign	칸티나 간판
+T39907	Port Terminal	항구 단말기
+T39917	Shyrack Raptor	샤이랙 랩터
+T39932	Sith Interrogator	시스 심문관
+T40003	Advanced Blaster Pistol: Null	고급 블래스터 권총: 무효
+T40011	Marko Ragnos' Gauntlets	마르코 라그노스의 장갑
+T40012	Ancient but still intact, these gloves appear to be made of black scales; they pulse with a dark power.	오래되었지만 여전히 온전한 이 장갑은 검은 비늘로 만들어진 듯하며, 어둠의 힘으로 맥동한다.
+T40021	Tuk'ata Brute	투카타 괴수
+T40022	Tulak Hord's Mask	툴라크 호드의 가면
+T40023	This ancient mask, blackened with age, has an eerie glow and seems uncomfortably claustrophobic.	세월에 검게 변한 이 고대 가면은 섬뜩한 빛을 내며 불편할 정도로 답답한 느낌을 준다.
+T40024	tomb vox	무덤 음성
+T40051	Star Map: Korriban	스타 맵: 코리반
+T40052	You have recorded the coordinates from the Star Map you found on Korriban into a datapad.	코리반에서 발견한 스타 맵의 좌표를 데이터패드에 기록했습니다.
+T40085	Equipment Storage	장비 보관실
+T40092	Patient Gear	환자 장비
+T40094	Riot Equipment	진압 장비
+T40193	Jolan Aphett	졸란 아페트
+T40194	Manaan Visitor's Guide	마나안 방문객 안내서
+T40195	  Welcome traveler, to exciting and adventurous Manaan!\n\n  Manaan, the only source of the healing kolto in the entire galaxy, is a wonderful and refreshing place to visit or do business. The Manaan Port Authority welcomes beings of all species and affiliations to trade peacefully within the confines of Ahto City.\n\n  All visitors will rest easy knowing that the Selkath Security Forces are always alert and watchful, even while you sleep. Our constant vigilance keeps the peace on the streets of Ahto City and prevents the needless interruption of commerce by violence.\n\n  Enjoy a fun and prosperous stay on Manaan and, please, tell your friends about Manaan!	  흥미진진하고 모험 가득한 마나안에 오신 여행자 여러분을 환영합니다!\n\n  마나안은 은하 전체에서 유일한 치유용 콜토 공급원으로, 방문이나 사업을 하기에 멋지고 상쾌한 곳입니다. 마나안 항만청은 모든 종족과 소속의 존재들이 아토 시티 안에서 평화롭게 거래하기를 환영합니다.\n\n  모든 방문객은 셀카스 보안군이 잠든 사이에도 항상 경계하며 지켜보고 있으니 안심하셔도 좋습니다. 우리의 끊임없는 경계 덕분에 아토 시티의 거리는 평화롭고, 폭력으로 인한 불필요한 상거래 중단이 방지됩니다.\n\n  마나안에서 즐겁고 풍요로운 시간을 보내시고, 부디 친구들에게도 마나안을 알려 주세요!
+T40196	Docking Bays	정박장
+T40198	Docking Console	도킹 콘솔
+T40199	Transport	수송선
+T40258	  In regards to the system in place to cycle water from the ocean to the thermal heaters:\n  What were you thinking?!? What made you put that airlock mechanism on the only other path to the north side of the base?? Now everyone has to know how to cycle the water out of one room and into the adjoining one for each of the three rooms in sequence without accidentally flooding the room they're in. We lost seven troopers just this week!\n  Next time I'm there you better show me how to do it properly! I can't afford to lose any more of my aides while trying to get to the Selkath!	  바다에서 열 히터로 물을 순환시키는 시스템에 대해:\n  대체 무슨 생각이었나?!? 왜 기지 북쪽으로 가는 유일한 다른 통로에 그 기밀실 장치를 설치한 거지?? 이제 모두가 세 개의 방을 차례로, 들어 있는 방이 실수로 침수되지 않게 한 방에서 물을 빼 옆방으로 옮기는 법을 알아야 한다. 이번 주에만 병사 일곱을 잃었다!\n  다음에 내가 거기 가면 제대로 하는 법을 보여 줘라! 셀카스에게 가려다 부하를 더 잃을 여유는 없다!
+T40259	Token	증표
+T40260	  This appears to be a small token of a personal nature. Perhaps someone who knew this Selkath would recognize it.	  개인적인 성격의 작은 기념품인 듯하다. 이 셀카스를 알던 사람이라면 알아볼지도 모른다.
+T40261	Elevator to Ahto City	아토 시티행 엘리베이터
+T40263	Display	진열대
+T40264	Stealth Award	은신 보상
+T40290	Star Map: Manaan	스타 맵: 마나안
+T40291	You have recorded the coordinates from the Star Map you found on Manaan into a datapad.	마나안에서 발견한 스타 맵의 좌표를 데이터패드에 기록했습니다.
+T40309	Sith Killer	시스 킬러
+T40329	Star Forge - Trooper Encounter 2	스타 포지 - 병사 조우 2
+T40330	Star Forge - Trooper Encounter 3	스타 포지 - 병사 조우 3
+T40336	Sith Advanced Trooper	시스 고급 병사
+T40530	First Aid	응급처치
+T40565	Vulkar Enforcer	벌카 집행자
+T40566	Vulkar Shock Stick	벌카 쇼크 스틱
+T40567	A favorite weapon of the Vulkars, this modified stun baton is designed more for the purpose of inflicting pain than actually incapacitating an opponent. The high-density cells needed for repeated discharge are unwieldy, making it unusable in the off-hand.	벌카의 애용 무기인 이 개조 스턴 배턴은 상대를 무력화하기보다 고통을 주기 위해 설계되었다. 반복 방전에 필요한 고밀도 셀이 거추장스러워서 보조 손으로는 쓸 수 없다.
+T40568	Vulkar Thug Encounter	벌카 불량배 조우
+T40612	Vulkar Gang Boss	벌카 갱단 두목
+T40613	Sealed Strongbox	봉인된 금고
+T40624	The Twisted Rancor Trio	트위스티드 랭코어 트리오
+T40625	Guts and Glory: A Chronicle of The Amazing Story of The Twisted Rancor Trio\nBy Gilthos Uksaris\n(A work in progress)\n\nThe origins of what would eventually become the most famous band in the galaxy are surprisingly humble. The brains behind the group, manager Gilthos Uksaris, founded the Trio to earn a date with a young singer named Elinda.\n\nThe ploy worked, and Elinda became the first member of the band. Gilthos scrambled to find musicians to back her, and signed a Bith named Ujaa to be the lead musician. Soon after that he signed Ujaa's brother Ujii to complete the trio.\n\nThe band struggled at first. Elinda was a fantastic singer, but Ujaa wasn't much of a musician. When Elinda threatened to quit, Gilthos fired Ujaa and signed another Bith named Loopa.\n\nOf course this didn't go over well with Ujaa's brother, and Ujii quit. Fortunately, Loopa knew another musician named Fodo, who joined to replace Ujii.\n\nLed by Elinda's singing, the second incarnation of The Twisted Rancor Trio became quite popular on their home world of Taris, eventually attracting the attention of local legitimate businessman Davik Kang.\n\nDavik asked Gilthos to bring his group in for a command performance. Gilthos agreed, realizing this could be the band's big break.  Unfortunately, Elinda had heard certain unsubstantiated rumors about Davik Kang and his connections to the Exchange. Fearing for her life, she refused to go to his estate to perform.\n\nMany felt that without Elinda's singing the band would crumble. But Gilthos came up with a brilliant plan to save the group by hiring Elinda's sister, Ashana, as the new lead singer on the eve of their scheduled appearance at Davik's estate. \n\nGilthos knew he was taking a risk. If Ashana couldn't perform at Elinda's level, Davik's infamous temper could have dire consequences for the entire band. However, if Ashana could match her sister's performance then Davik was likely to sign the band to a big time touring contract.\n\nIt was a risk, but The Twisted Rancor Trio was founded on "Guts and Glory". \n\n[There are no further entries.]	배짱과 영광: 트위스티드 랭코어 트리오의 놀라운 이야기 연대기\n길토스 욱사리스 지음\n(집필 중)\n\n훗날 은하에서 가장 유명한 밴드가 될 그룹의 시작은 놀랍도록 소박했다. 그룹의 두뇌인 매니저 길토스 욱사리스는 엘린다라는 젊은 가수와 데이트하기 위해 트리오를 결성했다.\n\n계략은 통했고, 엘린다는 밴드의 첫 멤버가 되었다. 길토스는 그녀를 뒷받침할 연주자를 찾느라 분주했고, 비스인 우자와 계약해 리드 연주자로 삼았다. 얼마 후 우자의 동생 우지와 계약해 트리오를 완성했다.\n\n밴드는 처음에 고전했다. 엘린다는 환상적인 가수였지만 우자는 연주자로서 신통치 않았다. 엘린다가 그만두겠다고 위협하자 길토스는 우자를 해고하고 또 다른 비스인 루파와 계약했다.\n\n물론 이는 우자의 동생에게 달갑지 않았고 우지는 그만두었다. 다행히 루파는 포도라는 또 다른 연주자를 알고 있었고, 포도가 우지의 자리를 대신해 합류했다.\n\n엘린다의 노래를 중심으로 한 트위스티드 랭코어 트리오의 두 번째 편성은 고향 행성인 타리스에서 상당한 인기를 얻었고, 결국 지역의 합법 사업가 다빅 캉의 관심을 끌었다.\n\n다빅은 길토스에게 밴드를 데려와 초청 공연을 해 달라고 요청했다. 길토스는 이것이 밴드의 큰 기회임을 깨닫고 수락했다. 그러나 불행히도 엘린다는 다빅 캉과 그가 익스체인지와 연결되어 있다는 확인되지 않은 소문을 들은 적이 있었다. 목숨이 위험하다고 느낀 그녀는 그의 저택에서 공연하기를 거부했다.\n\n많은 이들은 엘린다의 노래 없이는 밴드가 무너지리라 생각했다. 하지만 길토스는 다빅의 저택 공연을 앞두고 엘린다의 동생 아샤나를 새 리드 가수로 고용해 그룹을 구하는 기발한 계획을 세웠다.\n\n길토스는 위험을 감수하고 있음을 알았다. 아샤나가 엘린다의 수준으로 공연하지 못하면 다빅의 악명 높은 성질이 밴드 전체에 끔찍한 결과를 부를 수 있었다. 반대로 아샤나가 언니만큼 해낸다면 다빅은 밴드와 대형 순회공연 계약을 맺을 가능성이 컸다.\n\n위험한 도박이었지만, 트위스티드 랭코어 트리오는 "배짱과 영광"을 바탕으로 세워졌다.\n\n[더 이상의 기록은 없다.]
+T40626	Elinda	엘린다
+T40627	Ujaa	우자
+T40628	Ashana	아샤나
+T40629	Ujii	우지
+T40630	Loopa	루파
+T40749	Lyn Sekla	린 세클라
+T40750	Bib Surool	비브 수룰
+T40756	Swoopie	스윕피
+T40757	Brejik's Arm Band	브레직의 팔 밴드
+T40758	Brejik's arm band, when used in conjunction with his belt, generates an effective barrier against melee attacks.	브레직의 팔 밴드는 그의 벨트와 함께 사용하면 근접 공격에 대한 효과적인 방벽을 생성한다.
+T40759	Brejik's Belt	브레직의 벨트
+T40760	Brejik's belt, when used in conjunction with his arm band, produces an effective barrier against melee attacks.	브레직의 벨트는 그의 팔 밴드와 함께 사용하면 근접 공격에 대한 효과적인 방벽을 생성한다.
+T40761	Brejik's Gloves	브레직의 장갑
+T40762	Brejik's gloves are designed to enhance the hand/eye coordination of the wearer.	브레직의 장갑은 착용자의 손과 눈의 협응력을 높이도록 설계되었다.
+T40763	Win Race	레이스 우승
+T40764	Holding Cage	수감 우리
+T40789	Gamorrean Raider	가모리안 약탈자
+T40790	Gamorrean Raid Leader	가모리안 약탈대장
+T40791	refuse	쓰레기
+T40808	Gamorrean Elite	가모리안 정예병
+T40809	Gamorrean Patrol	가모리안 순찰대
+T40810	Blocked Door	막힌 문
+T40814	Stampy Hide	스탬피 은신처
+T40816	Davik's Visor	다빅의 바이저
+T40817	Davik's visor is designed to enhance the user's ability to target and deal damage when using a blaster.	다빅의 바이저는 블래스터 사용 시 사용자의 조준과 피해 능력을 높이도록 설계되었다.
+T40866	Transformer	변압기
+T40871	Governor's Robe	총독의 예복
+T40872	Disabled Sentry	비활성 감시포
+T40873	Vulkar Lieutenant	벌카 부관
+T40875	Pass Card	통행 카드
+T40893	Garage Computer	차고 컴퓨터
+T40894	Garage Head's Desk	차고 책임자의 책상
+T40900	Power Belt	파워 벨트
+T40901	Primarily designed for those doing heavy lifting, the power belt has also found use as an enhancement for melee fighters.	주로 무거운 물건을 드는 사람을 위해 설계되었으나, 파워 벨트는 근접 전투원의 강화 장비로도 쓰이게 되었다.
+T40983	Dayso	다이소
+T40984	Cooh	쿠
+T40985	Ganda	간다
+T40986	Kaitoova	카이투바
+T40988	This datapad contains detailed descriptions of you and Bastila. It also has a brief message:\nBastila has escaped Taris. Whoever can find and dispose of her and her Jedi companion will be greatly rewarded by Lord Malak himself.	이 데이터패드에는 당신과 바스틸라에 대한 상세한 인상착의가 들어 있다. 짧은 메시지도 있다:\n바스틸라가 타리스를 탈출했다. 그녀와 그녀의 제다이 동료를 찾아내 처치하는 자에게 말락 경이 직접 후한 보상을 내릴 것이다.
+T41072	Kudos	찬사
+T41073	This Rodian looks reaxed. So much so that he seems out of place.	이 로디안은 느긋해 보인다. 너무 느긋해서 이 자리에 어울리지 않을 정도다.
+T41152	Sand People Enclave	샌드 피플 거주지
+T41196	Star Map: Tatooine	스타 맵: 타투인
+T41197	You have recorded the coordinates from the Star Map on Tatooine into a datapad.	타투인에서 발견한 스타 맵의 좌표를 데이터패드에 기록했습니다.
+T41199	Starmap Speaker	스타 맵 화자
+T41242	Sand People wicker bin	샌드 피플 고리버들 통
+T41243	Sand People pouch	샌드 피플 주머니
+T41245	Rag Pile	누더기 더미
+T41333	Plasma Vent	플라스마 분출구
+T41702	Wild Rancor	야생 랭코어
+T41703	Ancient Rakatan Band	고대 라카타 밴드
+T41704	Some sort of ancient Rakatan band that fits over the wearer's head. You can feel the power emanating from this item.	착용자의 머리에 씌우는 일종의 고대 라카타 밴드. 이 물건에서 뿜어져 나오는 힘이 느껴진다.
+T41725	This datapad contains blueprints for a variety of ancient Rakata weapons and technology.	이 데이터패드에는 다양한 고대 라카타 무기와 기술의 설계도가 들어 있다.
+T41726	This type of grenade releases a gas that is highly toxic to rancors, but ineffective against other organisms.\n	이 유형의 수류탄은 란코에게는 매우 유독하지만 다른 생물에게는 효과가 없는 가스를 방출한다.\n
+T41741	Super Rancor Claws	슈퍼 랭코어 발톱
+T41758	Novice Sith such as yourself cannot be trusted to remember even simple tasks, acolyte. It is therefore prudent for your masters to explain themselves at length, using very small words.\nThe ancient sequencer on the lower levels can only be activated once all the sequencer tiles on the floor have been set to their active mode by walking on them in the correct pattern. To make all the tiles the same color, simply walk the tiles in the pattern of an 'H'. I trust there will not be another unfortunate 'incident' like the last time...	너처럼 풋내기 시스는 간단한 일조차 기억한다고 믿을 수 없다, 견습생. 그러니 너의 스승들이 아주 쉬운 말로 길게 설명해 주는 것이 현명하다.\n하층의 고대 시퀀서는 바닥의 모든 시퀀서 타일을 올바른 순서로 밟아 활성 상태로 바꿔야만 작동한다. 모든 타일을 같은 색으로 만들려면 'H'자 모양으로 타일을 밟아라. 지난번 같은 불행한 '사고'가 또 일어나지 않기를 믿는다...
+T41759	Massive Door	거대한 문
+T41810	Sensor	센서
+T41811	Utility	보조 장비
+T41812	Shield	방어막
+T41813	Plating	장갑판
+T41814	Special Weapon	특수 무기
+T41822	All Items	모든 아이템
+T41855	[Steam vents have been deactivated.]	[증기 분출구가 비활성화되었다.]
+T41866	[Access to Ahto City denied.]	[아토 시티 출입이 거부되었다.]
+T41907	Lower Saves, All 2	내성 감소, 전체 2
+T41908	Lower Saves, All 4	내성 감소, 전체 4
+T41909	Lower Saves, All 5	내성 감소, 전체 5
+T41911	Lower Saves, Fortitude 2	내성 감소, 강인 2
+T41912	Lower Saves, Fortitude 4	내성 감소, 강인 4
+T41913	Lower Saves, Fortitude 5	내성 감소, 강인 5
+T41914	Lower Saves, Reflex 2	내성 감소, 반사 2
+T41915	Lower Saves, Reflex 4	내성 감소, 반사 4
+T41916	Lower Saves, Reflex 5	내성 감소, 반사 5
+T41918	Lower Saves, Will 4	내성 감소, 의지 4
+T41919	Lower Saves, Will 5	내성 감소, 의지 5
+T41929	Mind Affecting Ability	정신 영향 능력
+T41954	Combat Sensor	전투 센서
+T41955	Demolitions Sensor	폭파 센서
+T41957	Restricted:\nnot useable by Wookiees\n\nThis item uses advanced processors to assist the wearer in the visual analysis of microelectronics commonly used in demolitions. The acuity granted also serves to improve general awareness.	제한:\n우키 사용 불가\n\n이 아이템은 고급 프로세서로 폭파에 흔히 쓰이는 초소형 전자장치의 시각 분석을 돕는다. 이를 통해 얻는 예민함은 전반적인 인지력도 높여 준다.
+T41958	Echani Fiber Armor	에차니 섬유 갑옷
+T41959	Special:\nUpgradeable, Armor\n\nMany elite Echani duelists use armor of this type, though its adaptability has made it popular with professional soldiers and bounty hunters alike.	특수:\n개조 가능, 방어구\n\n많은 에차니 정예 결투가가 이런 유형의 갑옷을 사용하지만, 적응력이 뛰어나 전문 군인과 현상금 사냥꾼 사이에서도 인기를 얻었다.
+T41960	Mandalorian Assault Armor	만달로리안 돌격 갑옷
+T41961	Interface Band	인터페이스 밴드
+T41963	Interface Visor	인터페이스 바이저
+T41964	Restricted:\nnot useable by Wookiees\n\nThis visor combines mental and visual interfaces to aid in the analysis of electronic systems common to security, demolitions, and general computing functions.	제한:\n우키 사용 불가\n\n이 바이저는 정신적·시각적 인터페이스를 결합하여 보안, 폭파, 일반 컴퓨터 기능에 공통되는 전자 시스템의 분석을 돕는다.
+T41965	Republic Mod Armor	공화국 모듈 갑옷
+T41966	Special:\nUpgradeable, Armor\n\nThe Republic has prospered militarily by keeping its troops well supplied with modular armor, ensuring they are always prepared for a variety of battle conditions.	특수:\n개조 가능, 방어구\n\n공화국은 병사들에게 모듈식 갑옷을 충분히 보급하여 다양한 전투 상황에 늘 대비하게 함으로써 군사적으로 번영했다.
+T41969	Stabilizer Mask	안정기 마스크
+T41971	Stealth Field Enhancer	은신 역장 증폭기
+T41973	Stealth Field Reinforcement	은신 역장 강화기
+T41974	Restricted:\nnot useable by Wookiees\n\nA very powerful item designed to both regulate stealth field emissions and improve the user's perception of the field while in Stealth Mode.	제한:\n우키 사용 불가\n\n은신 역장 방출을 조절하고 은신 상태에서 사용자의 역장 인지력을 높이도록 설계된 매우 강력한 장치.
+T41975	Zaalbar's Bowcaster	잘바의 보우캐스터
+T41976	Special:\nUpgradeable, Ranged\n\nThis is Zaalbar's personal bowcaster. He has made modifications to it over the years, but it still tightly conforms to the traditions of his people.	특수:\n개조 가능, 원거리\n\n잘바의 개인용 보우캐스터. 수년간 개조해 왔지만 여전히 그의 민족의 전통을 철저히 따르고 있다.
+T41977	Carth's Blaster	카스의 블래스터
+T41978	Special:\nUpgradeable, Ranged\n\nCarth's personal blaster is based on an old Arkanian design, but he has adapted it to incorporate all of the latest modular technology available to the Republic.	특수:\n개조 가능, 원거리\n\n카스의 개인 블래스터는 오래된 아르카니아 설계를 기반으로 하지만, 공화국에서 쓸 수 있는 최신 모듈 기술을 모두 적용하도록 개조되었다.
+T41979	Special:\nUpgradeable, Ranged\n\nThis prototype heavy repeater was developed during the latter part of the Mandalorian War and never saw general production.	특수:\n개조 가능, 원거리\n\n이 시제품 중형 연발총은 만달로리안 전쟁 후반에 개발되었으며 일반 생산은 이루어지지 않았다.
+T41980	Ordo's Repeating Blaster	오르도의 연발 블래스터
+T41981	Mission's Vibroblade	미션의 진동검
+T41982	Special:\nUpgradeable, Melee\n\nWorking with few resources, Mission Vao turned this basic vibroblade into an exceptional weapon almost as adaptable as she is.	특수:\n개조 가능, 근접\n\n미션 바오는 한정된 자원으로 이 기본형 진동검을 자신만큼이나 적응력 뛰어난 특출한 무기로 바꾸었다.
+T41983	Prototype Vibroblade	시제품 진동검
+T41984	Special:\nUpgradeable, Melee\n\nThis is a very adaptable model of vibroblade, made for the user on a budget that will be purchasing upgrades as resources or finances become available.	특수:\n개조 가능, 근접\n\n자원이나 자금이 생길 때마다 개조를 구매할 예산 빠듯한 사용자를 위해 만든 적응력이 매우 뛰어난 진동검 모델.
+T42011	Set Brightness to Default value	밝기를 기본값으로
+T42012	Free Blocks	남은 블록
+T42025	Upgrade Bench	작업대
+T42047	For the Republic!	공화국을 위하여!
+T42048	We can't let them take the ship!	놈들이 배를 차지하게 둘 순 없어!
+T42049	We have to finish this quickly!	빨리 끝내야 해!
+T42050	Die, Sith scum!	죽어라, 시스 놈들!
+T42051	Take them down!	쓰러뜨려!
+T42052	Yah!	야앗!
+T42056	They hit me pretty bad...	꽤 심하게 당했어...
+T42059	I can't seem to hurt it!	이건 상처를 못 내겠어!
+T42060	This'll give them a big surprise.	이거면 깜짝 놀라겠지.
+T42061	It should be inactive now.	이제 작동 안 할 거야.
+T42062	They won't see a thing.	아무것도 못 볼 거야.
+T42063	I'll keep my eyes open.	잘 지켜볼게.
+T42064	Let me have a look...	어디 보자...
+T42065	It didn't work.	안 됐어.
+T42067	Just hold there for a while.	잠깐만 버텨.
+T42069	I think I'm... poisoned...	독에... 당한 것 같아...
+T42075	is not Force Pushed	포스 밀기에 걸리지 않음
+T42124	Press START	START 를 누르세요
+T42135	Do you want to launch the Xbox Dashboard to free more blocks?\n\nPress 'A' to continue or \npress 'B' to return to the previous screen.\n	블록을 더 비우려고 Xbox 대시보드를 실행하시겠습니까?\n\n'A'를 누르면 계속하고\n'B'를 누르면 이전 화면으로 돌아갑니다.\n
+T42139	Do you want to launch the XBox Dashboard to free more blocks?\n\nAny unsaved data will be lost.\n\nPress 'A' to launch the Xbox Dashboard or \npress 'B' to return to the previous screen.\n	블록을 더 비우려고 Xbox 대시보드를 실행하시겠습니까?\n\n저장하지 않은 데이터는 모두 사라집니다.\n\n'A'를 누르면 Xbox 대시보드를 실행하고\n'B'를 누르면 이전 화면으로 돌아갑니다.
+T42142	Show Feedback	피드백 표시
+T42143	Show Dialog	대화 표시
+T42165	New Items	새 아이템
+T42166	Gameplay	게임 플레이
+T42167	Feedback	피드백
+T42168	Auto-Pause	자동 일시 정지
+T42169	Graphics / Sound	그래픽 / 사운드
+T42170	Sound	사운드
+T42171	Download Content	콘텐츠 내려받기
+T42259	to Cancel Live Feed and Return to Interface.	실시간 영상을 끄고 화면으로 돌아갑니다.
+T42261	Gameplay Options	게임 플레이 옵션
+T42264	Difficulty	난이도
+T42267	Camera Autocenter	카메라 자동 정렬
+T42269	Auto-Level	자동 레벨 업
+T42270	Auto-Level OFF	자동 레벨 업 끔
+T42277	Launch Xbox Content Downloader\n\nGo to the webpages listed in the credits to find HINTS, EASTER EGGS and other information about the game.	Xbox 콘텐츠 다운로더 실행\n\n크레딧에 나온 웹페이지에 접속하여 게임에 대한 힌트, 이스터 에그 및 기타 정보를 확인하세요.
+T42278	Feedback Options	피드백 옵션
+T42279	Hide Unequippable	장착 불가 아이템 숨김
+T42280	Tutorial Popups	튜토리얼 팝업
+T42281	Subtitles	자막
+T42283	Mini Map	미니맵
+T42284	Controller Vibration	컨트롤러 진동
+T42285	Floating Numbers	떠오르는 숫자
+T42292	Quest Items Display	퀘스트 아이템 표시
+T42293	Script Selection	스크립트 선택
+T42294	Upgrade Item	개조 아이템
+T42295	Upgrade Items	개조 아이템
+T42297	Melee	근접
+T42298	Armor	방어구
+T42304	+ <CUSTOM0> Mod <CUSTOM1>	+ <CUSTOM0> 개조 <CUSTOM1>
+T42305	Graphics and Sound Options	그래픽·사운드 옵션
+T42306	Brightness	밝기
+T42307	Music Volume	음악 음량
+T42308	Voice-over Volume	음성 음량
+T42309	Sound Effects Volume	효과음 음량
+T42315	Offhand	보조 손
+T42349	Play Movie	영상 재생
+T42351	Your entire party has been killed.	파티 전원이 쓰러졌습니다.
+T42359	Show	보이기
+T42366	Dashboard	대시보드
+T42367	Camera Autocenter OFF	카메라 자동 정렬 끔
+T42368	Terantanak	테란타낙
+T42374	Hide Unequippable OFF	장착 불가 아이템 숨김 끔
+T42393	Wager	판돈
+T42395	Combat Round	전투 라운드
+T42396	Enemy Sighted	적 발견
+T42398	Horizontal Action Menu Used	가로 행동 메뉴 사용
+T42399	Vertical Action Menu Used	세로 행동 메뉴 사용
+T42402	You cannot enter the Ebon Hawk while in combat.	전투 중에는 에본 호크에 들어갈 수 없습니다.
+T42404	Solo Mode\nBACK button to cancel	솔로 모드\nBACK 단추로 취소
+T42407	New downloadable content is available.  Go to options to download.	새로운 다운로드 콘텐츠가 있습니다. 옵션에서 다운로드하세요.
+T42414	Computer Spikes	컴퓨터 스파이크
+T42415	Repair Parts	수리 부품
+T42423	The cage is locked with a strange mechanical contraption. Likely you will need a special key.	철창은 기묘한 기계 장치로 잠겨 있다. 특수한 열쇠가 필요할 것 같다.
+T42430	You can use <xbutton> to perform an action instead of <abutton>. When you do this, instead of performing the action right away, you place the action in your action queue.	<abutton> 대신 <xbutton>을 사용해 행동을 수행할 수 있습니다. 이렇게 하면 행동이 즉시 수행되지 않고 행동 대기열에 추가됩니다.
+T42431	You can use <ybutton> to edit your action queue. When you press <ybutton> the action farthest to the left on your action queue will be deleted. 	<ybutton>으로 행동 대기열을 편집할 수 있습니다. <ybutton>을 누르면 행동 대기열의 가장 왼쪽 행동이 삭제됩니다.
+T42436	Journal Entry Added	일지 항목 추가됨
+T42440	Dark Side Points Gained	다크 사이드 점수 획득
+T42441	Light Side Points Gained	라이트 사이드 점수 획득
+T42443	Item(s) Lost	아이템 잃음
+T42450	Status Summary	상태 요약
+T42452	Reverse Mini-Game Y Axis	미니게임 Y축 반전
+T42468	The lever is stuck and will not budge.	레버가 끼어서 꿈쩍도 하지 않는다.
+T42472	This is the hilt of Bacca's Ceremonial Blade. The weapon was damaged due to the arrogance of Chieftain Rothrrrawr. He underestimated a creature in the Shadowlands (later dubbed the Great Beast), and lost the blade in its hide. The hilt remained in his court, passed to other chieftains.	이것은 바카의 의식용 칼날의 자루이다. 이 무기는 족장 로르라와르의 오만 때문에 손상되었다. 그는 그림자 지대의 한 생물(훗날 '거대 야수'라 불린)을 얕보았다가 그 가죽에 칼날을 박은 채 잃고 말았다. 자루는 그의 궁정에 남아 다른 족장들에게 전해졌다.
+T42474	Dark	어둠
+T42475	COMBAT MODE engaged. <bbutton> to disengage.	전투 모드 돌입. 해제하려면 <bbutton>.
+T42479	New Target Selected	새 대상 선택
+T42483	Combat Movement	전투 이동
+T42528	Saving	저장 중
+T42566	Sort	정렬
+T42734	Qel-Droma Robes	켈-드로마 로브
+T42735	The Force is strong in the Qel-Droma blood, and many of the family have joined the Jedi Order over the centuries. These robes were created as a gift for Cay Qel-Droma during the war against Exar Kun, and it is said that only one who truly walks the path of the light can wear them. Cay himself wore the robes in his duel against Ulic Qel-Droma, his brother who had fallen to the dark side. Cay was slain in the battle, but his death at his brother's hand eventual lead to Ulic's redemption. These powerful robes then passed down to Duron Qel-Droma, Cay's cousin, when he joined the Jedi. But Duron disappeared shortly after the time of the Great Hunt, and the robes were lost with him.	켈-드로마 가문의 피에는 포스가 강하게 흐르며, 수 세기에 걸쳐 많은 일족이 제다이 기사단에 입단했다. 이 로브는 엑사 쿤과의 전쟁 중 케이 켈-드로마에게 선물로 만들어진 것으로, 진정으로 빛의 길을 걷는 자만이 입을 수 있다고 전해진다. 케이는 다크 사이드에 빠진 형 울릭 켈-드로마와의 결투에서 이 로브를 입었다. 케이는 그 싸움에서 목숨을 잃었지만, 형의 손에 맞은 그의 죽음은 결국 울릭의 구원으로 이어졌다. 이후 이 강력한 로브는 케이의 사촌 듀론 켈-드로마가 제다이가 될 때 물려받았다. 그러나 듀론은 대사냥 직후 종적을 감추었고, 로브도 그와 함께 사라졌다.
+T42736	Darth Revan's Robes	다스 레반의 로브
+T42737	Created by the mystical technology of the Star Forge, these robes focus the dark side energies of the wearer, fueling their power. The Sith Lord Darth Revan was wearing similar robes when captured by the Jedi, who viewed the garments as an abomination and destroyed them. However the Jedi Council, not being familiar with the origins of the robes, were unaware that the Star Forge would be capable of producing an item of such terrible power a second time.	스타 포지의 신비로운 기술로 만들어진 이 로브는 착용자의 다크 사이드 에너지를 집중시켜 힘을 북돋는다. 시스 군주 다스 레반이 제다이에게 붙잡혔을 때 입고 있던 로브와 유사한데, 제다이는 이 옷을 혐오스럽게 여겨 파괴했다. 그러나 제다이 평의회는 로브의 기원을 알지 못했기에, 스타 포지가 그토록 끔찍한 힘을 지닌 물건을 다시 만들어 낼 수 있다는 것을 알지 못했다.
+T42738	Star Forge Robes	스타 포지 로브
+T42739	Created by the mystical technology of the Star Forge, these robes focus the inherent Force abilities of the wearer, fueling their power. Although the Star Forge itself is an artifact of the dark side, these robes were customized using an analysis of the Jedi they were created for, resulting in a powerful light side item that the Jedi can safely use against their enemies without fear of taint or corruption.	스타 포지의 신비로운 기술로 만들어진 이 로브는 착용자가 타고난 포스 능력을 집중시켜 힘을 북돋는다. 스타 포지 자체는 다크 사이드의 유물이지만, 이 로브는 착용할 제다이를 분석하여 맞춤 제작되었기에, 제다이가 오염이나 타락의 걱정 없이 적에 맞서 안전하게 쓸 수 있는 강력한 라이트 사이드 아이템이 되었다.
+T42740	Adrenaline Stimulator	아드레날린 자극기
+T42742	CNS Strength Enhancer	중추신경계 근력 강화기
+T42744	Electrical Capacitance Shield	전기 축전 방어막
+T42746	Thermal Shield Generator	열 방어막 발생기
+T42755	Dominator Gauntlets	도미네이터 건틀릿
+T42757	Karakan Gauntlets	카라칸 건틀릿
+T42759	Infiltrator Gloves	침투자 장갑
+T42761	Cardio Power System	심장 강화 시스템
+T42763	Gordulan Reaction System	고르둘란 반응 시스템
+T42764	This implant hyper-stimulates the nervous system of the wearer, significantly improving both reaction time and hand-eye coordination.	이 임플란트는 착용자의 신경계를 과자극하여 반응 속도와 눈과 손의 협응력을 크게 향상시킨다.
+T42765	Navardan Regenerator	나바르단 재생기
+T42766	This implant gives incredible healing powers, allowing wounds and injuries to heal in mere seconds instead of days or weeks.	이 임플란트는 놀라운 치유력을 주어, 상처와 부상이 며칠이나 몇 주가 아니라 단 몇 초 만에 낫게 한다.
+T42767	Sith Regenerator	시스 재생기
+T42768	Extensively used by Sith intelligence operatives, this implant stimulate cell replication in the user's body, allowing wounds to be healed quickly and easily. It is most frequently used on operatives operating behind enemy lines for extended periods, where medical treatment is not normally available.	시스 정보 요원들이 널리 쓰는 이 임플란트는 사용자의 체내 세포 복제를 촉진하여 상처를 빠르고 쉽게 치유하게 한다. 의료 처치를 받기 어려운 적진 후방에서 장기간 작전하는 요원들에게 가장 자주 사용된다.
+T42769	Beemon Package	비몬 패키지
+T42770	Beemon's top of the line package usurps the body's natural reactions to stress and damage, allowing the user to withstand greater amounts of punishment and exertion than normally possible.	비몬의 최고급 패키지는 스트레스와 손상에 대한 신체의 자연 반응을 대체하여, 사용자가 평소보다 훨씬 큰 타격과 소모를 견딜 수 있게 한다.
+T42771	Cyber Reaction System	사이버 반응 시스템
+T42773	Circlet of Saresh	사레시의 서클릿
+T42775	Pistol Targetting Optics	권총 조준 광학장치
+T42776	This advanced optics and targetting system, worn as a mask, attaches to a held weapon, in this case pistol, and provides targetting information, distances, and tracking of potential targets within line of sight.	마스크처럼 착용하는 이 첨단 광학 및 조준 시스템은 손에 든 무기, 이 경우 권총에 연결되어 시야 내 잠재적 표적의 조준 정보, 거리, 추적 정보를 제공한다.
+T42777	Heavy Targetting Optics	중화기 조준 광학장치
+T42778	This advanced optics and targetting system, worn as a mask, attaches to a held weapon, in this case rifles and heavy weapons, and provides targetting information, distances, and tracking of potential targets within line of sight.	마스크처럼 착용하는 이 첨단 광학 및 조준 시스템은 손에 든 무기, 이 경우 라이플과 중화기에 연결되어 시야 내 잠재적 표적의 조준 정보, 거리, 추적 정보를 제공한다.
+T42783	Crystal, Solari	크리스탈, 솔라리
+T42784	Special:\nUpgrade Item, Lightsaber\n\nDamage: +3, +1-8 Physical Damage vs. Dark Side\n\nAttack: +3\n\nLimitation:\nCan only be used by a Light Jedi.\n\nThere are many famous lightsaber crystals spoken of in the history of the Jedi Order, though none is as powerful as the legendary Solari Crystal. An artifact of true light side power, only those Jedi who are pure in spirit can wield a lightsaber equipped with this gleaming white gem.\nWhen the great Jedi Master Ood Bnar initiated his life-cycle change after a thousand years of serving the Order, he bequeathed the Solari Crystal to his most promising student, a young female Jedi named Shaela Nuur. When Shaela disappeared shortly after the time of the Great Hunt, the Solari Crystal vanished with her.	특수:\n업그레이드 아이템, 라이트세이버\n\n피해: +3, 다크 사이드 상대로 +1-8 물리 피해\n\n공격: +3\n\n제한:\n라이트 제다이만 사용할 수 있음.\n\n제다이 기사단의 역사에는 유명한 라이트세이버 크리스탈이 많이 전해지지만, 전설적인 솔라리 크리스탈만큼 강력한 것은 없다. 진정한 라이트 사이드의 힘이 깃든 이 유물은 영혼이 순수한 제다이만이 이 눈부신 백색 보석을 장착한 라이트세이버를 다룰 수 있다.\n위대한 제다이 마스터 우드 브나르는 천 년간 기사단을 섬긴 끝에 생명 주기의 변환을 시작하면서, 가장 촉망받던 제자인 젊은 여성 제다이 셰일라 누르에게 솔라리 크리스탈을 물려주었다. 대사냥 직후 셰일라가 종적을 감추었을 때, 솔라리 크리스탈도 그녀와 함께 사라졌다.
+T42785	GenoHaradan Mesh Armor	제노하라단 메시 아머
+T42786	This perfectly balanced armor provides maximum protection without hampering a Genoharadan agent's ability to stalk his prey in total secrecy.	완벽한 균형을 이룬 이 방어구는 제노하라단 요원이 사냥감을 완전한 비밀 속에 추적하는 데 방해되지 않으면서도 최대한의 방어력을 제공한다.
+T42787	GenoHaradan Poison Blade	제노하라단 독 블레이드
+T42788	Forged by the Genoharadan for the exclusive use of their agents, this deadly assassin's blade contains a cannister that emits small doses of poison with each successful hit on an opponent.	제노하라단이 자기 요원 전용으로 벼려 낸 이 치명적인 암살자의 칼날에는 작은 용기가 들어 있어, 적에게 공격이 명중할 때마다 소량의 독을 분비한다.
+T42789	GenoHaradan Blaster	제노하라단 블래스터
+T42790	The GenoHaradan created this blaster as a tool to strike against well-protected assassination targets. It's remarkable accuracy makes it the perfect weapon for precision, long range strikes.	제노하라단은 경비가 삼엄한 암살 표적을 노리는 도구로 이 블래스터를 만들었다. 놀라운 명중률 덕분에 정밀한 원거리 저격에 안성맞춤인 무기다.
+T42791	This datapad contains a single short, cryptic message: The Genoharadan say to see Hulas on Manaan. Come alone or not at all.	이 데이터패드에는 짧고 알쏭달쏭한 메시지 하나가 들어 있다: 제노하라단이 마나안의 훌라스를 만나 보라고 전한다. 혼자 오거나, 아예 오지 마라.
+T42792	GenoHaradan Power Gloves	제노하라단 파워 글러브
+T42793	Modeled on the Eriadu designs, these gloves use bursts of repulsor-lift energy to assist movement, effectively giving the wearer tremendous strength.	에리아두식 설계를 본뜬 이 장갑은 반발 부양 에너지를 순간적으로 분출해 움직임을 보조하며, 착용자에게 엄청난 힘을 부여한다.
+T42794	GenoHaradan Stealth Unit	제노하라단 스텔스 유닛
+T42795	The assassins of the GenoHaradan work in absolute secrecy, thanks to items such as this highly advanced stealth unit.	제노하라단의 암살자들은 이 고도로 발전된 스텔스 유닛 같은 장비 덕분에 완전한 비밀 속에서 활동한다.
+T42796	GenoHaradan Visor	제노하라단 바이저
+T42797	Restricted:\nnot useable by Wookiees\n\nThese visors hone a Genoharadan agent's senses, making them virtually impossible to catch unaware. The enhanced awareness also increases the agent's effectiveness in combat and in setting delicate, complex explosives.	제한:\n우키는 사용할 수 없음\n\n이 바이저는 제노하라단 요원의 감각을 날카롭게 다듬어, 기습당하는 일이 사실상 불가능하게 만든다. 향상된 인지력은 전투 효율과 섬세하고 복잡한 폭발물 설치 능력도 높여 준다.
+T42962	Deesra	디스라
+T42966	Aratech Mercantile	아라테크 상점
+T43030	Dantooine Map	단투인 지도
+T43031	This is a map to the area outside the Jedi Enclave on Dantooine.	단투인 제다이 기사단 본부 바깥 지역의 지도이다.
+T43032	This is a map to the area a bit south the Jedi Enclave on Dantooine.	단투인 제다이 기사단 본부에서 약간 남쪽에 있는 지역의 지도이다.
+T43073	Zuulan Sentar	줄란 센타르
+T43093	Zuulan's Speeder	줄란의 스피더
+T43135	Nemo's remains	네모의 잔해
+T43279	Prison Key	감옥 열쇠
+T43280	This key opens the holding cell in the Sandral Estate.	이 열쇠는 샌드랄 저택의 감금실을 연다.
+T43343	Busted Hyperdrive	고장 난 하이퍼드라이브
+T43461	Czerka Thug	체르카 불량배
+T43464	Xor Encounter	조르 조우
+T43465	Czerka Weapons Store	체르카 무기점
+T43472	To the Ebon Hawk	에본 호크로
+T43502	Forest Kinrath	숲 킨라스
+T43503	Forest Kinrath Stalker	숲 킨라스 스토커
+T43504	Rwookrrorro Guard	르우크로로 경비병
+T43505	kinrath	킨라스
+T43506	Kashyyyk - Mykal Encounter	카쉬크 - 마이칼 조우
+T43524	to the Village of Rwookrrorro	르우크로로로 마을로
+T43589	Wookiee Thug	우키 불량배
+T43590	Grarwwaar	그라르와르
+T43591	Rulan Prolik	룰란 프롤릭
+T43592	This datapad appears to be a diary or record of some kind. The final entry is of particular interest:\n\n"We were fools to come down here, all of us. How can we hope to capture an enemy that can assume any shape, any form?\n\nWe lost two the first day, another three disappeared the day after that. Our enemy's bloodlust knows no limits.\n\nWe found Grarwwaar's body last night: what was left of it. If we do not leave the Shadowlands soon, I fear we will all become victims of the Faceless One." 	이 데이터패드는 일기 혹은 일종의 기록으로 보인다. 마지막 기록이 특히 눈길을 끈다:\n\n"우리 모두 이곳에 내려온 것은 어리석은 짓이었다. 어떤 모습, 어떤 형태로든 변할 수 있는 적을 어떻게 잡는단 말인가?\n\n첫날에 둘을 잃었고, 그다음 날에는 셋이 더 사라졌다. 적의 피에 대한 갈증은 끝이 없다.\n\n어젯밤 그라르와르의 시신을 발견했다. 남은 것이라고는 일부뿐이었다. 우리가 곧 그림자 지대를 떠나지 않으면, 모두 얼굴 없는 자의 희생양이 될 것이 두렵다."
+T43600	Katarn Encounter Trigger 1	카탄 조우 발동 지점 1
+T43601	Katarn Encounter Trigger 2	카탄 조우 발동 지점 2
+T43602	Katarn Encounter Trigger 3	카탄 조우 발동 지점 3
+T43603	Katarn Encounter Trigger 4	카탄 조우 발동 지점 4
+T43604	Katarn Encounter Trigger 5	카탄 조우 발동 지점 5
+T43612	Guun Han's Journal	군 한의 일지
+T43613	This data pad was recovered from the remains of a terentatek on Kashyyyk, and must have been devoured by the beast. It appears to be the personal journal of Guun Han Saresh. The last entry explains what he was doing on Kashyyyk:\n\nDuran and Shaela have given in to their passion for each other, and are doomed to fall to the dark side. I tried to warn them against expressing their love, but they called me arrogant and accused me - ME! - of being the one on the dark path. I left the fools on Korriban.\n\nBut I am not about to abandon the mandate given me by the Jedi Council. I will destroy the terentatek wherever I find them. I have heard rumors such a beast may exist in the Shadowlands of Kashyyyk.\n\nI shall go there and slay the beast, proving that I do not need either Duran or Shaela with me to defeat these creatures!	이 데이터패드는 카쉬크의 테렌타텍 잔해에서 회수한 것으로, 괴물이 삼킨 것이 분명하다. 군 한 사레시의 개인 일지로 보인다. 마지막 기록에는 그가 카쉬크에서 무엇을 하고 있었는지가 적혀 있다:\n\n듀란과 셰일라는 서로를 향한 열정에 굴복했고, 다크 사이드로 떨어질 운명이다. 사랑을 드러내지 말라고 경고하려 했지만, 그들은 나를 오만하다고 부르며, 나를 - 나를! - 어둠의 길을 걷는 자라고 비난했다. 그 어리석은 자들을 코리반에 두고 떠났다.\n\n그러나 제다이 평의회가 내게 내린 사명을 저버릴 생각은 없다. 나는 어디서든 테렌타텍을 찾아 없앨 것이다. 카쉬크의 그림자 지대에 그런 괴물이 있을지도 모른다는 소문을 들었다.\n\n그곳으로 가서 그 괴물을 처치하겠다. 이 생물들을 쓰러뜨리는 데 듀란도 셰일라도 필요 없다는 것을 증명하리라!
+T43614	kinrath and mutants	킨라스와 돌연변이
+T43615	Wookiee Leave Fight	우키 전투 이탈
+T43619	To the Upper Shadowlands	위쪽 그림자 지대로
+T43747	Mika Dorin	미카 도린
+T43748	B'ree	브리
+T43766	Mika Store	미카 상점
+T43767	Weapon Store	무기 상점
+T43779	Duron's Journal	듀론의 일지
+T43780	This data pad appears to be the personal journal of the Jedi Duron Qel-Droma. The last entry reveals what he was doing on this world:\n\nKorriban is everything I imagined - and feared. I can feel the power of the dark side here, I can sense the terentatek hiding in this evil place.\n\nShaela and I have decided to venture forth into the Valley of the Sith Lords in search of the creatures. I only wish Guun Han was still with us.\n\nWhy couldn't he just accept that Shaela and I are in love? He claims our passion for each other will lead us down the dark side, but he can't even see how his own pride and arrogance are leading him away from the light. \n\nMaybe it is good that he left, after all. Even as dangerous as the terentatek are, I'm certain Shaela and I can defeat one without his help.	이 데이터패드는 제다이 듀론 켈-드로마의 개인 일지로 보인다. 마지막 기록에는 그가 이 세계에서 무엇을 하고 있었는지가 적혀 있다:\n\n코리반은 내가 상상한 대로, 그리고 두려워한 대로다. 이곳에서 다크 사이드의 힘이 느껴지고, 이 사악한 곳에 숨은 테렌타텍이 감지된다.\n\n셰일라와 나는 그 생물들을 찾아 시스 군주들의 계곡으로 나아가기로 했다. 군 한이 아직 우리와 함께 있었다면 좋았을 텐데.\n\n그는 왜 셰일라와 내가 사랑하는 사이라는 걸 받아들이지 못할까? 그는 서로를 향한 우리의 열정이 우리를 다크 사이드로 이끌 거라고 주장하지만, 정작 자신의 자존심과 오만이 그를 빛에서 멀어지게 하고 있다는 건 알지 못한다.\n\n어쩌면 그가 떠난 건 잘된 일인지도 모른다. 테렌타텍이 아무리 위험하다 해도, 셰일라와 나라면 그의 도움 없이도 한 마리쯤은 쓰러뜨릴 수 있다고 확신한다.
+T43863	Sith Elite Warrior	시스 정예 전사
+T43872	Sword in Stone	돌에 박힌 검
+T43873	Unsheath Sword	검을 뽑는다
+T43895	Shaela's Journal	셰일라의 일지
+T43896	This data pad is the personal journal of the Jedi Shaela Nur. Her last entry is particularly compelling:\n\nI have tracked the terentatek that ambushed us in the Shyrack caves to this tomb, but even as I stand at the entrance I know this is wrong.\n\nDark thoughts fill my mind: hatred and vengeance. I cannot stop myself from blaming Guun Han for Duran's death. If he had not abandoned us, my love would surely have survived the terentatek's first attack.\n\nBut my hatred of Guun Han pales beside my burning desire for revenge. My blood boils to destroy the creature that ended Duran's life, no matter what the cost. \n\nI know such thoughts are those of the dark side, but I cannot help them. Even the second set of tracks outside the cave cannot dissuade me from my task. One terentatek, two, a thousand... it makes no difference to me now.\n\nThe only image I see is that of Duran's broken body, and only blood can cleanse it from my mind.\n\nI hope my Master will forgive me for what I am about to do.\n	이 데이터패드는 제다이 셰일라 누르의 개인 일지다. 마지막 기록이 특히 가슴을 울린다:\n\n샤이랙 동굴에서 우리를 습격한 테렌타텍을 이 무덤까지 추적했지만, 입구에 서 있는 지금도 이것이 잘못된 일임을 안다.\n\n어두운 생각이 마음을 가득 채운다. 증오와 복수심. 듀란의 죽음을 군 한 탓으로 돌리는 것을 멈출 수 없다. 그가 우리를 버리지 않았다면, 나의 사랑은 테렌타텍의 첫 공격에서 분명 살아남았을 것이다.\n\n하지만 군 한에 대한 증오조차 내 불타는 복수의 열망 앞에서는 빛을 잃는다. 듀란의 목숨을 앗아 간 그 생물을 파괴하고 싶어 피가 끓는다. 어떤 대가를 치르더라도.\n\n이런 생각이 다크 사이드의 것임을 알지만, 멈출 수 없다. 동굴 밖에 있던 두 번째 발자국조차 내 결의를 꺾지 못한다. 테렌타텍이 한 마리든, 두 마리든, 천 마리든... 이제 나에게는 아무 상관 없다.\n\n내 눈에 보이는 것은 듀란의 부서진 몸뿐이고, 오직 피만이 그것을 내 마음에서 씻어 줄 수 있다.\n\n스승님이 내가 하려는 일을 용서해 주시기를.\n
+T43897	Acid Gas	산성 가스
+T43898	Acid Ice	산성 얼음
+T43911	Monument to Naga Sadow	나가 사도우 기념비
+T44127	Insane Rodian	미친 로디안
+T44128	Port Cell Block Key	좌현 감방 구역 열쇠
+T44129	This keycard will unlock the cells on the Leviathan's port detention block.	이 키카드는 리바이어던 좌현 구금 구역의 감방을 연다.
+T44130	Starboard Cell Block Key	우현 감방 구역 열쇠
+T44131	This keycard will unlock the cells on the Leviathan's starboard detention block.	이 키카드는 리바이어던 우현 구금 구역의 감방을 연다.
+T44133	ICE Breaker	ICE 브레이커
+T44134	This device is used by criminal elements and covert operatives to slice into security computers. This particular breaker is configured for the computers on the Leviathan's brig deck. It won't work anywhere else.	범죄 조직과 비밀 요원들이 보안 컴퓨터에 침투하는 데 쓰는 장치다. 이 브레이커는 리바이어던의 영창 층 컴퓨터에 맞게 설정되어 있다. 다른 곳에서는 작동하지 않는다.
+T44153	Brig Terminal	영창 단말기
+T44154	Detention Terminal	구금 단말기
+T44271	This is a standard Sith key card.	표준형 시스 키카드다.
+T44902	Bwa'lass	브와라스
+T44996	Selkath Officer	셀카스 장교
+T44997	Zeena	지나
+T44998	Vek	벡
+T45006	Yortal's Emporium	요르탈 잡화점
+T45118	Ithorak	이토락
+T45119	Selkath Thug	셀카스 불량배
+T45120	This datapad has a single message on it:\n\n"Someone has discovered that you are more than you claim to be. Watch your back, because you know Vek is too incompetent to watch it for you."	이 데이터패드에는 메시지가 하나만 들어 있다.\n\n"누군가 네가 주장하는 것 이상의 존재라는 걸 알아냈다. 등 뒤를 조심해라. 벡은 너무 무능해서 대신 지켜 주지 못할 테니."
+T45123	Docking Bay 26-A	정박장 26-A
+T45124	Docking Bay 26-B	정박장 26-B
+T45125	Docking Bay 26-C	정박장 26-C
+T45126	Docking Bay 26-D	정박장 26-D
+T45457	Lorgal	로르갈
+T45458	Intelligence Officer	정보 장교
+T45459	Shady Rodian	수상한 로디안
+T45460	Hulas	훌라스
+T45466	Energy Cage	에너지 우리
+T45644	Practice Droid	연습용 드로이드
+T45659	Steam Control	증기 제어
+T45660	Dying Selkath cutscene	죽어 가는 셀카스 컷신
+T45661	Dying Selkath	죽어 가는 셀카스
+T45678	Master	마스터
+T45788	Locker object	사물함
+T45856	Star Forge - Ebon Hawk	스타 포지 - 에본 호크
+T45857	Star Forge - Deck 2	스타 포지 - 2층
+T45875	Replicator Bin	복제기 보관함
+T45876	Replicator	복제기
+T45882	Star Forge - Deck 1	스타 포지 - 1층
+T45884	Star Forge - Command Center	스타 포지 - 지휘 센터
+T45887	Forge Droid Type A	포지 드로이드 A형
+T45888	Forge Droid Type B	포지 드로이드 B형
+T45889	Forge Droid Type C	포지 드로이드 C형
+T45890	Forge Droid Type X	포지 드로이드 X형
+T45891	Forge Droid Type D	포지 드로이드 D형
+T45892	Forge Droid Type E	포지 드로이드 E형
+T45893	Forge Droid Type F	포지 드로이드 F형
+T45908	Terminal Type A	터미널 A형
+T45909	Terminal Type E	터미널 E형
+T45910	Terminal Type B	터미널 B형
+T45911	Terminal Type C	터미널 C형
+T45912	Terminal Type D	터미널 D형
+T45913	Terminal Type F	터미널 F형
+T45914	Bastila Heal	바스틸라 치유
+T45916	Star Forge - Factory	스타 포지 - 공장
+T45937	Admiral Varko	바르코 제독
+T46137	This datapad contains a record of Calo Nord's trophy kills... sentient and otherwise.\n\nThe last entry is an account of a recent Rancor hunt.\n\n"What the Rancor lacked in intelligence it made up for in size, strength and ferocity. Conventional blasters were all but useless against its impenetrable hide, and I was forced to resort to more unorthodox methods to bring the beast down.\n\nSome well placed mines near a watering hole were the first step, their explosions herding the creature into a dead-end canyone where I lay in wait, perched among the rocks.\n\nAs soon as the Rancor was below me, I dropped down onto its massive neck. It reared back, bucking and clawing in an effort to dislodge me, but I had the perfect position. \n\nUnable to shake me, the monster opened its mouth in an outraged howl, and I was able to flip several frag grenades down its gaping maw.\n\nThe explosion blew me clear of the shredded corpse, but luckily the head was still intact. If I take it to Taris, I'm sure Davik will mount it in his trophy room along with the other heads I have collected for him.\n\nDavik's also expressed interest in hiring me. I may take him up on his offer, even though I still have yet to claim the greatest hunting trophy of all: a pearl from one of the Krayt Dragons of Tatooine."	칼로 노드가 잡은 전리품 기록이 담긴 데이터패드다. 지적 생명체든 아니든 가리지 않는다...\n\n마지막 기록은 최근 있었던 랭코어 사냥에 관한 이야기다.\n\n"랭코어는 지능이 모자란 대신 덩치와 힘, 흉포함으로 그 부족함을 채우고 있었다. 일반 블래스터는 놈의 뚫을 수 없는 가죽에 거의 무용지물이어서, 나는 좀 더 색다른 방법으로 놈을 쓰러뜨려야 했다.\n\n먼저 물웅덩이 근처에 지뢰를 적당히 깔았다. 폭발로 놈을 막다른 협곡으로 몰아넣고, 나는 바위 사이에 앉아 기다렸다.\n\n랭코어가 바로 아래에 오자마자 놈의 거대한 목 위로 뛰어내렸다. 놈은 나를 떨쳐 내려고 몸을 뒤로 젖히고 날뛰며 발톱을 휘둘렀지만, 내 자리는 완벽했다.\n\n나를 떨치지 못한 괴물은 분노에 차 울부짖으며 입을 쩍 벌렸고, 나는 그 쩍 벌어진 아가리 속으로 파편 수류탄을 여러 개 던져 넣었다.\n\n폭발에 나는 갈가리 찢긴 시체에서 멀리 날아갔지만, 다행히 머리는 멀쩡했다. 이걸 타리스로 가져가면 다빅이 내가 그를 위해 모아 준 다른 머리들과 함께 전리품 방에 걸어 둘 게 분명하다.\n\n다빅은 나를 고용하고 싶다는 뜻도 내비쳤다. 제안을 받아들일지도 모르겠다. 아직 가장 위대한 사냥 전리품, 타투인 크레이트 드래곤의 진주를 손에 넣지 못했지만 말이다."
+T46138	Computer Passcard	컴퓨터 패스카드
+T46139	This seems to be a standard keycard for use at secure terminals.  Most likely, this one is designed to Davik's computer system.	보안 터미널용 표준 키카드로 보인다. 아마도 다빅의 컴퓨터 시스템에 맞춰진 것인 듯하다.
+T46145	Toture Cage	고문 우리
+T46372	This seems to be an activity log for the day.  Of interest is the following entry:\n\n"The power conduit we installed in the elevator seems to have solved the shield outage problem on the droid.  Finish tuning it today."	하루 활동 기록으로 보인다. 흥미로운 항목은 다음과 같다.\n\n"엘리베이터에 설치한 전력 도관이 드로이드의 보호막 정전 문제를 해결한 듯하다. 오늘 안에 조정을 마칠 것."
+T46377	Kolto Tanks	콜토 탱크
+T46379	Interrogation Cell	심문실
+T46380	Reception Terminal	접수처 터미널
+T46427	Vulkar Sentry	벌카 경비병
+T46570	Duros Miner	듀로스 광부
+T46621	J'ane	제인
+T46622	Khan	칸
+T46623	Genoharadan Hunter	제노하라단 사냥꾼
+T46632	Dune Sea	모래 바다
+T46633	Sand People	샌드 피플
+T46634	Eastern Dune Sea	동부 듄 바다
+T46635	Hulas Trigger	훌라스 트리거
+T46691	Vorn Daasraad	본 다스라드
+T46692	Vorn's Assault Droid	본의 공격 드로이드
+T46693	There is a message on this datapad, though it is unclear if Vorn meant to send it to someone, or if someone sent it to him.\n\nThe guild is restless. Genoharadan agents are hunting. Soon they will come for me - and possibly for you. \nWhen they do, I plan to be ready.	이 데이터패드에 메시지가 하나 있지만, 본이 누군가에게 보내려던 것인지 누군가가 그에게 보낸 것인지는 분명하지 않다.\n\n길드가 불안에 떨고 있다. 제노하라단 요원들이 사냥에 나섰다. 곧 나를 찾아올 것이고, 어쩌면 당신도 찾아갈 것이다. \n그때가 오면 나는 맞설 준비를 해 둘 생각이다.
+T46718	Calo leg cover	칼로 다리 덮개
+T46798	Kill Mission	암살 임무
+T46856	Ancient Pillar	고대의 기둥
+T46930	Warleader Garn	전쟁 지도자 가른
+T46963	Elder Rakatan	라카타 장로
+T46964	Elder Guide	장로 안내자
+T46965	Mandalorian Head	만달로리안의 머리
+T46966	This is the head of the leader of the Mandalorian warriors who were killing the Rakatan scouts.	라카타 정찰병들을 죽이던 만달로리안 전사들의 우두머리 머리다.
+T46973	Hostile Killer	적대적인 살인자
+T47303	Elder Worshipper	장로 숭배자
+T47304	Elder Rakata	장로 라카타
+T47305	Keeper Orsaa	수호자 오스라
+T47306	Elder Droid	장로 드로이드
+T47307	Researcher Ll'awa	연구원 르라와
+T47308	Elder Researcher	장로 연구원
+T47309	Elder Councillor	장로 의원
+T47310	Ancient Tome	고대 서적
+T47311	This worn manuscript appears to be a collection of historical and religious writings from the height of the Infinite Empire's power. It includes details on a number of rituals sacred to the Rakata. 	무한 제국이 힘의 정점에 있던 시기의 역사와 종교 문헌을 모은 낡은 필사본으로 보인다. 라카타에게 신성한 여러 의식에 대한 상세한 내용이 담겨 있다.
+T47312	Elder Rakatan Battle Wand	장로 라카타 전투 지팡이
+T47313	Rakatan Elder Hide	라카타 장로 가죽
+T47314	Cage Key	철창 열쇠
+T47315	The is a key that appears to fit the cages in the Elder Researchers' room.	장로 연구원들의 방에 있는 우리에 맞는 열쇠인 듯하다.
+T47583	Luo	루오
+T47584	Loremaster Gjarshi	전승 관리자 지아르시
+T47840	This data pad contains information from many genetics studies conducted by the Rakata during their technological peak.	라카타가 기술의 정점에 있던 시기에 수행한 여러 유전학 연구의 정보가 담긴 데이터패드다.
+T47910	Orbital Laser	궤도 레이저
+T47913	This appears to be a high security passcard for the detention area.	구금 구역용 고보안 패스카드로 보인다.
+T47917	There's a problem with the disc you're using.  It may be dirty or damaged.	사용 중인 디스크에 문제가 있습니다. 디스크가 더럽거나 손상되었을 수 있습니다.
+T47919	Gladius Trailer	글라디우스 예고편
+T47927	Type A Spike Bin	A형 스파이크 보관함
+T47928	Type B Spike Bin	B형 스파이크 보관함
+T47929	Type C Spike Bin	C형 스파이크 보관함
+T47930	Type D Spike Bin	D형 스파이크 보관함
+T47931	Type E Spike Bin	E형 스파이크 보관함
+T47932	Type F Spike Bin	F형 스파이크 보관함
+T47938	Validating	확인 중
+T47941	TRAINING COMPUTER	훈련용 컴퓨터
+T48027	This character cannot equip this item.	이 캐릭터는 이 아이템을 장착할 수 없습니다.
+T48031	Jedi Consulars are masters of the Force and spend less time on combat training (recommended for advanced players only).	제다이 컨설러는 포스의 달인으로, 전투 훈련에는 시간을 덜 씁니다(숙련자에게만 추천).
+T48032	Jedi Sentinels are well-balanced and possess many skills.	제다이 센티넬은 균형이 잘 잡혀 있고 여러 기술을 갖추고 있습니다.
+T48033	Jedi Guardians focus on combat training and lightsaber mastery.	제다이 가디언은 전투 훈련과 라이트세이버 숙달에 집중합니다.
+T48055	Move Away	비키기
+T48218	Ablative Plates Mk 1	삭마 장갑판 마크 1
+T48320	Stealth Walk	은신 걷기
+T48321	Stealth Walk Description	은신 걷기 설명
+T48355	Mind Trick Description	마인드 트릭 설명
+T48358	Bao Dur [Hologram]	바오두르 [홀로그램]
+T48377	Inventory	인벤토리
+T48378	Items to Create	만들 아이템
+T48413	L R for More Items	L R 로 아이템 더 보기
+T48425	Equipment	장비
+T48435	Health	체력
+T48436	Stimulants	각성제
+T48464	Lens	렌즈
+T48466	Energy Cell	에너지 셀
+T48467	Grip	손잡이
+T48468	Edge	칼날
+T48469	Firing Chamber	발사실
+T48470	Power Pack	동력 팩
+T48471	Targeting	조준
+T48474	Underlay	안감
+T48475	Overlay	겉감
+T48543	Datapads	데이터패드
+T48544	Weapons	무기
+T48546	Useable	사용 가능
+T48547	Misc	기타
+T48548	Filter	필터
+T48550	In Stock	재고
+T48551	On Hand	소지
+T48552	Upgrade Swoop Bike	스웁 바이크 개조
+T48554	Accelerator	가속기
+T48555	Frame	차체
+T48556	Unlocked:	해제됨:
+T48557	Music	음악
+T48567	Star Forge	스타 포지
+T48568	Desert Battle	사막 전투
+T48572	Your Swoop Bike Currently has the following stuff on it.	지금 스웁 바이크에 달린 부품입니다.
+T48573	Play Song	곡 재생
+T48574	Loop Song	곡 반복
+T48575	Stop Song	곡 정지
+T48576	Next Song	다음 곡
+T48610	Maximum Force Points Increased	최대 포스 포인트 증가
+T48611	Maximum Force Points Decreased	최대 포스 포인트 감소
+T48687	Graphics Options	그래픽 옵션
+T48688	Sound Options	사운드 옵션
+T48690	Graphics	그래픽
+T48693	Hide Quick Menu Buttons	빠른 메뉴 단추 숨김
+T48754	You need to free <CUSTOM0> more MB to save to a new slot.\n\nYou will need to delete or overwrite an existing save game.	새 칸에 저장하려면 <CUSTOM0> MB 를 더 비워야 합니다.\n\n기존 저장 파일을 지우거나 덮어써야 합니다.
+T48757	Saving...\nPlease don't shut down the game.	저장 중...\n게임을 끄지 마십시오.
+T48758	Unable to load party information.  Select "OK" to continue.	파티 정보를 불러올 수 없습니다. "확인"을 선택해 계속하십시오.
+T48759	Press 'Enter' to Cancel Live Feed and Return to Interface.	'Enter'를 눌러 실시간 영상을 끄고 화면으로 돌아갑니다.
+T48760	Random Name	무작위 이름
+T48761	Action Menu Used	행동 메뉴 사용
+T48762	Mouse Look	마우스 시점
+T48763	Mouse Settings	마우스 설정
+T48764	Key Mapping	키 설정
+T48765	Screen Resolution	화면 해상도
+T48766	Shadows	그림자
+T48767	Grass	풀
+T48768	Advanced Options	고급 옵션
+T48769	Texture Quality	텍스처 품질
+T48770	Anti-Aliasing	안티에일리어싱
+T48771	Anisotropy	이방성 필터링
+T48772	Frame Buffer Effects	프레임 버퍼 효과
+T48773	Soft Shadows	부드러운 그림자
+T48774	V-Sync	수직 동기화
+T48775	Advanced Graphics Options	고급 그래픽 옵션
+T48776	Exit Game	게임 종료
+T48777	Mouse Settings Options	마우스 설정 옵션
+T48778	Mouse Sensitivity	마우스 감도
+T48779	Reverse Mouse Buttons	마우스 단추 바꾸기
+T48780	Advanced Sound Options	고급 사운드 옵션
+T48781	Force Software	소프트웨어 강제
+T48783	Quests	퀘스트
+T48801	Disengage	교전 해제
+T48998	Keyboard Configuration	키보드 설정
+T48999	Movement	이동
+T49000	Game	게임
+T49001	Mini Games	미니게임
+T49002	Anisotropy - Off	이방성 필터링 - 끔
+T49006	Anisotropy - 16X	이방성 필터링 - 16X
+T49007	PRESS THE PAUSE BUTTON TO CONTINUE	일시 정지 단추를 누르면 계속합니다
+T49038	Config 1	설정 1
+T49039	Config 2	설정 2
+T49076	Prev	이전
+T49136	In Inventory	소지품에 있음
+T49144	Messages Log	메시지 기록
+T49464	Enable GUI Fading	GUI 서서히 사라짐 켜기
+T49469	You have no saved games for this character.	이 캐릭터의 저장 파일이 없습니다.
+T76273	WARNING: Once you end this session the droid's program will be locked in. You will not be able to modifiy the droid anymore.	경고: 이 세션을 종료하면 드로이드의 프로그램이 고정됩니다. 더 이상 드로이드를 수정할 수 없습니다.
+T78842	What would you like to know?	무엇이 알고 싶으세요?
+T79098	Smart.	현명하군.
+T80351	You're right. Let's go.	맞아요. 가죠.
+T82260	Where are they?	그들은 어디 있죠?
+T82364	I'll try my best.	최선을 다해 볼게.
+T82515	Not just yet.	아직은 아닙니다.
+T85859	Maybe some other time.	다음에 하지.
+T87018	GenoHaradan Sect	제노하라단 일파
+T88457	Is there anything else?	다른 용건이 더 있나?
+T94114	May the Force be with you.	포스가 함께하길.
+T94497	M4-78 COMMAND CONSOLE\n-- SYSTEM: AIR QUALITY CONTROL\n-- ACCESS: FULL	M4-78 지휘 콘솔\n-- 시스템: 공기 질 제어\n-- 권한: 전체
+T94501	M4-78 COMMAND CONSOLE\n-- SYSTEM: AIR QUALITY CONTROL\n-- ACCESS: FULL\n\nOVERLOAD: Success.	M4-78 지휘 콘솔\n-- 시스템: 공기 질 제어\n-- 권한: 전체\n\n과부하: 성공.
+T95614	Farewell.	안녕히 가십시오.
+T95624	I should be going now.	이제 가봐야겠습니다.
+T95663	I do not know.	모르겠습니다.
+T95687	What happened next?	다음엔 무슨 일이 일어났어?
+T95947	I want to ask you about something else.	다른 걸 물어보고 싶어.
+T106485	I want to ask about something else.	다른 걸 물어보고 싶어.
+T107635	Combat	전투
+T107636	Effects	효과
+T107637	Good Effects	좋은 효과
+T107638	Bad Effects	나쁜 효과
+T107639	Clear Cards	카드 비우기
+T107640	Forfeit Game	게임 포기
+T111670	No, I'm not interested.	아니, 관심 없어.
+T113791	is not being Mind Tricked	마인드 트릭에 걸리지 않음
+T114713	Ravager Crashes into Citadel Station	래비저가 시타델 정거장에 추락하다
+T114714	The Death of Citadel Station	시타델 정거장의 최후
+T114721	Alternate Light Side Victory	또 다른 라이트 사이드 승리
+T115702	Romance	로맨스
+T115718	Arrested	체포됨
+T115720	Czerka Corp.	체르카 사
+T115761	The screen resolution can only be changed from the Main Menu.	화면 해상도는 메인 메뉴에서만 바꿀 수 있습니다.
+T115765	The Dxun Tomb	드순의 무덤
+T115770	Skybridge	구름다리
+T117942	Return to Item Upgrade	아이템 개조로 돌아가기
+T119903	Party order can not be changed in the Party Select screen.	파티 선택 화면에서는 파티 순서를 바꿀 수 없습니다.
+T122370	Travel	이동
+T123707	Orange highlighted available this level.	주황색 = 이번 레벨에 고를 수 있음
+T123709	Defensive Behavior\nAttack nearby foes.	방어 행동\n근처의 적을 공격합니다.
+T124097	Tutorial: Workbench	튜토리얼: 작업대
+T124124	Switch Characters	캐릭터 전환
+T124594	{un 18}Force Resistant Underlay Mark III	{un 18}포스 저항 안감 마크 III
+T124863	I will be going now.	이만 가보겠다.
+T124977	Pazaak Rules	파자크 규칙
+T125001	Select Behavior	행동 방식 선택
+T125002	Activate Form	자세 발동
+T125630	{c01}<FullName>'s Band	{c01}<FullName>의 밴드
+T125861	You have gained new powers. You must select your new powers before continuing.	새 능력을 얻었습니다. 계속하기 전에 새 능력을 골라야 합니다.
+T126012	Tutorial: Repair 3C-FD	튜토리얼: 3C-FD 수리
+T126576	Which one?	어느 것입니까?
+T129932	Light Side Only	라이트 사이드 전용
+T130593	[You'll need Atton to fly the ship and T3 to act as the astrogation system.]	[함선을 조종할 애튼과 항법 장치 역할을 할 T3가 필요합니다.]
+T131162	Maintenance Bay	정비실
+T131339	The Jedi Council was composed of many members before the Jedi Civil War, not just those on Dantooine. 	제다이 내전 전에 제다이 평의회는 단투인에 있던 이들만이 아니라 많은 구성원으로 이루어져 있었습니다.

@@ -32,8 +32,8 @@ def charset():
     base = os.path.join(ROOT, 'data', 'charmap_v09.tsv')
     if os.path.exists(base):
         old = [l.split('\t')[0] for l in list(open(base, encoding='utf-8'))[1:]]
-        keep = [c for c in old if c not in EXTRA]
-        return keep + EXTRA + sorted(s - set(old) - set(EXTRA))
+        # 12-20: 기준(배포한 순서)에 기호(EXTRA)가 이미 들어 있으면 그 자리 그대로 — 빼서 뒤로 옮기면 뒤 글자가 밀림(10차 기준으로 29자 밀렸었음)
+        return old + [e for e in EXTRA if e not in old] + sorted(s - set(old) - set(EXTRA))
     return sorted(s) + EXTRA
 
 

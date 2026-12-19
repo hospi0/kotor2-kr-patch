@@ -194,9 +194,10 @@ def main():
     # 12-20: «안 쓰는 줄» 판정이 틀린 화면 글(실행 파일이 «기준 번호 + 오프셋»으로 부름, 하스피 «saving 같은 명확한 문자열이 왜 누락»)
     p = os.path.join(ROOT, 'data', 'unused_ko.tsv')
     if os.path.exists(p):
+        en = {c[0]: c[2] for c in (l.rstrip('\n').split('\t') for l in open(os.path.join(ROOT, 'data', 'tlk_unused.tsv'), encoding='utf-8') if l.startswith('T')) if len(c) > 2}
         for n, ln in enumerate(list(open(p, encoding='utf-8'))[1:], 2):
             c = ln.rstrip('\n').split('\t')
-            if c[0] not in tr: tr[c[0]] = ('unused_ko.tsv', n, [c[0], '', c[1], c[2]])
+            if c[0] not in tr: tr[c[0]] = ('unused_ko.tsv', n, [c[0], '', en[c[0]], c[1]])   # 저장소엔 id·한글만(영어 원문 금지)
     # 12-20: 하스피 말투 손질(data/tone_ko.tsv) — 용어집·머리표·조사 처리를 그대로 탄다
     for fn in ('tone_ko.tsv', 'tone_claude.tsv', 'term_fix.tsv', 'beep_ko.tsv'):   # beep_ko = 삑소리 규칙 변환(tools/beep_ko.py)   # tone_claude = Claude 손질(하스피 «알아서 적당히»)
         p = os.path.join(ROOT, 'data', fn)

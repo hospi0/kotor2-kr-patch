@@ -27,6 +27,13 @@ def charset():
             if len(c) > 3: s.update(ch for ch in c[3] if '가' <= ch <= '힣')
     for l in open(os.path.join(ROOT, 'data', 'movie_ko.tsv'), encoding='utf-8') if os.path.exists(os.path.join(ROOT, 'data', 'movie_ko.tsv')) else []:
         s.update(ch for ch in l if '가' <= ch <= '힣')
+    # 12-20 ★글자 순서 고정(하스피 실기 «책굴 레익적» = 옛 빌드 세이브의 아이템 이름 «채굴 레이저»가 한 칸 밀림):
+    #  세이브에 아이템 이름이 부호 바이트로 남으므로, 배포한 순서(data/charmap_v09.tsv)는 그대로 두고 새 글자만 뒤에 붙인다
+    base = os.path.join(ROOT, 'data', 'charmap_v09.tsv')
+    if os.path.exists(base):
+        old = [l.split('\t')[0] for l in list(open(base, encoding='utf-8'))[1:]]
+        keep = [c for c in old if c not in EXTRA]
+        return keep + EXTRA + sorted(s - set(old) - set(EXTRA))
     return sorted(s) + EXTRA
 
 

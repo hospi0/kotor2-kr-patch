@@ -36,7 +36,19 @@ def charmap():
     return m
 
 
+# 12-21 하스피(스위치 1편 «<A>을 눌러» → «A를»): A·B·X·Y 단추 토큰은 받침 없는 글자(에이·비·엑스·와이) → 뒤 조사를 받침 없는 꼴로
+#  (번역 표뿐 아니라 보충·전용 번역까지 다 거치도록 대사 파일을 만드는 마지막 자리에서) · whbutton·blbutton 은 기종마다 그림이 달라 그대로
+BTN_JOSA_K = [('을(를)', '를'), ('을', '를'), ('은', '는'), ('이', '가'), ('과', '와'), ('으로', '로'), ('이나', '나'), ('이라', '라')]
+
+
+def button_josa(t):
+    for a, b in BTN_JOSA_K:
+        t = re.sub(r'(<[abxy]button>)' + re.escape(a) + (r'(?![가-힣])' if a in ('을', '은', '이', '과') else ''), r'\1' + b, t)
+    return t
+
+
 def encode(s, cm, sid):
+    s = button_josa(s)                         # 12-21 단추 토큰 뒤 조사
     out = bytearray()
     for ch in s:
         if ord(ch) < 0x80: out.append(ord(ch))
@@ -125,7 +137,10 @@ def gff_strref(d, base, kind, want_type):
 
 # 12-20 v0.91: 대화 답 목록 LB_REPLIES 높이 57(19×3줄) → 두 줄 선택지가 섞여 4줄 넘으면 줄 단위로 밀려 선택 엉킴(스위치판 실기 확인, 같은 GUI)
 #  → 5줄(95)·스크롤바 같이·패널 66→101(378+101=479, 화면 480 안쪽) — 정수 값만 제자리
-GUI_EXTENT = {'dialog_x': {('LB_REPLIES', 'HEIGHT'): (57, 95), ('SCROLLBAR', 'HEIGHT'): (57, 95), ('TGuiPanel', 'HEIGHT'): (66, 101)}}
+GUI_EXTENT = {'dialog_x': {('LB_REPLIES', 'HEIGHT'): (57, 95), ('SCROLLBAR', 'HEIGHT'): (57, 95), ('TGuiPanel', 'HEIGHT'): (66, 101)},
+# 12-21 하스피 제보 «A 버튼과 글자 사이가 너무 넓다»: 카메라 화면 LBL_RETURN(74~570) 오른쪽 정렬(20) — 영어는 칸을 거의 채워 단추(LBL_A 83~105) 옆에 붙었지만 한글은 짧아 벌어짐
+#  → 왼쪽 정렬(17, 세로 가운데 그대로) + 칸 시작을 단추 바로 오른쪽(108, INNEROFFSET 8)으로
+              'computercam_x': {('LBL_RETURN', 'LEFT'): (74, 108), ('LBL_RETURN', 'WIDTH'): (496, 462), ('LBL_RETURN', 'ALIGNMENT'): (20, 17)}}
 
 
 def gff_extent(d, base, edits):
@@ -146,7 +161,7 @@ def gff_extent(d, base, edits):
         for fi in fl:
             t, l, v = get(fi)
             if t == 14:
-                if labels[l] == 'EXTENT':
+                if labels[l] in ('EXTENT', 'TEXT'):                 # 12-21: TEXT 안 ALIGNMENT 도(정수 값 제자리)
                     for fj in fields(v):
                         t2, l2, v2 = get(fj); key = (mytag, labels[l2])
                         if key in edits:
